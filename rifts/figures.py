@@ -427,7 +427,8 @@ def _check_colour(fig):
 def assert_no_text_overlap(fig, pad_px=1.0):
     """Raise if any two visible text elements overlap, any text breaks the journal's size rules
     at print size, any legend inside an axes sits on that axes' data, any label spills out of
-    the box that holds it, or colour breaks the accessibility rules (``_check_colour``)."""
+    the box that holds it, or colour breaks the accessibility rules (``_check_colour``). Whether
+    anything is cut at the page edge is checked on the written file, by ``assert_on_page``."""
     fig.canvas.draw()
     r = fig.canvas.get_renderer()
     if _SPEC and _SPEC.get("line_pt"):
@@ -452,9 +453,54 @@ def assert_no_text_overlap(fig, pad_px=1.0):
     _check_colour(fig)
 
 
+def _legends(fig):
+    """Every visible legend: those of the axes and those placed on the figure."""
+    out = [ax.get_legend() for ax in fig.axes if ax.get_visible() and ax.get_legend()]
+    out += list(getattr(fig, "legends", []))
+    return [leg for leg in out if leg.get_visible()]
+
+
 def drawn_texts(fig):
-    """Every text the figure draws (tick, graticule and legend labels included), to pass as
-    ``bbox_extra_artists`` to ``savefig(..., bbox_inches="tight")``: the tight bounding box of a
-    cartopy axes leaves out its graticule labels, which are then cut at the page edge."""
+    """Every text the figure draws (tick, graticule and legend labels included) and every legend
+    whole, to pass as ``bbox_extra_artists`` to ``savefig(..., bbox_inches="tight")``.
+
+    Given ``bbox_extra_artists``, the tight bounding box is built from the axes and those artists
+    only. The tight box of a cartopy axes leaves out its graticule labels, so the texts are passed;
+    a legend's labels alone leave out its handles, so a legend that reaches past the figure edge
+    would lose its symbols at the page edge, and the legends are passed whole."""
     fig.canvas.draw()
-    return _drawn_texts(fig)
+    return _drawn_texts(fig) + _legends(fig)
+
+
+def assert_on_page(path, max_mark_pt=25.0, tol_pt=0.5):
+    """Raise if a written PDF figure draws marks or text past its own page.
+
+    The page of a figure saved with ``bbox_inches="tight"`` is the box of the artists the save was
+    given, and anything outside it is cut: a legend symbol, a marker or a label. Checked on the
+    file itself, after saving, so it holds however the page was built. Large paths are passed
+    over (hatch tiles, clip paths and clipped map fills reach past the page by design); small ones
+    are symbols and markers, and text is checked span by span."""
+    import fitz                                       # PyMuPDF
+    doc = fitz.open(str(path))
+    try:
+        page = doc[0]
+        R = page.rect
+        out = []
+        for d in page.get_drawings():
+            e = d["rect"]
+            if e.width > max_mark_pt or e.height > max_mark_pt:
+                continue
+            if e.x0 < R.x0 - tol_pt or e.x1 > R.x1 + tol_pt or e.y0 < R.y0 - tol_pt or e.y1 > R.y1 + tol_pt:
+                out.append(("mark", tuple(round(v, 1) for v in e)))
+        for b in page.get_text("dict")["blocks"]:
+            for line in b.get("lines", []):
+                for sp in line["spans"]:
+                    e = fitz.Rect(sp["bbox"])
+                    if sp["text"].strip() and (e.x0 < R.x0 - tol_pt or e.x1 > R.x1 + tol_pt or
+                                               e.y0 < R.y0 - tol_pt or e.y1 > R.y1 + tol_pt):
+                        out.append(("text", sp["text"]))
+    finally:
+        doc.close()
+    if out:
+        raise ValueError(f"{path}: {len(out)} marks or labels lie off the page (cut on saving), "
+                         f"e.g. {out[:5]}; a legend or label reaches past the box given to savefig")

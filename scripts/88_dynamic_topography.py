@@ -274,6 +274,8 @@ def main():
     sources["young"] = cfg["paths"]["dt_young2022_dir"]
     for key, src in sources.items():
         grids = young_grids(src) if key == "young" else tar_grids(src)
+        if not grids:
+            raise SystemExit(f"no plate-frame grids for {key} in {src}: check the path in config/config.yaml")
         print(f"  {key}: {len(grids)} plate-frame grids, {min(grids)}-{max(grids)} Ma; {len(p)} points", flush=True)
         ages, S = sample_all(grids, lon, lat)
         for name, v in measures(ages, S, t).items():

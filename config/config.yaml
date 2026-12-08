@@ -3,6 +3,9 @@
 
 paths:
   pmm_data_dir: data/plate_models          # PlateModelManager download cache
+  # static polygons with corrected appearance ages and the rotations added for them (scripts/00b, from
+  # config/static_polygon_corrections.csv); read in place of the downloaded layers when present
+  pmm_corrected_dir: data/plate_models_corrected
   raw_data: data/raw                       # source deposit tables (fetched by scripts/00_fetch_data.py)
   derived: data/derived
   external: data/external          # grids redistributed with the GPlately tutorials                    # single-file outputs of each step
@@ -41,7 +44,7 @@ paths:
   hoggard_lab170_file: data/external/Craton_Boundaries_Shirmard2025/LAB170_Hoggard2020.shp
   # plate-frame dynamic topography of Young et al. (2022), mantle-flow run gld428 on Merdith et al. (2021) in a
   # no-net-rotation frame, every 20 Myr 0-980 Ma (GPlately tutorial data bundle); read by scripts/88
-  dt_young2022_dir: /path/to/data
+  dt_young2022_dir: data/raw/dynamic_topography_Young2022   # copy of zenodo_data/dynamic_topography_Young2022/plate_frame/20my_0-960Ma (GPlately-pyGMT-tutorials)
   # plate-frame dynamic topography of the six mantle-flow cases M1-M6 of Dhungana & Flament (Zenodo
   # 10.5281/zenodo.20603294, v1.1.0), one tarball per case, every 20 Myr 0-1000 Ma; read by scripts/88
   dt_dhungana2025_dir: data/raw/dynamic_topography_Dhungana2025

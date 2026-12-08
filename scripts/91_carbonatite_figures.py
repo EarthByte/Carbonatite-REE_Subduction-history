@@ -40,7 +40,7 @@ import pandas as pd  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from rifts.common import ROOT, load_config, read_table  # noqa: E402
 from rifts.figures import assert_no_text_overlap, panel_letters, use_journal, width_mm  # noqa: E402
-from rifts.figures import drawn_texts  # noqa: E402
+from rifts.figures import assert_on_page, drawn_texts  # noqa: E402
 from rifts.maps import CLASS_COLOUR, prepare_axes, projection, wrapped_polygons  # noqa: E402
 
 MM = 1 / 25.4
@@ -57,7 +57,11 @@ SPANDLER = ROOT / "Papers" / "Spandler_carbonatites_subduction_lithospheric_mant
 def save(fig, out, name):
     assert_no_text_overlap(fig)
     path = out / name
-    fig.savefig(path, bbox_inches="tight", bbox_extra_artists=drawn_texts(fig))
+    tmp = path.with_name(path.stem + ".partial" + path.suffix)
+    fig.savefig(tmp, bbox_inches="tight", bbox_extra_artists=drawn_texts(fig))
+    if tmp.suffix == ".pdf":
+        assert_on_page(tmp)            # nothing cut at the page edge
+    tmp.replace(path)
     plt.close(fig)
     print(f"wrote {path}")
 
@@ -153,7 +157,11 @@ def fig1(p, out):
          Line2D([], [], ls="", marker="^", mfc=COLOUR["KIMB"], mec="none", ms=3, label="kimberlite district"),
          Line2D([], [], color="#1f1f1f", lw=0.6, label="craton outline"),
          Patch(facecolor="none", edgecolor="#4393c3", hatch="////", lw=0.35, label="subduction-fertilised domain")]
-    fig.legend(handles=h, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.45, -0.07))
+    # the key is centred under the map itself: the map takes its final width once its aspect is applied
+    fig.canvas.draw()
+    pos = ax.get_position()
+    fig.legend(handles=h, loc="lower center", ncol=3, frameon=False,
+               bbox_to_anchor=(0.5 * (pos.x0 + pos.x1), -0.07))
     cax = fig.add_axes([0.92, 0.25, 0.012, 0.5])
     cb = fig.colorbar(m, cax=cax, extend="both")
     cb.set_label("thickness of the fast lithospheric lid (km)")
@@ -507,15 +515,20 @@ def fig6(out):
     ax.plot(*zip(*sq([(29.0, -6), (31.2, -12), (31.7, -21), (29.8, -25.5)])), color=step, lw=1.6,
             ls=(0, (3, 1.6)), zorder=3, dash_capstyle="round")
     tag("velocity\ncontrast", (40, -24), (31.6, -17.5), step, ha="left", va="center")
-    # an ancient slab and the sediment it left in the lithosphere at the keel edge
+    # an ancient slab, the sediment it delivered to the convecting mantle beneath the keel edge, and the
+    # fluids and melts from that sediment carried up into the lithosphere
     poly([(41, -15), (45, -15), (30, -48), (26, -48)], old, 1, alpha=0.9)
     tag("ancient slab", (44, -40), (35.5, -33), "#6a5f78", ha="left", va="center")
     rng = np.random.default_rng(3)
-    dx, dy = rng.uniform(25, 35, 40), rng.uniform(-24, -15, 40)
+    dx, dy = rng.uniform(27, 39, 40), rng.uniform(-44, -30, 40)
     dots = ax.scatter(dx, dy * k, s=2.4, color=sed, zorder=3.2, linewidths=0)
     dots.set_clip_path(frame)
-    tag("recycled\nsediment", (12, -38), (26, -22.5), sed, ha="center", va="center")
-    arrow((31.1, -20), (30.2, 0.4), carb, connectionstyle="arc3,rad=0.15")
+    # fluids and melts from the sediment carried up into the base of the lithosphere at the keel edge
+    ux, uy = rng.uniform(27.5, 32, 9), rng.uniform(-27, -19, 9)
+    up = ax.scatter(ux, uy * k, s=2.4, color=sed, zorder=3.2, linewidths=0)
+    up.set_clip_path(frame)
+    tag("sediment-derived\nfluids and melts", (14, -40), (28.5, -37), sed, ha="center", va="center")
+    arrow((32.5, -37), (30.2, 0.4), carb, connectionstyle="arc3,rad=0.12")   # rises from the sediment-bearing mantle
     # active margin: oceanic plate, retreating slab, hydrated wedge, arc
     poly([(86.5, 0), (150, 0), (150, 1.8), (86.5, 1.8)], ocean, 2.3, rounded=False)
     poly([(86.5, 0), (150, 0), (150, -5), (89, -5)], oplate, 2.4, rounded=False)

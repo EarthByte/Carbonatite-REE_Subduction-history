@@ -21,6 +21,7 @@ class PlateModel:
     name: str
     data_dir: str
     anchor_plate: int = 0
+    corrected_dir: str | None = None
     _snapshots: dict = field(default_factory=dict, repr=False)
 
     @cached_property
@@ -37,10 +38,17 @@ class PlateModel:
         # each layer is taken from the local copy when it is there, so a model cached without
         # topologies (the palaeomagnetic one, used for plate IDs and palaeolatitude only) never
         # needs the PlateModelManager servers for the layers it does have
+        # the static polygons with corrected appearance ages and the rotation files with the sequences
+        # added for them (scripts/00b_correct_plate_models.py) replace the downloaded layers when present
+        fixed = Path(self.corrected_dir) / self.name if self.corrected_dir else None
         out = {}
         for layer, ext in want.items():
-            d = root / layer
-            files = sorted(str(f) for f in d.glob("*") if f.suffix.lower() in ext) if d.is_dir() else []
+            files = []
+            for base in ([fixed] if fixed is not None and layer in ("Rotations", "StaticPolygons") else []) + [root]:
+                d = base / layer
+                files = sorted(str(f) for f in d.glob("*") if f.suffix.lower() in ext) if d.is_dir() else []
+                if files:
+                    break
             if files:
                 out[layer] = files
         return out or None
@@ -170,5 +178,6 @@ class PlateModel:
 def load_models(cfg):
     d = cfg["paths"]["pmm_data_dir"]
     d.mkdir(parents=True, exist_ok=True)
-    return (PlateModel(cfg["models"]["mantle"]["name"], d, cfg["models"]["mantle"]["anchor_plate"]),
-            PlateModel(cfg["models"]["paleomag"]["name"], d, cfg["models"]["paleomag"]["anchor_plate"]))
+    fx = cfg["paths"].get("pmm_corrected_dir")
+    return (PlateModel(cfg["models"]["mantle"]["name"], d, cfg["models"]["mantle"]["anchor_plate"], fx),
+            PlateModel(cfg["models"]["paleomag"]["name"], d, cfg["models"]["paleomag"]["anchor_plate"], fx))

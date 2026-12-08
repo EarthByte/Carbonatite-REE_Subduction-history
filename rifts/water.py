@@ -30,6 +30,50 @@ import numpy as np
 import pandas as pd
 
 _AGE = re.compile(r"(\d+(?:\.\d+)?)\s*Ma", re.I)
+RETRY_WAIT_S = 15        # the grids live on an external disk that can drop out for a moment: every read of
+RETRY_TRIES = 21         # it is retried every RETRY_WAIT_S seconds for up to five minutes before the run stops
+
+
+def _volume(path):
+    """Mount point of an external volume holding ``path`` (/Volumes/<name>), or None."""
+    parts = Path(path).expanduser().parts
+    return Path(*parts[:3]) if len(parts) > 2 and parts[1] == "Volumes" else None
+
+
+def _transient(exc):
+    """True for the errors of a file or disk that has dropped out: OSError (missing file, permission,
+    HDF5 open errors) and the RuntimeError that netCDF4 raises when a read is cut off ("NetCDF: HDF error")."""
+    return isinstance(exc, OSError) or (isinstance(exc, RuntimeError) and "NetCDF" in str(exc))
+
+
+def _retry(fn, what):
+    """Call ``fn`` and retry it on the errors of a file or disk that has dropped out every RETRY_WAIT_S
+    seconds, RETRY_TRIES times, before raising. A file that is damaged rather than briefly unreadable
+    fails every attempt and stops the run after five minutes, with its path."""
+    import time
+    for attempt in range(RETRY_TRIES):
+        try:
+            return fn()
+        except (OSError, RuntimeError) as exc:
+            if not _transient(exc):
+                raise
+            if attempt == RETRY_TRIES - 1:
+                raise RuntimeError(f"cannot read {what} after {RETRY_TRIES} attempts: {exc}") from exc
+            print(f"  cannot read {what} ({type(exc).__name__}: {exc}); retrying in {RETRY_WAIT_S} s", flush=True)
+            time.sleep(RETRY_WAIT_S)
+
+
+def _wait_for_volume(path):
+    """Wait (up to five minutes) for the external volume holding ``path`` to be mounted, so that a disk that
+    has dropped out is not read as a missing folder; raise if it does not come back."""
+    vol = _volume(path)
+    if vol is None or vol.is_dir():
+        return
+
+    def check():
+        if not vol.is_dir():
+            raise FileNotFoundError(f"volume {vol} is not mounted")
+    _retry(check, str(vol))
 _ANY = re.compile(r"(\d+(?:\.\d+)?)")
 
 
@@ -90,21 +134,25 @@ class WaterGrids:
     def _locate(cls, d, pattern):
         """{age: path} for a folder of per-age files, or {age: (stack, index)} for <folder>.nc."""
         d = Path(d)
+        _wait_for_volume(d)
         if d.is_dir():
-            return cls._index(d, pattern)
+            return _retry(lambda: cls._index(d, pattern), str(d))
         stack = d if d.suffix == ".nc" and d.is_file() else Path(f"{d}.nc")
         if not stack.is_file():
             return {}
         import netCDF4
-        with netCDF4.Dataset(stack) as nc:
-            ages = [int(a) for a in nc["age"][:]]
+
+        def read_ages():
+            with netCDF4.Dataset(stack) as nc:
+                return [int(a) for a in nc["age"][:]]
+        ages = _retry(read_ages, str(stack))
         return {a: (stack, i) for i, a in enumerate(ages)}
 
     @staticmethod
     @lru_cache(maxsize=None)
     def _open_stack(path):
         import xarray as xr
-        return xr.open_dataset(path)
+        return _retry(lambda: xr.open_dataset(path), str(path))
 
     @property
     def ages(self):
@@ -118,12 +166,21 @@ class WaterGrids:
         import xarray as xr
         src = self.files[(var, comp)][age]
         if isinstance(src, tuple):                       # stacked file: one age of z(age, lat, lon)
-            da = self._open_stack(src[0])["z"].isel(age=src[1]).load().drop_vars("age")
+            def read_stack():
+                try:
+                    return self._open_stack(src[0])["z"].isel(age=src[1]).load().drop_vars("age")
+                except (OSError, RuntimeError) as exc:
+                    if _transient(exc):
+                        WaterGrids._open_stack.cache_clear()   # a handle opened before the disk dropped out is stale
+                    raise
+            da = _retry(read_stack, str(src[0]))
         else:
-            with xr.open_dataset(src) as ds:
-                name = "z" if "z" in ds else (var if var in ds else
-                                              [k for k in ds.data_vars if ds[k].ndim == 2][0])
-                da = ds[name].load()
+            def read():
+                with xr.open_dataset(src) as ds:
+                    name = "z" if "z" in ds else (var if var in ds else
+                                                  [k for k in ds.data_vars if ds[k].ndim == 2][0])
+                    return ds[name].load()
+            da = _retry(read, str(src))
         lon = [c for c in da.dims if c.lower().startswith(("lon", "x"))][0]
         lat = [c for c in da.dims if c.lower().startswith(("lat", "y"))][0]
         return da.rename({lon: "lon", lat: "lat"}).sortby("lat")

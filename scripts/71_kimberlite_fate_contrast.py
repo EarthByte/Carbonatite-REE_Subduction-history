@@ -62,8 +62,8 @@ margins than to failed rifts, each judged against its own reference distribution
 Output: ONE long table, data/derived/kimberlite_fate_contrast_<tag>.csv (``kind`` says which
 part a row belongs to), written through a .partial name.
 
-    python scripts/71_kimberlite_fate_contrast.py --draws 50 --boot 200     # pilot
-    python scripts/71_kimberlite_fate_contrast.py
+    python scripts/71_kimberlite_fate_contrast.py --tag kimb23 --draws 50 --boot 200     # pilot
+    python scripts/71_kimberlite_fate_contrast.py --tag kimb23     # the kimberlite paper (Gernon et al. 2023 set)
 """
 import argparse
 import sys
@@ -271,9 +271,8 @@ def main():
     rifts = read_outlines(der / "rift_outlines.gpkg")
     rifts = rifts[rifts["GPGIM_TYPE"].isin(RIFT_TYPES)]
     rifts = rifts[np.isfinite(rifts["onset_ma"]) & np.isfinite(rifts["end_ma"])]
-    st = pd.read_csv(rift_table(der, "rift_settings", a.tag)).drop_duplicates("outline_id")
-    rifts = rifts.merge(st[["outline_id", "fate", "feature_type", "rift_subtype"]], left_on="RIFTID",
-                        right_on="outline_id", how="left").reset_index(drop=True)
+    from rifts.riftsets import outline_fates
+    rifts = outline_fates(rifts).reset_index(drop=True)
     # end-age bounds of the rift database (private extract; derived attributes only)
     ends = root / "private" / "rift_fate_end_ages.csv"
     if ends.exists():
@@ -324,6 +323,19 @@ def main():
         rift_pid = np.full(len(rifts), -1)
         rift_multi = np.full(len(rifts), np.nan)
     end_bin = np.floor(end0 / EVENT_BIN_MYR)
+    # distance of every rift outline to the nearest craton edge at the present day (km, negative where the
+    # outline reaches inside a craton): the margins that bound cratons, for the event census
+    try:
+        from rifts.cratons import craton_distance, craton_snapshot, load_cratons
+        snap0 = craton_snapshot(load_cratons(cfg["paths"]["craton_file"]), mantle.rotation_model, 0.0,
+                                anchor_plate=getattr(mantle, "anchor_plate", 0))
+        rift_craton_km = np.full(len(rifts), np.nan)
+        for i, geom in enumerate(rifts.geometry):
+            xy = np.vstack([np.asarray(p.exterior.coords) for p in getattr(geom, "geoms", [geom])])
+            rift_craton_km[i] = float(np.nanmin(craton_distance(snap0, xy[:, 0], xy[:, 1])))
+    except Exception as exc:
+        print(f"  craton distance of the rift outlines not computed: {exc}")
+        rift_craton_km = np.full(len(rifts), np.nan)
 
     def event_ids(im):
         """Breakup event of the nearest qualifying margin of each locality (review 2026-11-09): the margin's
@@ -462,6 +474,55 @@ def main():
                                      treatment="breakup event", quantity="effective number of units",
                                      auc=float(wu.sum() ** 2 / (wu ** 2).sum()), n_units=n_ev,
                                      n_districts=int(s.d["cluster_id"].nunique())))
+                    # event census (author request 2026-11-24): how many breakup events the kimberlite districts
+                    # sample, out of how many the reference sites sample and the database holds, which margins
+                    # each event comprises, and which margins and how many districts the largest connected unit
+                    # holds. An event is the plate of the margin and the EVENT_BIN_MYR bin of its end of rifting,
+                    # as in the breakup-event treatment; a qualifying margin lies within MAX_KM.
+                    ev_d, ev_r = event_ids(im), event_ids(jm)
+                    keys = np.where(np.asarray(rift_pid) >= 0, np.asarray(rift_pid, float) * 1000 + end_bin, np.nan)
+                    msel = np.asarray(fs["margin"], bool) & (end0 >= lo) & (end0 <= hi + float(s.d["age_ma"].max()))
+                    key_d = np.where(ev_d >= 0, keys[np.maximum(im, 0)], np.nan)
+                    key_r = np.where(ev_r >= 0, keys[np.maximum(jm, 0)], np.nan)
+                    wd_ev = pd.Series(s.wd).groupby(key_d).sum()
+                    wr_ev = pd.Series(s.wr).groupby(key_r).sum()
+                    base = dict(kind="event census", dclass=cls, frame=fr, window=w, fate_def=fdef)
+                    rows.append(dict(base, quantity="breakup events nearest to kimberlite districts",
+                                     n_units=int((wd_ev > 0).sum()),
+                                     share=float(s.wd[ev_d >= 0].sum() / s.wd.sum())))
+                    rows.append(dict(base, quantity="breakup events nearest to reference sites",
+                                     n_units=int((wr_ev > 0).sum()),
+                                     share=float(s.wr[ev_r >= 0].sum() / s.wr.sum())))
+                    rows.append(dict(base, quantity="breakup events in the database that could qualify",
+                                     n_units=int(pd.Series(keys[msel]).dropna().nunique())))
+                    # the events that matter for the hypothesis are those of margins that bound cratons
+                    # (author request 2026-11-24): margins whose outline lies within km of a craton edge
+                    inside_r = (s.r["craton_dist_km"].to_numpy(float) < 0) & (ev_r >= 0)
+                    for km in (100.0, 300.0, 500.0):
+                        near = rift_craton_km <= km
+                        rows.append(dict(base, quantity=f"breakup events of margins within {km:.0f} km of a craton that could qualify",
+                                         cap_km=km, n_units=int(pd.Series(keys[msel & near]).dropna().nunique())))
+                        on_d = (ev_d >= 0) & near[np.maximum(im, 0)]
+                        rows.append(dict(base, quantity=f"breakup events of margins within {km:.0f} km of a craton nearest to kimberlite districts",
+                                         cap_km=km, n_units=int(pd.Series(key_d[on_d]).dropna().nunique()),
+                                         share=float(s.wd[on_d].sum() / s.wd.sum())))
+                        on_r = inside_r & near[np.maximum(jm, 0)]
+                        rows.append(dict(base, quantity=f"breakup events of margins within {km:.0f} km of a craton nearest to reference sites inside cratons",
+                                         cap_km=km, n_units=int(pd.Series(key_r[on_r]).dropna().nunique())))
+                    names = pd.Series(rifts["RIFTNAME"].astype(str).to_numpy())
+                    for k in wd_ev[wd_ev > 0].sort_values(ascending=False).index:
+                        on = (key_d == k)
+                        rows.append(dict(base, quantity="event", unit=float(k),
+                                         n_districts=int(pd.Series(s.cluster[on]).nunique()),
+                                         share=float(wd_ev[k] / s.wd.sum()),
+                                         unit_share=float(wr_ev.get(k, 0.0) / s.wr.sum()),
+                                         rift_eruption="; ".join(sorted(set(names[im[on]])))))
+                    big = max(grp_ev, key=lambda g: s.wd[g].sum())
+                    rows.append(dict(base, quantity="largest connected unit",
+                                     n_districts=int(pd.Series(s.cluster[big]).nunique()),
+                                     share=float(s.wd[big].sum() / s.wd.sum()),
+                                     n_units=int(pd.Series(key_d[big]).dropna().nunique()),
+                                     rift_eruption="; ".join(sorted(set(names[im[big][im[big] >= 0]])))))
                 if cls == "KIMB" and fr == "present" and fdef == "database phases":
                     print(f"  {w}: shared-rift units {n_units} of {s.d['cluster_id'].nunique()} districts")
         print(f"  contrast {cls} {fdef} done", flush=True)

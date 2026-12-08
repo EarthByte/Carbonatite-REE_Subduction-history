@@ -8,6 +8,7 @@ nothing else in the drawing code changes.
 from __future__ import annotations
 
 import numpy as np
+from matplotlib.colors import LogNorm
 import pygplates
 
 # class colours from the Okabe-Ito and Tol colour-blind-safe sets. No figure asks colour alone
@@ -223,19 +224,88 @@ def boundary_style(name):
     return st
 
 
-def plot_boundaries(ax, model, time, tr, halo=False, zorder=3):
+def subduction_polarity(feature):
+    """'Left' or 'Right', the side of a subduction zone on which the overriding plate lies relative to
+    the direction in which the line was digitised (GPlates convention), or None when not recorded."""
+    import pygplates
+    try:
+        p = feature.get_enumeration(pygplates.PropertyName.gpml_subduction_polarity)
+    except Exception:
+        return None
+    return p if p in ("Left", "Right") else None
+
+
+TEETH = dict(spacing_pt=9.0, height_pt=3.6, base_pt=3.9)
+TEETH_LINE = 1.35   # subduction zones drawn with teeth (the videos) are this much heavier
+
+
+def draw_teeth(ax, lon, lat, tr, polarity, color, halo=False, zorder=3, **size):
+    """Filled triangles along a subduction zone, on the overriding plate and pointing into it. They
+    are placed at equal spacing in printed points, so they keep their size and spacing whatever the
+    projection does to the line, and are built in display space and stored in data coordinates."""
+    from matplotlib.collections import PolyCollection
+    sz = {**TEETH, **size}
+    px = ax.figure.dpi / 72.0
+    spacing, h, b = sz["spacing_pt"] * px, sz["height_pt"] * px, 0.5 * sz["base_pt"] * px
+    sign = 1.0 if polarity == "Left" else -1.0
+    to_data = ax.transData.inverted()
+    verts = []
+    for x, y in _segments(lon, lat):
+        if len(x) < 2:
+            continue
+        if tr is not None:
+            xy = ax.projection.transform_points(tr, np.asarray(x), np.asarray(y))[:, :2]
+        else:
+            xy = np.column_stack([x, y])
+        ok = np.all(np.isfinite(xy), axis=1)
+        xy = xy[ok]
+        if len(xy) < 2:
+            continue
+        d = ax.transData.transform(xy)
+        seg = np.diff(d, axis=0)
+        L = np.hypot(seg[:, 0], seg[:, 1])
+        # a jump across the map (a wrap the split above did not catch) ends a piece
+        if np.any(L > 0.25 * max(ax.bbox.width, ax.bbox.height)):
+            continue
+        cum = np.concatenate([[0.0], np.cumsum(L)])
+        if cum[-1] < 0.6 * spacing:
+            continue
+        for s0 in np.arange(0.5 * (cum[-1] % spacing) + 0.5 * spacing, cum[-1], spacing):
+            i = min(np.searchsorted(cum, s0, side="right") - 1, len(L) - 1)
+            if L[i] == 0:
+                continue
+            t = seg[i] / L[i]
+            p = d[i] + t * (s0 - cum[i])
+            n = sign * np.array([-t[1], t[0]])          # left of the direction of the line
+            tri = np.array([p - b * t, p + b * t, p + h * n])
+            verts.append(to_data.transform(tri))
+    if verts:
+        kw = dict(edgecolor="white", linewidth=0.35) if halo else dict(edgecolor="none")
+        ax.add_collection(PolyCollection(verts, facecolor=color, zorder=zorder, **kw), autolim=False)
+    return len(verts)
+
+
+def plot_boundaries(ax, model, time, tr, halo=False, zorder=3, teeth=False):
     """Resolved plate boundaries, subduction zones heavier than the rest. ``halo`` draws each
     line over a light outline, for maps whose colour field is dark where lines run; ``zorder``
-    places the lines above everything a map has already drawn when passed high enough."""
+    places the lines above everything a map has already drawn when passed high enough; ``teeth``
+    marks subduction zones with triangles on the overriding plate."""
     snap = model.topological_snapshot(time)
     for section in snap.get_resolved_topological_sections():
         name = section.get_topological_section_feature().get_feature_type().get_name()
         style = boundary_style(name)
+        if teeth and name == "SubductionZone":
+            style["lw"] *= TEETH_LINE
         for sub in section.get_shared_sub_segments():
             ll = sub.get_resolved_geometry().to_lat_lon_array()
             if len(ll) > 1:
                 extra = dict(path_effects=boundary_halo(style["lw"])) if halo else {}
                 draw_line(ax, ll[:, 1], ll[:, 0], tr, zorder=zorder, **style, **extra)
+                if teeth and name == "SubductionZone":
+                    pol = subduction_polarity(sub.get_feature())
+                    if pol:
+                        draw_teeth(ax, ll[:, 1], ll[:, 0], tr, pol, style["color"], halo=halo,
+                                   zorder=zorder)
 
 
 # carbon and water are different quantities, so they never share a colour scale
@@ -284,6 +354,11 @@ def plot_grid(ax, da, tr, cmap="magma_r", norm=None, alpha=0.9, max_cols=900):
                            axis=(1, 3))
         lon = lon[:n_lon].reshape(-1, step).mean(axis=1)
         lat = lat[:n_lat].reshape(-1, step).mean(axis=1)
+    if isinstance(norm, LogNorm) and norm.vmin:
+        # a log scale masks zero as missing, so mantle that holds none of the field yet (the reservoir
+        # starts empty) would be drawn blank with ragged interpolated edges; zero is below the scale and
+        # takes the colour below it, while cells outside the grid's coverage (NaN) stay transparent
+        z = np.where(np.isfinite(z) & (z <= 0), norm.vmin * 1e-3, z)
     kw = dict(cmap=cmap, norm=norm, alpha=alpha, zorder=2, rasterized=True)
     extent = [lon[0], lon[-1], lat[0], lat[-1]]
     origin = "lower" if lat[1] > lat[0] else "upper"
@@ -474,7 +549,7 @@ def plot_cratons(ax, model, cratons, time, tr, zorder=3.6):
 
 def draw_frame(ax, model, time, tr, dep=None, field=None, norm=None, cmap="magma_r",
                window=25.0, legend=False, mesh_out=None, max_cols=900, rifts=None,
-               halo=False, cratons=None, rifts_by_setting=False, emphasise_new=False):
+               halo=False, cratons=None, rifts_by_setting=False, emphasise_new=False, teeth=False):
     """``legend`` is kept for callers; the legend is drawn at figure level by the caller.
     ``halo`` outlines the plate boundaries in white, for the dark end of the water colour map."""
     """One reconstructed map: grid, continents, plate boundaries, deposits, age label."""
@@ -488,7 +563,7 @@ def draw_frame(ax, model, time, tr, dep=None, field=None, norm=None, cmap="magma
         plot_rifts(ax, model, rifts, time, tr, by_setting=rifts_by_setting)
     plot_continents(ax, model, time, tr, fill=False, zorder=3.5, edge=LAND_OUTLINE, lw=0.3)
     plot_cratons(ax, model, cratons, time, tr)
-    plot_boundaries(ax, model, time, tr, halo=halo)
+    plot_boundaries(ax, model, time, tr, halo=halo, teeth=teeth)
     if dep is not None and len(dep):
         nl, na, nc, ol, oa, oc = deposit_layers(model, dep, time, window)
         # ``emphasise_new``: the deposits forming at the time shown are the ones that test the

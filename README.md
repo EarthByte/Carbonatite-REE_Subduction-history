@@ -55,7 +55,7 @@ plate model manager for the plate models). Paths to the subducted-volatile grids
 `config/config.yaml`, where they appear as placeholders; scripts 01b and 15 skip their rift parts when the rift
 outlines of the companion papers are absent.
 
-    python scripts/00_fetch_data.py && python scripts/01_build_deposits.py
+    python scripts/00_fetch_data.py && python scripts/00b_correct_plate_models.py && python scripts/01_build_deposits.py
     python scripts/44_shirmard_cratons.py && python scripts/51_ecm1_crust.py
     python scripts/72_kimberlite_set.py && python scripts/89_carbonatite_set.py
     python scripts/02_sample_kinematics.py --deposits deposits_carb26 --classes CARB AIREE KIMB PCU \

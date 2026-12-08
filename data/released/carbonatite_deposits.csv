@@ -1,8 +1,8 @@
 dep_id,name,country,lon,lat,dclass,subtype,age_ma,age_min_ma,age_max_ma,age_basis,metal_mt,ore_mt,source,source_id,pid,poly_begin_ma,pid_pm,poly_begin_pm_ma,in_model_at_age,age_ref,cluster_id,w_cluster
-CARB26_00000,Dismal and Radian Ridge Nepheline Syenites,Antarctica,162.817,-78.2667,CARB,carbonatite occurrence,531,525.5,536.5,mineralisation,,,hwz2021_carbonatite,006-00-037,80121,410,80121,410,False,"Hall et al., 1995",CARB_c0000,1
+CARB26_00000,Dismal and Radian Ridge Nepheline Syenites,Antarctica,162.817,-78.2667,CARB,carbonatite occurrence,531,525.5,536.5,mineralisation,,,hwz2021_carbonatite,006-00-037,80121,531,80121,531,True,"Hall et al., 1995",CARB_c0000,1
 CARB26_00001,"St-Honore 						
 ",Canada,-71.07,48.55,CARB,carbonatite occurrence,582.1,580.3,583.9,mineralisation,,,hwz2021_carbonatite,031-00-147,10105,1500,10105,1500,True,"Tremblay et al., 2015",CARB_c0001,0.333333
-CARB26_00002,Rainy Creek (Libby),United States of America,-115.43,48.43,CARB,carbonatite occurrence,94,92.12,95.88,mineralisation,,,hwz2021_carbonatite,174-00-021,154,410,154,410,True,"S. S. Goldich, in Boettcher, 1967, p. 531",CARB_c0002,1
+CARB26_00002,Rainy Creek (Libby),United States of America,-115.43,48.43,CARB,carbonatite occurrence,94,92.12,95.88,mineralisation,,,hwz2021_carbonatite,174-00-021,154,1540,154,1540,True,"S. S. Goldich, in Boettcher, 1967, p. 531",CARB_c0002,1
 CARB26_00003,Rocky Boy Stock,United States of America,-109.73,48.17,CARB,carbonatite occurrence,52.9,50.3,55.5,mineralisation,,,hwz2021_carbonatite,174-00-026,101,2800,101,2800,True,"Marvin et al., 1980",CARB_c0003,1
 CARB26_00004,Kaiserstuhl,Germany,7.66667,48.0833,CARB,carbonatite occurrence,16.3,16.1,16.5,mineralisation,,,hwz2021_carbonatite,060-00-020,305,420,305,420,True,"Kraml et al., 2006",CARB_c0004,1
 CARB26_00005,"Firesand River 					
@@ -34,10 +34,10 @@ CARB26_00019,"Arvida (Chicoutimi)
 CARB26_00020,"Crevier 						
 ",Canada,-73,49.5,CARB,carbonatite occurrence,957.5,954.6,960.4,mineralisation,,,hwz2021_carbonatite,031-00-143,101,3900,101,3900,True,"Groulier et al., 2014",CARB_c0016,1
 CARB26_00021,"Ice River 						
-",Canada,-116.5,51.5,CARB,carbonatite occurrence,356.5,355.5,357.5,mineralisation,,,hwz2021_carbonatite,031-00-035,154,410,154,410,True,Heaman 2009,CARB_c0017,1
+",Canada,-116.5,51.5,CARB,carbonatite occurrence,356.5,355.5,357.5,mineralisation,,,hwz2021_carbonatite,031-00-035,154,1540,154,1540,True,Heaman 2009,CARB_c0017,1
 CARB26_00022,Tuva,Russia,92.5,51.3333,CARB,carbonatite occurrence,118,109,127,mineralisation,,,hwz2021_carbonatite,136-00-011,4101,600,4101,600,True,"Nikiforov et al., 2006",CARB_c0018,1
 CARB26_00023,Cahermore,Ireland,-10.05,51.06,CARB,carbonatite occurrence,296.88,296.82,296.94,mineralisation,,,hwz2021_carbonatite,077-00-003,315,420,315,420,True,Pracht & Timmerman 2004,CARB_c0019,1
-CARB26_00024,Three Valley Gap,Canada,-118.4,50.9333,CARB,carbonatite occurrence,360,352.8,367.2,mineralisation,,,hwz2021_carbonatite,031-00-175,16107,410,16107,410,True,"Pell, 1994",CARB_c0020,1
+CARB26_00024,Three Valley Gap,Canada,-118.4,50.9333,CARB,carbonatite occurrence,360,352.8,367.2,mineralisation,,,hwz2021_carbonatite,031-00-175,16107,770,16107,770,True,"Pell, 1994",CARB_c0020,1
 CARB26_00025,"Baie-Des-Moutons (Mutton Bay) 				
 ",Canada,-58.92,50.83,CARB,carbonatite occurrence,577,565.46,588.54,mineralisation,,,hwz2021_carbonatite,031-00-158,10105,1500,10105,1500,True,"Lalonde & Martin, 1983",CARB_c0021,1
 CARB26_00026,"Argor (James Bay Pyrochlore Deposit; Alpha-B Deposit; Southbluff Creek; James Bay Lowlands-North) 
@@ -59,7 +59,7 @@ CARB26_00036,"Clay-Howells
 ",Canada,-82.08,49.83,CARB,carbonatite occurrence,1072,1056,1088,mineralisation,,,hwz2021_carbonatite,031-00-065,101,3900,101,3900,True,"Bell & Blenkinsop, 1980",CARB_c0028,0.5
 CARB26_00037,"Kharly
 ",Russia,96.53,50.57,CARB,carbonatite occurrence,404,384,424,mineralisation,,,hwz2021_carbonatite,136-08-018,4101,600,4101,600,True,"Yashina & Borisevich, 1966",CARB_c0027,0.5
-CARB26_00038,Ravalli and Lemhi Counties,United States of America,-113.33,45.5,CARB,carbonatite occurrence,99,97.02,100.98,mineralisation,,,hwz2021_carbonatite,174-00-040,154,410,154,410,True,"Jaffe et al., 1959",CARB_c0030,1
+CARB26_00038,Ravalli and Lemhi Counties,United States of America,-113.33,45.5,CARB,carbonatite occurrence,99,97.02,100.98,mineralisation,,,hwz2021_carbonatite,174-00-040,154,1540,154,1540,True,"Jaffe et al., 1959",CARB_c0030,1
 CARB26_00039,"Oka 							
 ",Canada,-74,45.5,CARB,carbonatite occurrence,117,114.66,119.34,mineralisation,,,hwz2021_carbonatite,031-00-121,10106,1250,10106,1250,True,,CARB_c0031,1
 CARB26_00040,"Francon Quarry - Orleans (Eastview) 				
@@ -176,24 +176,24 @@ CARB26_00124,"Nizhnesayanskii (Lower Sayan, Beloziminskii)",Russia,100.52,53.52,
 CARB26_00125,"Verkhnesayanskii (Sredneziminskii) 
 ",Russia,100.42,53.45,CARB,carbonatite occurrence,725,700,750,mineralisation,,,hwz2021_carbonatite,136-07-003,401,1000,401,1000,True,"Kononova, 1976",CARB_c0095,0.333333
 CARB26_00126,"Barchinskii 
-",Kazakhstan,68.42,53.25,CARB,carbonatite occurrence,547,536.06,557.94,mineralisation,,,hwz2021_carbonatite,084-00-003,458,310,458,310,False,"Nurlibayev, 1973",CARB_c0096,0.5
-CARB26_00127,Krasnomaiskii,Kazakhstan,68.83,53.17,CARB,carbonatite occurrence,563,551.74,574.26,mineralisation,,,hwz2021_carbonatite,084-00-005,458,310,458,310,False,"Nurlibayev, 1973",CARB_c0096,0.5
+",Kazakhstan,68.42,53.25,CARB,carbonatite occurrence,547,536.06,557.94,mineralisation,,,hwz2021_carbonatite,084-00-003,458,407,458,407,False,"Nurlibayev, 1973",CARB_c0096,0.5
+CARB26_00127,Krasnomaiskii,Kazakhstan,68.83,53.17,CARB,carbonatite occurrence,563,551.74,574.26,mineralisation,,,hwz2021_carbonatite,084-00-005,458,407,458,407,False,"Nurlibayev, 1973",CARB_c0096,0.5
 CARB26_00128,"Big Beaver House (Big Beaverhouse) 				
 ",Canada,-89.92,52.92,CARB,carbonatite occurrence,1093,1091.3,1094.7,mineralisation,,,hwz2021_carbonatite,031-00-046,101,3900,101,3900,True,Rukhlov & Bell (2010),CARB_c0097,0.5
 CARB26_00129,"Schryburt Lake 					
 ",Canada,-89.6,52.62,CARB,carbonatite occurrence,1083,1081.8,1084.2,mineralisation,,,hwz2021_carbonatite,031-00-047,101,3900,101,3900,True,Rukhlov & Bell (2010),CARB_c0097,0.5
 CARB26_00130,Tajno,Poland,22.8667,53.7,CARB,carbonatite occurrence,354,345,363,mineralisation,,,hwz2021_carbonatite,132-00-002,30202,4600,30202,4600,True,"Demaiffe et al., 2013",CARB_c0098,1
 CARB26_00131,"Verity (Lempriere) 						
-",Canada,-119.15,52.4,CARB,carbonatite occurrence,357,340,374,mineralisation,,,hwz2021_carbonatite,031-00-025,154,410,154,410,True,Rukhlov & Bell (2010),CARB_c0099,0.166667
-CARB26_00132,Paradise Lake,Canada,-119.1,52.4,CARB,carbonatite occurrence,363,355.74,370.26,mineralisation,,,hwz2021_carbonatite,031-00-171,154,410,154,410,True,"Pell, 1994",CARB_c0099,0.166667
-CARB26_00133,Howard Creek,Canada,-118.883,52.3833,CARB,carbonatite occurrence,205,197,213,mineralisation,,,hwz2021_carbonatite,031-00-170,154,410,154,410,True,"Pell, 1994",CARB_c0099,0.166667
-CARB26_00134,Mud Lake,Canada,-119.183,52.1333,CARB,carbonatite occurrence,328,298,358,mineralisation,,,hwz2021_carbonatite,031-00-173,154,410,154,410,True,"Pell, 1994",CARB_c0099,0.166667
+",Canada,-119.15,52.4,CARB,carbonatite occurrence,357,340,374,mineralisation,,,hwz2021_carbonatite,031-00-025,154,1540,154,1540,True,Rukhlov & Bell (2010),CARB_c0099,0.166667
+CARB26_00132,Paradise Lake,Canada,-119.1,52.4,CARB,carbonatite occurrence,363,355.74,370.26,mineralisation,,,hwz2021_carbonatite,031-00-171,154,1540,154,1540,True,"Pell, 1994",CARB_c0099,0.166667
+CARB26_00133,Howard Creek,Canada,-118.883,52.3833,CARB,carbonatite occurrence,205,197,213,mineralisation,,,hwz2021_carbonatite,031-00-170,154,1540,154,1540,True,"Pell, 1994",CARB_c0099,0.166667
+CARB26_00134,Mud Lake,Canada,-119.183,52.1333,CARB,carbonatite occurrence,328,298,358,mineralisation,,,hwz2021_carbonatite,031-00-173,154,1540,154,1540,True,"Pell, 1994",CARB_c0099,0.166667
 CARB26_00135,Zhidoy,Russia,103.03,52.05,CARB,carbonatite occurrence,680,660,700,mineralisation,,,hwz2021_carbonatite,136-07-004,401,1000,401,1000,True,"Kononova, 1976",CARB_c0100,1
 CARB26_00136,Yuzhnoe,Russia,107.067,51.9333,CARB,carbonatite occurrence,122,118,126,mineralisation,,,hwz2021_carbonatite,136-00-003,401,600,401,600,True,"Ripp et al., 2009",CARB_c0066,0.25
 CARB26_00137,Oshurkovo,Russia,107.483,51.9167,CARB,carbonatite occurrence,118,107,129,mineralisation,,,hwz2021_carbonatite,136-00-006,401,600,401,600,True,"Ripp et al., 2009",CARB_c0066,0.25
 CARB26_00138,Khaluta,Russia,107.167,51.85,CARB,carbonatite occurrence,130,129,131,mineralisation,,,hwz2021_carbonatite,136-00-004,401,600,401,600,True,"Ripp et al., 2009",CARB_c0066,0.25
 CARB26_00139,"Blue River Area 						
-",Canada,-119.15,52.4,CARB,carbonatite occurrence,357,340,374,mineralisation,,,hwz2021_carbonatite,031-00-024,154,410,154,410,True,Rukhlov & Bell (2010),CARB_c0099,0.166667
+",Canada,-119.15,52.4,CARB,carbonatite occurrence,357,340,374,mineralisation,,,hwz2021_carbonatite,031-00-024,154,1540,154,1540,True,Rukhlov & Bell (2010),CARB_c0099,0.166667
 CARB26_00140,Saizhenskii,Russia,112.45,54.12,CARB,carbonatite occurrence,306,294,318,mineralisation,,,hwz2021_carbonatite,136-03-025,401,600,401,600,True,"Andre'E va, 1982",CARB_c0101,1
 CARB26_00141,"Aillik 						
 ",Canada,-58.5,54.5,CARB,carbonatite occurrence,589.6,588.3,590.9,mineralisation,,,hwz2021_carbonatite,031-00-154,101,2000,101,2000,True,"Tappe et al., 2006",CARB_c0102,1
@@ -213,7 +213,7 @@ CARB26_00151,Loch Borralan,United Kingdom,-4.91667,58.05,CARB,carbonatite occurr
 CARB26_00152,Arbarastakh,Russia,131,56.75,CARB,carbonatite occurrence,690,662,718,mineralisation,,,hwz2021_carbonatite,136-01-027,4010,2600,4010,2600,True,"Glagolev and Korchagin, 1974",CARB_c0112,1
 CARB26_00153,Vesloe,Russia,114.5,56.6,CARB,carbonatite occurrence,593,589.5,596.5,mineralisation,,,hwz2021_carbonatite,136-00-007,401,600,401,600,True,"Ripp et al., 2009",CARB_c0113,0.5
 CARB26_00154,Pogranichnoe,Russia,115.083,56.5,CARB,carbonatite occurrence,624,621,627,mineralisation,,,hwz2021_carbonatite,136-00-008,401,600,401,600,False,"Ripp et al., 2009",CARB_c0113,0.5
-CARB26_00155,Aley,Canada,-123.75,56.45,CARB,carbonatite occurrence,372,364,380,mineralisation,,,hwz2021_carbonatite,031-00-167,154,410,154,410,True,"Chahmouradian et al., 2015",CARB_c0114,1
+CARB26_00155,Aley,Canada,-123.75,56.45,CARB,carbonatite occurrence,372,364,380,mineralisation,,,hwz2021_carbonatite,031-00-167,154,1540,154,1540,True,"Chahmouradian et al., 2015",CARB_c0114,1
 CARB26_00156,Vishnevogorskii,Russia,60.57,55.98,CARB,carbonatite occurrence,419,399,439,mineralisation,,,hwz2021_carbonatite,136-20-004,390,348,390,348,False,"Krasnobaev et al., 2010",CARB_c0115,1
 CARB26_00157,Vergil,Canada,-124.417,55.7167,CARB,carbonatite occurrence,357,340,374,mineralisation,,,hwz2021_carbonatite,031-00-168,16106,410,16106,410,True,Rukhlov & Bell (2010),CARB_c0116,0.5
 CARB26_00158,"Lonnie 							
@@ -226,7 +226,7 @@ CARB26_00161,Laiwu-Zibo (Central Shandong Province,China,117.833,36.1667,CARB,ca
 CARB26_00162,Kiiskii,Russia,88.53,54.92,CARB,carbonatite occurrence,251,239,263,mineralisation,,,hwz2021_carbonatite,136-09-006,401,600,401,600,True,"Plyusnin et al., 1990",CARB_c0120,1
 CARB26_00163,Weishan,China,117.2,34.75,CARB,carbonatite occurrence,110,107.8,112.2,mineralisation,,,hwz2021_carbonatite,035-00-148,601,2600,601,2600,True,"Zhang et al., 1995",CARB_c0121,1
 CARB26_00164,Yungul,Australia,127.933,-16.4,CARB,carbonatite occurrence,122,98,146,mineralisation,,,hwz2021_carbonatite,011-00-005,8011,3600,8011,3600,True,Alvin et al 2004,CARB_c0122,1
-CARB26_00165,Cerro Sapo							,Bolivia,-66.95,-17.02,CARB,carbonatite occurrence,100,98,102,mineralisation,,,hwz2021_carbonatite,022-00-002,201,450,201,450,True,"Schultz et al., 2004",CARB_c0123,1
+CARB26_00165,Cerro Sapo							,Bolivia,-66.95,-17.02,CARB,carbonatite occurrence,100,98,102,mineralisation,,,hwz2021_carbonatite,022-00-002,201,465,201,465,True,"Schultz et al., 2004",CARB_c0123,1
 CARB26_00166,Swartbooisdrif,Namibia,13.82,-17.33,CARB,carbonatite occurrence,749,734.02,763.98,mineralisation,,,hwz2021_carbonatite,116-00-003,701,2600,701,2600,True,"Verwoerd, 1967",CARB_c0124,0.5
 CARB26_00167,Santo Antonio Da Barra (Rio Verde),Brazil,-50.7,-17.5,CARB,carbonatite occurrence,89.6,87.4,91.8,mineralisation,,,hwz2021_carbonatite,025-00-054,201,520,201,520,True,"Sgarbi et al., 2004",CARB_c0125,1
 CARB26_00168,Catalao II,Brazil,-47.87,-18.03,CARB,carbonatite occurrence,83,79,87,mineralisation,,,hwz2021_carbonatite,025-00-055,206,1000,206,1000,True,"Guarino et al., 2013",CARB_c0126,0.333333
@@ -236,11 +236,11 @@ CARB26_00171,Morro Preto South,Brazil,-51.804,-16.042,CARB,carbonatite occurrenc
 CARB26_00172,Serra Negra,Brazil,-46.83,-18.92,CARB,carbonatite occurrence,81.6,79.968,83.232,mineralisation,,,hwz2021_carbonatite,025-00-061,206,1000,206,1000,True,,CARB_c0129,0.333333
 CARB26_00173,Shawa,Zimbabwe,31.72,-19.2,CARB,carbonatite occurrence,209,193,225,mineralisation,,,hwz2021_carbonatite,181-00-007,77030,3600,77030,3600,True,"Nicolaysen et al., 1962",CARB_c0130,1
 CARB26_00174,Cummins Range,Australia,127.167,-19.2833,CARB,carbonatite occurrence,1009,993,1025,mineralisation,,,hwz2021_carbonatite,011-00-010,80103,1800,80103,1800,True,Downes et al 2016,CARB_c0131,1
-CARB26_00175,Sao Gotardo,Brazil,-46.1,-19.35,CARB,carbonatite occurrence,78.2,74.2,82.2,mineralisation,,,hwz2021_carbonatite,025-00-063,22054,1000,22054,1000,True,"Hasui & Cordani, 1968",CARB_c0132,1
+CARB26_00175,Sao Gotardo,Brazil,-46.1,-19.35,CARB,carbonatite occurrence,78.2,74.2,82.2,mineralisation,,,hwz2021_carbonatite,025-00-063,22054,1800,22054,1800,True,"Hasui & Cordani, 1968",CARB_c0132,1
 CARB26_00176,Araxa (Barreiro),Brazil,-46.95,-19.67,CARB,carbonatite occurrence,97.6,91.5,103.7,mineralisation,,,hwz2021_carbonatite,025-00-066,206,1000,206,1000,True,Sonoki & Garda 1988,CARB_c0133,0.5
 CARB26_00177,"Chishanya (Cheshanya, Cheshanyi)",Zimbabwe,32.3,-19.75,CARB,carbonatite occurrence,127,123,131,mineralisation,,,hwz2021_carbonatite,181-00-009,77030,3600,77030,3600,True,Lee 1974,CARB_c0134,1
 CARB26_00178,Tapira,Brazil,-46.83,-19.88,CARB,carbonatite occurrence,79.15,78.55,79.75,mineralisation,,,hwz2021_carbonatite,025-00-067,206,1000,206,1000,True,"Conceicao et al., 2020",CARB_c0133,0.5
-CARB26_00179,Okorusu,Namibia,16.77,-20.03,CARB,carbonatite occurrence,126.6,119.3,133.9,mineralisation,,,hwz2021_carbonatite,116-00-006,77013,650,77013,650,True,"Milner et al., 1995",CARB_c0135,1
+CARB26_00179,Okorusu,Namibia,16.77,-20.03,CARB,carbonatite occurrence,126.6,119.3,133.9,mineralisation,,,hwz2021_carbonatite,116-00-006,77013,900,77013,900,True,"Milner et al., 1995",CARB_c0135,1
 CARB26_00180,Salitre,Brazil,-46.78,-19.05,CARB,carbonatite occurrence,86.3,80.6,92,mineralisation,,,hwz2021_carbonatite,025-00-062,206,1000,206,1000,True,Sonoki & Garda 1988,CARB_c0129,0.333333
 CARB26_00181,Oas and Lofdal,Namibia,14.75,-20.35,CARB,carbonatite occurrence,756,754,758,mineralisation,,,hwz2021_carbonatite,116-00-014,701,2000,701,2000,True,"Hoffman et al., 1996",CARB_c0136,1
 CARB26_00182,Morro Preto North,Brazil,-51.756,-16.006,CARB,carbonatite occurrence,90,88.2,91.8,mineralisation,,,hwz2021_carbonatite,025-00-124,201,520,201,520,True,"Gibson et al., 1997",CARB_c0128,0.5
@@ -262,12 +262,12 @@ CARB26_00197,Kangankunde,Malawi,34.92,-15.12,CARB,carbonatite occurrence,123,117
 CARB26_00198,Kaluwe,Zambia,30.02,-15.18,CARB,carbonatite occurrence,113,109,117,mineralisation,,,hwz2021_carbonatite,180-00-006,77011,650,77011,650,True,"Turner & Rex, 1991",CARB_c0150,1
 CARB26_00199,Chilwa Island,Malawi,35.6,-15.33,CARB,carbonatite occurrence,136,129,143,mineralisation,,,hwz2021_carbonatite,103-00-031,713,550,713,550,True,Snelling 1965,CARB_c0137,0.333333
 CARB26_00200,Mbalizi,Tanzania,33.37,-8.92,CARB,carbonatite occurrence,122,114,130,mineralisation,,,hwz2021_carbonatite,163-00-039,701,1850,701,1850,True,"Pentel'kov and Voronovskiy, 1977",CARB_c0145,0.25
-CARB26_00201,Kalkfeld,Namibia,16.12,-20.8,CARB,carbonatite occurrence,242,235.5,248.5,mineralisation,,,hwz2021_carbonatite,116-00-010,77013,650,77013,650,True,"Kramm et al., 2017",CARB_c0151,0.5
+CARB26_00201,Kalkfeld,Namibia,16.12,-20.8,CARB,carbonatite occurrence,242,235.5,248.5,mineralisation,,,hwz2021_carbonatite,116-00-010,77013,900,77013,900,True,"Kramm et al., 2017",CARB_c0151,0.5
 CARB26_00202,Messum,Namibia,14.18,-21.38,CARB,carbonatite occurrence,126.8,125.5,128.1,mineralisation,,,hwz2021_carbonatite,116-00-017,701,600,701,600,True,"Milner et al., 1995",CARB_c0152,1
 CARB26_00203,Mundine Well,Australia,119.167,-21.7667,CARB,carbonatite occurrence,755,752,758,mineralisation,,,hwz2021_carbonatite,011-00-003,80101,3600,80101,3600,True,Wingate & Giddings 2000,CARB_c0153,1
 CARB26_00204,Lages (Fazenda Varela),Brazil,-50.25,-27.67,CARB,carbonatite occurrence,76,71,81,mineralisation,,,hwz2021_carbonatite,025-00-112,201,520,201,520,True,"Scheibe et al., 1985",CARB_c0154,1
 CARB26_00205,Anitapolis,Brazil,-49.15,-27.9,CARB,carbonatite occurrence,134,131.8,136.2,mineralisation,,,hwz2021_carbonatite,025-00-113,201,520,201,520,True,Sonoki & Garda 1988,CARB_c0155,0.5
-CARB26_00206,Chamais,Namibia,15.72,-27.93,CARB,carbonatite occurrence,37,36,38,mineralisation,,,hwz2021_carbonatite,116-00-038,77031,540,77031,540,True,"Mathias, 1974",CARB_c0156,1
+CARB26_00206,Chamais,Namibia,15.72,-27.93,CARB,carbonatite occurrence,37,36,38,mineralisation,,,hwz2021_carbonatite,116-00-038,77031,752,77031,752,True,"Mathias, 1974",CARB_c0156,1
 CARB26_00207,"Grootpenseiland and Marinkas Kwela (Grootpens Eiland, Marinkas Quellen)",Namibia,17.42,-28.17,CARB,carbonatite occurrence,529,505,553,mineralisation,,,hwz2021_carbonatite,116-00-042,77030,1000,77030,1000,True,"Smithies & Marsh, 1996",CARB_c0157,1
 CARB26_00208,Stukpan,South Africa,26.88,-28.4,CARB,carbonatite occurrence,1354,1343,1365,mineralisation,,,hwz2021_carbonatite,151-00-030,77030,3600,77030,3600,True,"Horstmann&Verwoerd, 1997",CARB_c0158,1
 CARB26_00209,Bull'S Run,South Africa,31.43,-28.75,CARB,carbonatite occurrence,1140,1105,1175,mineralisation,,,hwz2021_carbonatite,151-00-032,77030,1200,77030,1200,True,"Nicolaysen & Burger, 1965",CARB_c0159,1
@@ -281,11 +281,11 @@ CARB26_00216,Kerguelen,Indian Ocean,69.5333,-49.25,CARB,carbonatite occurrence,2
 CARB26_00217,Sapukai (Sapucai; Sapucay),Paraguay,-25.68,-56.97,CARB,carbonatite occurrence,128.6,126.6,130.6,mineralisation,,,hwz2021_carbonatite,130-00-017,815,16.7,815,16.7,False,"Speziale et al., 2020",CARB_c0167,1
 CARB26_00218,Prince Charles Mountains,Antarctica,67.93,-70.73,CARB,carbonatite occurrence,122.1,120.8,123.4,mineralisation,,,hwz2021_carbonatite,006-00-062,803,1700,803,1700,True,"Belyatsky et al., 2008",CARB_c0168,1
 CARB26_00219,Mountain Pass,United States of America,-115.53,35.48,CARB,carbonatite occurrence,1396,1380,1412,mineralisation,,,hwz2021_carbonatite,174-00-053,10102,1700,10102,1700,True,"Poletti et al., 2016",CARB_c0169,1
-CARB26_00220,Picada dos Tocos,Brazil,-53.416,-30.545,CARB,carbonatite occurrence,603.2,598.7,607.7,mineralisation,,,hwz2021_carbonatite,025-00-118,202,520,202,520,False,"Cerva-Alves et al., 2017",CARB_c0170,1
+CARB26_00220,Picada dos Tocos,Brazil,-53.416,-30.545,CARB,carbonatite occurrence,603.2,598.7,607.7,mineralisation,,,hwz2021_carbonatite,025-00-118,202,700,202,700,True,"Cerva-Alves et al., 2017",CARB_c0170,1
 CARB26_00221,"Dicker Willem (Garubberg, Garub Berg, Great Tigerberg)",Namibia,16.02,-26.47,CARB,carbonatite occurrence,49.8,49,50.6,mineralisation,,,hwz2021_carbonatite,116-00-026,77030,1000,77030,1000,True,"Reid et al., 1990",CARB_c0171,1
 CARB26_00222,Gross Brukkaros,Namibia,17.83,-25.87,CARB,carbonatite occurrence,77,75,79,mineralisation,,,hwz2021_carbonatite,116-00-024,77030,1850,77030,1850,True,"Reid et al., 1990",CARB_c0172,1
 CARB26_00223,Premier Mine,South Africa,28.43,-25.42,CARB,carbonatite occurrence,1153.3,1148,1158.6,mineralisation,,,hwz2021_carbonatite,151-00-022,77030,3600,77030,3600,True,"Tappe et al., 2018",CARB_c0173,1
-CARB26_00224,Eureka,Namibia,15.32,-21.97,CARB,carbonatite occurrence,500,480,520,mineralisation,,,hwz2021_carbonatite,116-00-019,77013,650,77013,650,True,"Burger et al., 1965",CARB_c0174,0.5
+CARB26_00224,Eureka,Namibia,15.32,-21.97,CARB,carbonatite occurrence,500,480,520,mineralisation,,,hwz2021_carbonatite,116-00-019,77013,900,77013,900,True,"Burger et al., 1965",CARB_c0174,0.5
 CARB26_00225,Chiriguelo (Cerro Cora; Juan Caballero I),Paraguay,-55.95,-22.65,CARB,carbonatite occurrence,128,123,133,mineralisation,,,hwz2021_carbonatite,130-00-006,201,520,201,520,True,Eby & Mariano (1992),CARB_c0175,0.5
 CARB26_00226,Cerro Sarambi (Juan Caballero Ii) 	,Paraguay,-56.25,-22.75,CARB,carbonatite occurrence,139.1,138.6,139.6,mineralisation,,,hwz2021_carbonatite,130-00-007,201,520,201,520,True,"Comin-Chiaramonti et al., 2007",CARB_c0175,0.5
 CARB26_00227,Mud Tank,Australia,134.267,-23.0167,CARB,carbonatite occurrence,731,730.8,731.2,mineralisation,,,hwz2021_carbonatite,011-00-020,80103,1800,80103,1800,True,"Gain et al., 2019",CARB_c0176,1
@@ -306,18 +306,18 @@ CARB26_00241,Mosonik,Tanzania,35.85,-2.57,CARB,carbonatite occurrence,1.28,1.23,
 CARB26_00242,Shombole (Shompole),Kenya,36.1,-2.15,CARB,carbonatite occurrence,2,1.95,2.05,mineralisation,,,hwz2021_carbonatite,085-00-070,712,750,712,750,True,"Fairhead et al., 1972",CARB_c0186,1
 CARB26_00243,Catanda,Angola,14.43,-11.68,CARB,carbonatite occurrence,1.3,1.22,1.38,mineralisation,,,hwz2021_carbonatite,005-00-008,701,2600,701,2600,True,"Giuliani et al., 2017",CARB_c0187,1
 CARB26_00244,Lueshe,Congo (Democratic Republic),29.15,-0.98,CARB,carbonatite occurrence,798.5,793.6,803.4,mineralisation,,,hwz2021_carbonatite,038-00-003,701,1375,701,1375,True,Midende et al 2014,CARB_c0188,0.5
-CARB26_00245,Maoniuping,China,101.867,27.8333,CARB,carbonatite occurrence,12.99,12.05,13.93,mineralisation,,,hwz2021_carbonatite,035-00-046,6024,700,6024,700,True,"Tian et al., 2008",CARB_c0189,1
-CARB26_00246,Samchampi,India,93.4,26.2,CARB,carbonatite occurrence,105,102.9,107.1,mineralisation,,,hwz2021_carbonatite,072-00-027,5011,700,5011,700,True,"Sarkar et al., 1996",CARB_c0190,1
-CARB26_00247,Jasra,India,92.5167,26.0167,CARB,carbonatite occurrence,106.8,106,107.6,mineralisation,,,hwz2021_carbonatite,072-00-028,5011,700,5011,700,True,"Srivastava et al., 2019",CARB_c0191,1
+CARB26_00245,Maoniuping,China,101.867,27.8333,CARB,carbonatite occurrence,12.99,12.05,13.93,mineralisation,,,hwz2021_carbonatite,035-00-046,6024,900,6024,900,True,"Tian et al., 2008",CARB_c0189,1
+CARB26_00246,Samchampi,India,93.4,26.2,CARB,carbonatite occurrence,105,102.9,107.1,mineralisation,,,hwz2021_carbonatite,072-00-027,5011,919,5011,919,True,"Sarkar et al., 1996",CARB_c0190,1
+CARB26_00247,Jasra,India,92.5167,26.0167,CARB,carbonatite occurrence,106.8,106,107.6,mineralisation,,,hwz2021_carbonatite,072-00-028,5011,919,5011,919,True,"Srivastava et al., 2019",CARB_c0191,1
 CARB26_00248,Sarnu-Dandali,India,71.8667,25.7333,CARB,carbonatite occurrence,66.3,65.9,66.7,mineralisation,,,hwz2021_carbonatite,072-00-006,50101,1000,50101,1000,True,"Sheth et al., 2017",CARB_c0192,1
-CARB26_00249,Sung Valley,India,92.1167,25.5667,CARB,carbonatite occurrence,107.2,106.4,108,mineralisation,,,hwz2021_carbonatite,072-00-029,5011,700,5011,700,True,"Ray et al., 1999",CARB_c0193,1
+CARB26_00249,Sung Valley,India,92.1167,25.5667,CARB,carbonatite occurrence,107.2,106.4,108,mineralisation,,,hwz2021_carbonatite,072-00-029,5011,919,5011,919,True,"Ray et al., 1999",CARB_c0193,1
 CARB26_00250,Uyaynah Area,United Arab Emirates,56.3,25.5333,CARB,carbonatite occurrence,103.2,102,104.4,mineralisation,,,hwz2021_carbonatite,172-00-004,5031,550,5031,550,True,"Grantham et al., 2003",CARB_c0194,1
 CARB26_00251,Kirumba,Congo (Democratic Republic),29.3,-1.08,CARB,carbonatite occurrence,803,781,825,mineralisation,,,hwz2021_carbonatite,038-00-004,701,1375,701,1375,True,"Kampunzu et al., 1998",CARB_c0188,0.5
-CARB26_00252,Central Yunnan Province,China,102,25.5,CARB,carbonatite occurrence,1685,1435,1935,mineralisation,,,hwz2021_carbonatite,035-00-062,6024,700,6024,700,False,"Zhang et al., 2003",CARB_c0195,1
+CARB26_00252,Central Yunnan Province,China,102,25.5,CARB,carbonatite occurrence,1685,1435,1935,mineralisation,,,hwz2021_carbonatite,035-00-062,6024,900,6024,900,False,"Zhang et al., 2003",CARB_c0195,1
 CARB26_00253,Mundwara,India,72.5167,24.8333,CARB,carbonatite occurrence,110.4,109.7,111.1,mineralisation,,,hwz2021_carbonatite,072-00-007,50101,1000,50101,1000,True,"Pande et al., 2016",CARB_c0196,1
 CARB26_00254,Newania,India,74.1333,24.5833,CARB,carbonatite occurrence,913,894,932,mineralisation,,,hwz2021_carbonatite,072-00-008,50101,3300,50101,3300,True,"Ray et al, 2013",CARB_c0197,1
 CARB26_00255,El Kahfa (Gabal/Gebel El Kahfa),Egypt,34.65,24.13,CARB,carbonatite occurrence,93,91,95,mineralisation,,,hwz2021_carbonatite,049-00-026,5905,780,5905,780,True,"Serencsits et al., 1979",CARB_c0198,1
-CARB26_00256,Jijie,China,103.25,23.25,CARB,carbonatite occurrence,204,199.92,208.08,mineralisation,,,hwz2021_carbonatite,035-00-068,6024,700,6024,700,True,"Xia et al., 2004",CARB_c0199,1
+CARB26_00256,Jijie,China,103.25,23.25,CARB,carbonatite occurrence,204,199.92,208.08,mineralisation,,,hwz2021_carbonatite,035-00-068,6024,900,6024,900,True,"Xia et al., 2004",CARB_c0199,1
 CARB26_00257,Purulia,India,86.3667,23.0333,CARB,carbonatite occurrence,748,724,772,mineralisation,,,hwz2021_carbonatite,072-00-037,50102,1800,50102,1800,True,"Basu & Bhattacharya, 2014",CARB_c0200,1
 CARB26_00258,Nigrub El Fogani (Nigrub El Fokani),Egypt,34.95,22.85,CARB,carbonatite occurrence,142,139,145,mineralisation,,,hwz2021_carbonatite,049-00-039,5905,780,5905,780,True,"Serencsits et al., 1979",CARB_c0201,1
 CARB26_00259,Mashan,China,109.55,22.7167,CARB,carbonatite occurrence,155,151.9,158.1,mineralisation,,,hwz2021_carbonatite,035-00-174,602,2600,602,2600,True,"Guo et al., 2001",CARB_c0202,1
@@ -341,12 +341,12 @@ CARB26_00276,Huayangchuan,China,109.833,34.2,CARB,carbonatite occurrence,209,206
 CARB26_00277,Lemitar Mountains,United States of America,-106.98,34.17,CARB,carbonatite occurrence,449,433,465,mineralisation,,,hwz2021_carbonatite,174-00-097,10104,1670,10104,1670,True,"McMillan & McLemore, 2004",CARB_c0216,1
 CARB26_00278,Huanglongpu,China,109.833,34.1667,CARB,carbonatite occurrence,206,201.88,210.12,mineralisation,,,hwz2021_carbonatite,035-00-074,601,1800,601,1800,True,"Huang et al., 1984",CARB_c0215,0.5
 CARB26_00279,"Tamazert (Tamazeght, Bou Agrao)",Morocco,-4.65,32.57,CARB,carbonatite occurrence,44,40,48,mineralisation,,,hwz2021_carbonatite,113-00-008,706,600,706,600,True,"Tisserant et al., 1976",CARB_c0217,1
-CARB26_00280,Miaoya,China,109.917,32.4833,CARB,carbonatite occurrence,434.3,431.1,437.5,mineralisation,,,hwz2021_carbonatite,035-00-070,6024,700,6024,700,True,"Zhu et al., 2016",CARB_c0218,0.333333
-CARB26_00281,Pinghe,China,106.717,32.45,CARB,carbonatite occurrence,462,452.76,471.24,mineralisation,,,hwz2021_carbonatite,035-00-043,6024,700,6024,700,True,Zhou et al 1996,CARB_c0219,1
-CARB26_00282,Shaxiongdong,China,110.317,32.15,CARB,carbonatite occurrence,441.8,439.6,444,mineralisation,,,hwz2021_carbonatite,035-00-071,6024,700,6024,700,True,"Xu et al., 2008",CARB_c0218,0.333333
+CARB26_00280,Miaoya,China,109.917,32.4833,CARB,carbonatite occurrence,434.3,431.1,437.5,mineralisation,,,hwz2021_carbonatite,035-00-070,6024,900,6024,900,True,"Zhu et al., 2016",CARB_c0218,0.333333
+CARB26_00281,Pinghe,China,106.717,32.45,CARB,carbonatite occurrence,462,452.76,471.24,mineralisation,,,hwz2021_carbonatite,035-00-043,6024,900,6024,900,True,Zhou et al 1996,CARB_c0219,1
+CARB26_00282,Shaxiongdong,China,110.317,32.15,CARB,carbonatite occurrence,441.8,439.6,444,mineralisation,,,hwz2021_carbonatite,035-00-071,6024,900,6024,900,True,"Xu et al., 2008",CARB_c0218,0.333333
 CARB26_00283,Namjagbarwa,China,95,29.5,CARB,carbonatite occurrence,5.5,4.5,6.5,mineralisation,,,hwz2021_carbonatite,035-00-037,501,600,501,600,True,"Liu, 1997",CARB_c0220,1
 CARB26_00284,Unnamed,Libya,23.67,22.25,CARB,carbonatite occurrence,28.2,27.2,29.2,mineralisation,,,hwz2021_carbonatite,097-00-008,715,1801,715,1801,True,"Conticelli et al., 1995",CARB_c0221,1
-CARB26_00285,Swangkre,India,90.8333,25.5,CARB,carbonatite occurrence,105.2,104.7,105.7,mineralisation,,,hwz2021_carbonatite,072-00-031,5011,700,5011,700,True,"Heaman et al., 2002",CARB_c0222,1
+CARB26_00285,Swangkre,India,90.8333,25.5,CARB,carbonatite occurrence,105.2,104.7,105.7,mineralisation,,,hwz2021_carbonatite,072-00-031,5011,919,5011,919,True,"Heaman et al., 2002",CARB_c0222,1
 CARB26_00286,Mansouri (Gabal Mansouri),Egypt,33.62,22.05,CARB,carbonatite occurrence,131.6,121.6,141.6,mineralisation,,,hwz2021_carbonatite,049-00-045,5904,850,5904,850,True,Hashad & El Reedy (1979),CARB_c0223,1
 CARB26_00287,"Somanya, Kpong and Pore Areas",Ghana,0.1,6.15,CARB,carbonatite occurrence,592,590,594,mineralisation,,,hwz2021_carbonatite,061-00-001,760,1000,760,1000,True,"Attoh et al., 2007",CARB_c0224,1
 CARB26_00288,Toror,Uganda,34.2,2.83,CARB,carbonatite occurrence,15.5,15,16,mineralisation,,,hwz2021_carbonatite,170-00-014,712,750,712,750,True,"Snelling quoted by King et al., 1972",CARB_c0225,1
@@ -385,8 +385,8 @@ CARB26_00320,Samalpatti,India,78.45,12.4667,CARB,carbonatite occurrence,700,670,
 CARB26_00321,Sevattur,India,78.5333,12.4167,CARB,carbonatite occurrence,801,790,812,mineralisation,,,hwz2021_carbonatite,072-00-085,501,2700,501,2700,True,"Schleicher et al., 1997",CARB_c0248,0.5
 CARB26_00322,"Cape Verdes, Santiago",Atlantic Ocean,-23.63,15.07,CARB,carbonatite occurrence,20,19,21,mineralisation,,,hwz2021_carbonatite,010-13-008,714,126.7,714,126.7,True,"Gerlach et al., 1988",CARB_c0249,1
 CARB26_00323,Pakkanadu and Mulakkadu,India,77.8,11.7167,CARB,carbonatite occurrence,771,769,773,mineralisation,,,hwz2021_carbonatite,072-00-089,501,2700,501,2700,True,"Moralev et al., 1975",CARB_c0250,1
-CARB26_00324,Ondurukurume,Namibia,16.2544,-20.7697,CARB,10,129,129,129,mineralisation,,8,usgs_carbonatite,43,77013,650,77013,650,True,,CARB_c0151,0.5
-CARB26_00325,Eureka,Namibia,15.2636,-22.0558,CARB,10,500,500,500,mineralisation,,0.03,usgs_carbonatite,41,77013,650,77013,650,True,,CARB_c0174,0.5
+CARB26_00324,Ondurukurume,Namibia,16.2544,-20.7697,CARB,10,129,129,129,mineralisation,,8,usgs_carbonatite,43,77013,900,77013,900,True,,CARB_c0151,0.5
+CARB26_00325,Eureka,Namibia,15.2636,-22.0558,CARB,10,500,500,500,mineralisation,,0.03,usgs_carbonatite,41,77013,900,77013,900,True,,CARB_c0174,0.5
 CARB26_00326,Mushgai-Khudag,Mongolia,104.051,44.4008,CARB,10,140,140,140,mineralisation,,367,usgs_carbonatite,40,430,250,430,250,True,,CARB_c0053,0.25
 CARB26_00327,Bou Naga,Mauritania,-13.3167,18.9833,CARB,10,680,680,680,mineralisation,,0.1,usgs_carbonatite,38,714,600,714,600,False,,CARB_c0251,1
 CARB26_00328,Chuktukonskoye,Russia,99.2875,59.4853,CARB,10,230,230,230,mineralisation,,455,usgs_carbonatite,45,401,3300,401,3300,True,,CARB_c0106,0.5
@@ -395,16 +395,16 @@ CARB26_00330,Sandkopfsdrif,South Africa,17.9419,-30.8842,CARB,10,55,55,55,minera
 CARB26_00331,Sukulu,Uganda,34.1583,-0.625,CARB,10,25,25,25,mineralisation,,230.7,usgs_carbonatite,54,712,3600,712,3600,True,,CARB_c0232,0.166667
 CARB26_00332,Iron Hill,United States,-106.709,38.2347,CARB,10,570,570,570,mineralisation,,655.6,usgs_carbonatite,57,10103,1750,10103,1750,True,,CARB_c0043,0.5
 CARB26_00333,Khibiny,Russia,34.2389,67.7578,CARB,10,366,366,366,mineralisation,,,usgs_carbonatite,46,30202,4600,30202,4600,True,,CARB_c0067,0.111111
-CARB26_00334,Maoniuping,China,101.978,28.4567,CARB,10,40,40,40,mineralisation,,62.3,usgs_carbonatite,25,6024,700,6024,700,True,,CARB_c0253,1
+CARB26_00334,Maoniuping,China,101.978,28.4567,CARB,10,40,40,40,mineralisation,,62.3,usgs_carbonatite,25,6024,900,6024,900,True,,CARB_c0253,1
 CARB26_00335,Mabounie,Gabon,10.3689,-0.592778,CARB,10,660,660,660,mineralisation,,380,usgs_carbonatite,30,701,3600,701,3600,True,,CARB_c0233,0.5
 CARB26_00336,Bonga,Angola,13.9672,-14.2681,CARB,10,130,130,130,mineralisation,,824,usgs_carbonatite,1,701,2600,701,2600,True,,CARB_c0148,0.5
 CARB26_00337,Serra Negra,Brazil,-46.8867,-18.9203,CARB,10,82,82,82,mineralisation,,200,usgs_carbonatite,10,206,1000,206,1000,True,,CARB_c0129,0.333333
 CARB26_00338,Karonge,Burundi,29.4492,-3.50222,CARB,10,587,587,587,mineralisation,,0.2,usgs_carbonatite,12,712,1375,712,1375,True,,CARB_c0254,1
 CARB26_00339,Argor,Canada,-80.5794,50.7253,CARB,10,1655,1655,1655,mineralisation,,56.2,usgs_carbonatite,15,101,3900,101,3900,True,,CARB_c0022,0.5
 CARB26_00340,Bingo,Democratic Republic of Congo,29.3169,0.529722,CARB,10,558,558,558,mineralisation,,7,usgs_carbonatite,28,701,2600,701,2600,True,,CARB_c0255,1
-CARB26_00341,Upper Fir,Canada,-119.175,52.3094,CARB,10,360,360,360,mineralisation,,26.45,usgs_carbonatite,14,154,410,154,410,True,,CARB_c0099,0.166667
-CARB26_00342,Miaoya,China,110.201,32.2503,CARB,10,265,265,265,mineralisation,,71.5,usgs_carbonatite,26,6024,700,6024,700,True,,CARB_c0218,0.333333
-CARB26_00343,Dalucao,China,101.852,27.1675,CARB,10,10.4,10.4,10.4,mineralisation,,0.76,usgs_carbonatite,24,6024,700,6024,700,True,,CARB_c0256,1
+CARB26_00341,Upper Fir,Canada,-119.175,52.3094,CARB,10,360,360,360,mineralisation,,26.45,usgs_carbonatite,14,154,1540,154,1540,True,,CARB_c0099,0.166667
+CARB26_00342,Miaoya,China,110.201,32.2503,CARB,10,265,265,265,mineralisation,,71.5,usgs_carbonatite,26,6024,900,6024,900,True,,CARB_c0218,0.333333
+CARB26_00343,Dalucao,China,101.852,27.1675,CARB,10,10.4,10.4,10.4,mineralisation,,0.76,usgs_carbonatite,24,6024,900,6024,900,True,,CARB_c0256,1
 CARB26_00344,St. Honore,Canada,-71.1492,48.5353,CARB,10,643,643,643,mineralisation,,47.2,usgs_carbonatite,22,10105,1500,10105,1500,True,,CARB_c0001,0.333333
 AIREE26_00345,Dara-Pioz,Tajikistan,70.7333,39.4167,AIREE,alk-ig,328.88,298.9,358.86,interval,,,usgs_ree,173,4671,410,4671,410,True,,AIREE_c0000,1
 AIREE26_00346,Flowers Bay,Canada,-59.8333,55.6667,AIREE,alk-ig,1262,1255,1269,mineralisation,,,usgs_ree,180,101,3900,101,3900,True,,AIREE_c0001,1
@@ -415,12 +415,12 @@ AIREE26_00350,Ilomba,Malawi,33.1833,-9.51667,AIREE,alk-ig,721.55,443.1,1000,inte
 AIREE26_00351,Jabal Archenu,Libya,24.7167,22.2667,AIREE,alk-ig,34.29,2.58,66,interval,,,usgs_ree,190,715,1050,715,1050,True,,AIREE_c0006,1
 AIREE26_00352,Junguni,Malawi,35.2833,-15.0333,AIREE,alk-ig,131,100.5,161.5,interval,,,usgs_ree,196,713,550,713,550,True,,AIREE_c0007,1
 AIREE26_00353,Karaganskii,Kyrgyzstan,70,39.75,AIREE,alk-ig,305.381,251.902,358.86,interval,,,usgs_ree,198,4671,410,4671,410,True,,AIREE_c0008,1
-AIREE26_00354,Cida,China,102.083,27,AIREE,alk-ig,230,230,230,mineralisation,,,usgs_ree,170,6024,700,6024,700,True,,AIREE_c0009,1
+AIREE26_00354,Cida,China,102.083,27,AIREE,alk-ig,230,230,230,mineralisation,,,usgs_ree,170,6024,900,6024,900,True,,AIREE_c0009,1
 AIREE26_00355,Gremyakha-Vyrmes,Russia,32.4667,68.6333,AIREE,alk-ig,1750,1710,1790,mineralisation,,,usgs_ree,183,30202,4600,30202,4600,True,,AIREE_c0010,1
 AIREE26_00356,Churuata,Venezuela,-65.4667,3.45,AIREE,alk-ig,1300,1300,1300,mineralisation,,,usgs_ree,169,201,1980,201,1980,True,,AIREE_c0011,1
 AIREE26_00357,Burpalinskii (Burpala),Russia,110.75,56.55,AIREE,alk-ig,326,325,327,mineralisation,,,usgs_ree,165,401,600,401,600,True,,AIREE_c0012,1
 CARB26_00358,Sokli,Finland,29.25,67.75,CARB,carb-re,363,334,392,mineralisation,,,usgs_ree,142,30202,4600,30202,4600,True,,CARB_c0089,0.5
-AIREE26_00359,Karsakpai,Kazakhstan,66.4167,47.8833,AIREE,alk-ig,406.545,393.47,419.62,interval,,,usgs_ree,199,458,310,458,310,False,,AIREE_c0013,1
+AIREE26_00359,Karsakpai,Kazakhstan,66.4167,47.8833,AIREE,alk-ig,406.545,393.47,419.62,interval,,,usgs_ree,199,458,407,458,407,True,,AIREE_c0013,1
 CARB26_00360,Tomtor,Russia,116.583,71,CARB,carb-re,395.351,347.439,443.263,interval,,,usgs_ree,146,401,2300,401,2300,True,,CARB_c0080,0.333333
 CARB26_00361,Twareietau,Guyana,-57,2,CARB,carb-re,1025,997,1053,mineralisation,,,usgs_ree,147,201,2250,201,2250,True,,CARB_c0227,0.5
 CARB26_00362,Yangibana,Australia,116.167,-23.8833,CARB,carb-re,1250,1250,1250,mineralisation,,,usgs_ree,149,80101,3600,80101,3600,True,,CARB_c0179,0.5
@@ -428,7 +428,7 @@ AIREE26_00363,Akitskii,Russia,110.367,56.0167,AIREE,alk-ig,199,199,199,mineralis
 AIREE26_00364,Amis Complex,Namibia,14.5,-21.1667,AIREE,alk-ig,121.8,100.5,143.1,interval,,,usgs_ree,154,701,600,701,600,True,,AIREE_c0015,0.5
 AIREE26_00365,Arenopolis (Areianopolis),Brazil,-51.5333,-16.3667,AIREE,alk-ig,104.55,66,143.1,interval,,,usgs_ree,155,201,520,201,520,True,,AIREE_c0016,1
 AIREE26_00366,Bokan Mountain (Ross-Adams),United States,-132.133,54.9167,AIREE,alk-ig,151,146,156,mineralisation,,,usgs_ree,160,16111,410,16111,410,True,,AIREE_c0017,1
-AIREE26_00367,Brandberg Complex,Namibia,14.55,-21.1333,AIREE,alk-ig,121.8,100.5,143.1,interval,,,usgs_ree,162,77013,650,77013,650,True,,AIREE_c0015,0.5
+AIREE26_00367,Brandberg Complex,Namibia,14.55,-21.1333,AIREE,alk-ig,121.8,100.5,143.1,interval,,,usgs_ree,162,77013,900,77013,900,True,,AIREE_c0015,0.5
 AIREE26_00368,Bunduk,Armenia,44.75,40.75,AIREE,alk-ig,36,36,36,mineralisation,,,usgs_ree,164,526,319,526,319,True,,AIREE_c0018,0.5
 AIREE26_00369,Chilembwe (Petauke),Zambia,31.6833,-13.9833,AIREE,alk-ig,493.925,486.85,501,interval,,,usgs_ree,168,77011,650,77011,650,True,,AIREE_c0019,1
 AIREE26_00370,Khaldzan-Buregtey,Mongolia,91.9667,48.4167,AIREE,alk-ig,385,380,390,mineralisation,,,usgs_ree,200,4101,600,4101,600,True,,AIREE_c0020,1
@@ -436,7 +436,7 @@ AIREE26_00371,Lovozero,Russia,34.75,67.7833,AIREE,alk-ig,386,374,398,mineralisat
 AIREE26_00372,"Pilansberg Complex (Pilanesberg, Pilaan's berg)",South Africa,27.0667,-25.2333,AIREE,alk-ig,1519.4,538.8,2500,interval,,,usgs_ree,234,77030,3600,77030,3600,True,,AIREE_c0022,1
 AIREE26_00373,Pocos de Caldas (Morro do Ferro),Brazil,-46.5667,-21.9167,AIREE,alk-ig,60.8,60.8,60.8,mineralisation,,,usgs_ree,235,201,520,201,520,True,,AIREE_c0023,1
 AIREE26_00374,Red Wine,Canada,-62.5833,54.0833,AIREE,alk-ig,1345,1270,1420,mineralisation,,,usgs_ree,238,101,3900,101,3900,True,,AIREE_c0024,0.5
-AIREE26_00375,Rexspar (Birch Island),Canada,-119.9,51.5667,AIREE,alk-ig,341.13,323.4,358.86,interval,,,usgs_ree,239,16107,410,16107,410,True,,AIREE_c0025,1
+AIREE26_00375,Rexspar (Birch Island),Canada,-119.9,51.5667,AIREE,alk-ig,341.13,323.4,358.86,interval,,,usgs_ree,239,16107,770,16107,770,True,,AIREE_c0025,1
 AIREE26_00376,Saima,China,124.2,40.9833,AIREE,alk-ig,231,217,245,mineralisation,,,usgs_ree,240,601,1800,601,1800,True,,AIREE_c0026,1
 AIREE26_00377,Seligdar,Russia,125.3,58.4,AIREE,alk-ig,769.4,538.8,1000,interval,,,usgs_ree,242,4010,2000,4010,2000,True,,AIREE_c0027,1
 AIREE26_00378,Shvanidzorskii,Armenia,46.3833,39,AIREE,alk-ig,38.5,37,40,mineralisation,,,usgs_ree,245,526,319,526,319,True,,AIREE_c0028,1
@@ -446,7 +446,7 @@ AIREE26_00381,Srednevorogovskii,Russia,90.0333,61.25,AIREE,alk-ig,546.5,526,567,
 AIREE26_00382,Strange Lake (Lac Brisson),Canada,-64.1167,56.3,AIREE,alk-ig,1271,1241,1301,mineralisation,,,usgs_ree,250,101,2700,101,2700,True,,AIREE_c0032,1
 AIREE26_00383,Synnyr,Russia,111.333,56.9167,AIREE,alk-ig,350,300,400,mineralisation,,,usgs_ree,253,401,600,401,600,True,,AIREE_c0033,1
 AIREE26_00384,Tezhsar,Armenia,44.65,40.6833,AIREE,alk-ig,38,37,39,mineralisation,,,usgs_ree,254,526,319,526,319,True,,AIREE_c0018,0.5
-AIREE26_00385,Tleumbetskii,Kazakhstan,77.0333,50.7667,AIREE,alk-ig,286.65,274.4,298.9,interval,,,usgs_ree,257,462,250,462,250,False,,AIREE_c0034,1
+AIREE26_00385,Tleumbetskii,Kazakhstan,77.0333,50.7667,AIREE,alk-ig,286.65,274.4,298.9,interval,,,usgs_ree,257,462,410,462,410,True,,AIREE_c0034,1
 AIREE26_00386,Topsails,Canada,-57,48.75,AIREE,alk-ig,421,414,428,mineralisation,,,usgs_ree,260,184,600,184,600,True,,AIREE_c0035,1
 AIREE26_00387,Pajarito Mountain,United States,-105.433,33.2333,AIREE,alk-ig,1519.4,538.8,2500,interval,,,usgs_ree,233,10104,1670,10104,1670,True,,AIREE_c0036,1
 AIREE26_00388,Nosy Komba,Madagascar,48.3333,-13.4667,AIREE,alk-ig,10.4,10.4,10.4,mineralisation,,,usgs_ree,232,702,550,702,550,True,,AIREE_c0037,1
@@ -491,7 +491,7 @@ CARB26_00426,Maicuru,Brazil,-54.2167,-0.466667,CARB,carb-re,1519.4,538.8,2500,in
 CARB26_00427,Wet Mountains,United States,-105.4,38.2,CARB,carb,512.825,486.85,538.8,interval,,,usgs_ree,104,10103,1750,10103,1750,True,,CARB_c0042,0.25
 CARB26_00428,Vuoriyarvi,Russia,30.1167,6.8,CARB,carb,391,380,402,mineralisation,,,usgs_ree,99,701,750,701,750,True,,CARB_c0268,1
 CARB26_00429,"Mushgai Khudag (Mushgia Khudag, Mushugai Khuduk, Mushugai-Hudag)",Mongolia,104,44.3333,CARB,carb,96.9527,66,127.905,interval,,,usgs_ree,60,430,250,430,250,True,,CARB_c0053,0.25
-CARB26_00430,North Fork area,United States,-114,45.4,CARB,carb,94.5,90,99,mineralisation,,,usgs_ree,68,154,410,154,410,True,,CARB_c0269,1
+CARB26_00430,North Fork area,United States,-114,45.4,CARB,carb,94.5,90,99,mineralisation,,,usgs_ree,68,154,1540,154,1540,True,,CARB_c0269,1
 CARB26_00431,Morro Dos Seis Lagos (Sao Gabriel da Cachoeira),Brazil,-66.4,0.633333,CARB,carb-re,104.55,66,143.1,interval,,,usgs_ree,134,201,1980,201,1980,True,,CARB_c0270,1
 CARB26_00432,Songwe Scarp,Tanzania,33.2667,-9.35,CARB,carb,104.55,91.6743,117.426,interval,,,usgs_ree,84,701,1850,701,1850,True,,CARB_c0145,0.25
 CARB26_00433,Tikshozerskii,Russia,31.6667,66.2833,CARB,carb,1519.4,538.8,2500,interval,,,usgs_ree,91,30202,4600,30202,4600,True,,CARB_c0264,0.5
@@ -536,7 +536,7 @@ KIMB23_00035,Africa 55,South Africa,30.6425,-21.5942,KIMB,unknown,1156,1132.88,1
 KIMB23_00036,Africa 56,South Africa,28.5247,-25.7583,KIMB,DM,1155,1131.9,1178.1,mineralisation,,,gernon2023_kimberlite,Tappe_56,77030,3600,77030,3600,True,,KIMB_c0013,0.125
 KIMB23_00037,Africa 57,South Africa,28.5153,-25.6736,KIMB,DM,1154,1130.92,1177.08,mineralisation,,,gernon2023_kimberlite,Tappe_57,77030,3600,77030,3600,True,,KIMB_c0013,0.125
 KIMB23_00038,E_Eurasia 58,India,77.2,14.9,KIMB,unknown,1153,1129.94,1176.06,mineralisation,,,gernon2023_kimberlite,Tappe_58,501,2700,501,2700,True,,KIMB_c0014,0.0322581
-KIMB23_00039,S_America 59,Brazil,-42.1938,-12.0133,KIMB,unknown,1152,1128.96,1175.04,mineralisation,,,gernon2023_kimberlite,Tappe_59,22054,1000,22054,1000,False,,KIMB_c0016,1
+KIMB23_00039,S_America 59,Brazil,-42.1938,-12.0133,KIMB,unknown,1152,1128.96,1175.04,mineralisation,,,gernon2023_kimberlite,Tappe_59,22054,1800,22054,1800,True,,KIMB_c0016,1
 KIMB23_00040,Africa 60,South Africa,28.5153,-25.6736,KIMB,DM,1151,1127.98,1174.02,mineralisation,,,gernon2023_kimberlite,Tappe_60,77030,3600,77030,3600,True,,KIMB_c0013,0.125
 KIMB23_00041,Africa 61,South Africa,28.5153,-25.6736,KIMB,DM,1150,1127,1173,mineralisation,,,gernon2023_kimberlite,Tappe_61,77030,3600,77030,3600,True,,KIMB_c0013,0.125
 KIMB23_00042,Africa 62,Tanzania,32.9037,-4.1837,KIMB,unknown,1149,1126.02,1171.98,mineralisation,,,gernon2023_kimberlite,Tappe_62,712,3600,712,3600,True,,KIMB_c0017,0.0625
@@ -635,7 +635,7 @@ KIMB23_00134,N_America 154,Canada,-76.141,49.4247,KIMB,NON-DM,1000,980,1020,mine
 KIMB23_00135,N_America 155,Canada,-81.7351,46.6422,KIMB,unknown,975,955.5,994.5,mineralisation,,,gernon2023_kimberlite,Tappe_155,101,3900,101,3900,True,,KIMB_c0011,0.5
 KIMB23_00136,E_Eurasia 156,India,77.2833,14.925,KIMB,unknown,968,948.64,987.36,mineralisation,,,gernon2023_kimberlite,Tappe_156,501,2700,501,2700,True,,KIMB_c0014,0.0322581
 KIMB23_00137,E_Eurasia 157,India,77.2917,14.942,KIMB,unknown,940,921.2,958.8,mineralisation,,,gernon2023_kimberlite,Tappe_157,501,2700,501,2700,True,,KIMB_c0014,0.0322581
-KIMB23_00138,E_Eurasia 158,India,82.7833,24.525,KIMB,unknown,919,900.62,937.38,mineralisation,,,gernon2023_kimberlite,Tappe_158,5011,700,5011,700,False,,KIMB_c0027,1
+KIMB23_00138,E_Eurasia 158,India,82.7833,24.525,KIMB,unknown,919,900.62,937.38,mineralisation,,,gernon2023_kimberlite,Tappe_158,5011,919,5011,919,True,,KIMB_c0027,1
 KIMB23_00139,Africa 159,South Africa,31.0885,-21.2049,KIMB,unknown,886,868.28,903.72,mineralisation,,,gernon2023_kimberlite,Tappe_159,77030,2600,77030,2600,True,,KIMB_c0028,0.25
 KIMB23_00140,Australia 160,Australia,121.872,-32.2544,KIMB,unknown,849,832.02,865.98,mineralisation,,,gernon2023_kimberlite,Tappe_160,80101,3600,80101,3600,True,,KIMB_c0029,1
 KIMB23_00141,Africa 161,Liberia,-10.4783,7.2965,KIMB,unknown,841,824.18,857.82,mineralisation,,,gernon2023_kimberlite,Tappe_161,714,2600,714,2600,True,,KIMB_c0030,0.5
@@ -651,11 +651,11 @@ KIMB23_00150,N_America 170,Canada,-78.5633,52.9007,KIMB,DM,790,774.2,805.8,miner
 KIMB23_00151,Australia 171,Australia,127.385,-14.435,KIMB,unknown,784,768.32,799.68,mineralisation,,,gernon2023_kimberlite,Tappe_171,8011,3600,8011,3600,True,,KIMB_c0033,0.25
 KIMB23_00152,E_Europe 172,Finland,29.4118,65.5161,KIMB,unknown,754,738.92,769.08,mineralisation,,,gernon2023_kimberlite,Tappe_172,30202,4600,30202,4600,True,,KIMB_c0036,1
 KIMB23_00153,Africa 173,South Africa,28.8917,-19.7898,KIMB,DM,750,735,765,mineralisation,,,gernon2023_kimberlite,Tappe_173,77030,3600,77030,3600,True,,KIMB_c0037,0.166667
-KIMB23_00154,S_America 174,Brazil,-39.4013,-10.9166,KIMB,DM,726,711.48,740.52,mineralisation,,,gernon2023_kimberlite,Tappe_174,22054,1000,22054,1000,True,,KIMB_c0038,0.25
+KIMB23_00154,S_America 174,Brazil,-39.4013,-10.9166,KIMB,DM,726,711.48,740.52,mineralisation,,,gernon2023_kimberlite,Tappe_174,22054,1800,22054,1800,True,,KIMB_c0038,0.25
 KIMB23_00155,S_America 175,Venezuela,-65.8155,6.3627,KIMB,DM,711.6,697.368,725.832,mineralisation,,,gernon2023_kimberlite,Tappe_175,201,2250,201,2250,True,,KIMB_c0039,1
 KIMB23_00156,Africa 176,Gabon,10.6878,-0.77614,KIMB,DM,708,693.84,722.16,mineralisation,,,gernon2023_kimberlite,Tappe_176,701,3600,701,3600,True,,KIMB_c0040,1
-KIMB23_00157,S_America 177,Brazil,-39.4,-10.9241,KIMB,DM,690,676.2,703.8,mineralisation,,,gernon2023_kimberlite,Tappe_177,22054,1000,22054,1000,True,,KIMB_c0038,0.25
-KIMB23_00158,S_America 178,Brazil,-39.4238,-10.9016,KIMB,DM,682,668.36,695.64,mineralisation,,,gernon2023_kimberlite,Tappe_178,22054,1000,22054,1000,True,,KIMB_c0038,0.25
+KIMB23_00157,S_America 177,Brazil,-39.4,-10.9241,KIMB,DM,690,676.2,703.8,mineralisation,,,gernon2023_kimberlite,Tappe_177,22054,1800,22054,1800,True,,KIMB_c0038,0.25
+KIMB23_00158,S_America 178,Brazil,-39.4238,-10.9016,KIMB,DM,682,668.36,695.64,mineralisation,,,gernon2023_kimberlite,Tappe_178,22054,1800,22054,1800,True,,KIMB_c0038,0.25
 KIMB23_00159,N_America 179,Canada,-80.2158,70.6961,KIMB,DM,672.7,659.246,686.154,mineralisation,,,gernon2023_kimberlite,Tappe_179,107,3900,107,3900,True,,KIMB_c0041,0.5
 KIMB23_00160,Africa 180,South Africa,30.6475,-21.5793,KIMB,unknown,670,656.6,683.4,mineralisation,,,gernon2023_kimberlite,Tappe_180,77030,2600,77030,2600,True,,KIMB_c0015,0.166667
 KIMB23_00161,E_Eurasia 181,Russia,112.677,66.3087,KIMB,DM,670,656.6,683.4,mineralisation,,,gernon2023_kimberlite,Tappe_181,401,2500,401,2500,True,,KIMB_c0042,0.047619
@@ -663,7 +663,7 @@ KIMB23_00162,Africa 182,Tanzania,33.7666,-5.2833,KIMB,DM,667,653.66,680.34,miner
 KIMB23_00163,N_America 183,Canada,-80.0634,70.5015,KIMB,DM,655,641.9,668.1,mineralisation,,,gernon2023_kimberlite,Tappe_183,107,3900,107,3900,True,,KIMB_c0041,0.5
 KIMB23_00164,N_America 184,Canada,-109.346,63.3697,KIMB,DM,650,637,663,mineralisation,,,gernon2023_kimberlite,Tappe_184,101,3900,101,3900,True,,KIMB_c0044,0.142857
 KIMB23_00165,Africa 185,Botswana,22.0205,-24.8995,KIMB,unknown,647,634.06,659.94,mineralisation,,,gernon2023_kimberlite,Tappe_185,77030,1800,77030,1800,True,,KIMB_c0045,0.333333
-KIMB23_00166,S_America 186,Brazil,-39.4088,-10.9069,KIMB,DM,641.7,628.866,654.534,mineralisation,,,gernon2023_kimberlite,Tappe_186,22054,1000,22054,1000,True,,KIMB_c0038,0.25
+KIMB23_00166,S_America 186,Brazil,-39.4088,-10.9069,KIMB,DM,641.7,628.866,654.534,mineralisation,,,gernon2023_kimberlite,Tappe_186,22054,1800,22054,1800,True,,KIMB_c0038,0.25
 KIMB23_00167,Africa 187,South Africa,28.3191,-22.9994,KIMB,DM,634,621.32,646.68,mineralisation,,,gernon2023_kimberlite,Tappe_187,77030,2600,77030,2600,True,,KIMB_c0007,0.05
 KIMB23_00168,N_America 188,Canada,-72.1975,52.823,KIMB,DM,631.6,618.968,644.232,mineralisation,,,gernon2023_kimberlite,Tappe_188,101,3900,101,3900,True,,KIMB_c0046,0.5
 KIMB23_00169,Africa 189,South Africa,29.3164,-22.4321,KIMB,DM,631,618.38,643.62,mineralisation,,,gernon2023_kimberlite,Tappe_189,77030,2600,77030,2600,True,,KIMB_c0047,0.111111
@@ -756,7 +756,7 @@ KIMB23_00255,N_America 275,Canada,-113.66,64.2025,KIMB,DM,500,490,510,mineralisa
 KIMB23_00256,Africa 276,Namibia,18.2,-27.95,KIMB,unknown,500,490,510,mineralisation,,,gernon2023_kimberlite,Tappe_276,77030,1000,77030,1000,True,,KIMB_c0069,0.333333
 KIMB23_00257,Africa 277,South Africa,28.3191,-22.9994,KIMB,DM,500,490,510,mineralisation,,,gernon2023_kimberlite,Tappe_277,77030,2600,77030,2600,True,,KIMB_c0007,0.05
 KIMB23_00258,Africa 278,South Africa,30.3983,-20.4749,KIMB,unknown,500,490,510,mineralisation,,,gernon2023_kimberlite,Tappe_278,77030,3600,77030,3600,True,,KIMB_c0063,0.5
-KIMB23_00259,E_Eurasia 279,China,113,31.3333,KIMB,unknown,493,483.14,502.86,mineralisation,,,gernon2023_kimberlite,Tappe_279,6024,700,6024,700,True,,KIMB_c0070,1
+KIMB23_00259,E_Eurasia 279,China,113,31.3333,KIMB,unknown,493,483.14,502.86,mineralisation,,,gernon2023_kimberlite,Tappe_279,6024,900,6024,900,True,,KIMB_c0070,1
 KIMB23_00260,Africa 280,South Africa,28.3189,-22.9536,KIMB,DM,493,483.14,502.86,mineralisation,,,gernon2023_kimberlite,Tappe_280,77030,2600,77030,2600,True,,KIMB_c0007,0.05
 KIMB23_00261,E_Europe 281,Russia,41.0849,65.3476,KIMB,DM,490,480.2,499.8,mineralisation,,,gernon2023_kimberlite,Tappe_281,30202,4600,30202,4600,True,,KIMB_c0049,0.142857
 KIMB23_00262,E_Eurasia 282,Russia,113.774,62.4369,KIMB,DM,486,476.28,495.72,mineralisation,,,gernon2023_kimberlite,Tappe_282,401,2400,401,2400,True,,KIMB_c0071,0.125
@@ -782,7 +782,7 @@ KIMB23_00281,N_America 301,Canada,-113.731,63.6915,KIMB,DM,448,439.04,456.96,min
 KIMB23_00282,E_Eurasia 302,China,108.3,26.95,KIMB,unknown,446,437.08,454.92,mineralisation,,,gernon2023_kimberlite,Tappe_302,6023,1000,6023,1000,True,,KIMB_c0076,1
 KIMB23_00283,N_America 303,Canada,-113.806,62.1384,KIMB,DM,441.4,432.572,450.228,mineralisation,,,gernon2023_kimberlite,Tappe_303,101,3900,101,3900,True,,KIMB_c0077,1
 KIMB23_00284,Africa 304,Namibia,19.7819,-28.3153,KIMB,unknown,440,431.2,448.8,mineralisation,,,gernon2023_kimberlite,Tappe_304,77030,1000,77030,1000,True,,KIMB_c0064,0.142857
-KIMB23_00285,N_America 305,Canada,-129.501,64.231,KIMB,DM,437,428.26,445.74,mineralisation,,,gernon2023_kimberlite,Tappe_305,154,410,154,410,False,,KIMB_c0078,1
+KIMB23_00285,N_America 305,Canada,-129.501,64.231,KIMB,DM,437,428.26,445.74,mineralisation,,,gernon2023_kimberlite,Tappe_305,154,1540,154,1540,True,,KIMB_c0078,1
 KIMB23_00286,N_America 306,Canada,-113.291,63.5167,KIMB,DM,435.4,426.692,444.108,mineralisation,,,gernon2023_kimberlite,Tappe_306,101,3900,101,3900,True,,KIMB_c0056,0.2
 KIMB23_00287,E_Eurasia 307,Russia,113.789,62.4505,KIMB,DM,433,424.34,441.66,mineralisation,,,gernon2023_kimberlite,Tappe_307,401,2400,401,2400,True,,KIMB_c0071,0.125
 KIMB23_00288,E_Eurasia 308,Russia,119.049,69.1069,KIMB,NON-DM,432,423.36,440.64,mineralisation,,,gernon2023_kimberlite,Tappe_308,401,2300,401,2300,True,,KIMB_c0079,1
@@ -801,7 +801,7 @@ KIMB23_00300,N_America 320,USA,-90.2014,37.7439,KIMB,unknown,397,389.06,404.94,m
 KIMB23_00301,E_Eurasia 321,Russia,119.981,69.9914,KIMB,NON-DM,394,386.12,401.88,mineralisation,,,gernon2023_kimberlite,Tappe_321,401,2300,401,2300,True,,KIMB_c0074,0.0833333
 KIMB23_00302,Africa 322,Namibia,18.1481,-27.7017,KIMB,unknown,392,384.16,399.84,mineralisation,,,gernon2023_kimberlite,Tappe_322,77030,1000,77030,1000,True,,KIMB_c0069,0.333333
 KIMB23_00303,E_Eurasia 323,Russia,112.725,66.4149,KIMB,DM,392,384.16,399.84,mineralisation,,,gernon2023_kimberlite,Tappe_323,401,2500,401,2500,True,,KIMB_c0042,0.047619
-KIMB23_00304,N_America 324,Canada,-116.963,51.7022,KIMB,unknown,391,383.18,398.82,mineralisation,,,gernon2023_kimberlite,Tappe_324,154,410,154,410,True,,KIMB_c0083,1
+KIMB23_00304,N_America 324,Canada,-116.963,51.7022,KIMB,unknown,391,383.18,398.82,mineralisation,,,gernon2023_kimberlite,Tappe_324,154,1540,154,1540,True,,KIMB_c0083,1
 KIMB23_00305,E_Europe 325,Russia,41.0533,65.3271,KIMB,DM,390,382.2,397.8,mineralisation,,,gernon2023_kimberlite,Tappe_325,30202,4600,30202,4600,True,,KIMB_c0049,0.142857
 KIMB23_00306,N_America 326,USA,-90.3153,37.8178,KIMB,unknown,388,380.24,395.76,mineralisation,,,gernon2023_kimberlite,Tappe_326,10105,1500,10105,1500,True,,KIMB_c0082,0.333333
 KIMB23_00307,E_Eurasia 327,Russia,119.329,70.2166,KIMB,NON-DM,387,379.26,394.74,mineralisation,,,gernon2023_kimberlite,Tappe_327,401,2300,401,2300,True,,KIMB_c0074,0.0833333
@@ -856,7 +856,7 @@ KIMB23_00355,E_Eurasia 375,Russia,111.676,66.1782,KIMB,DM,349,342.02,355.98,mine
 KIMB23_00356,E_Eurasia 376,Russia,116.759,68.2832,KIMB,NON-DM,344,337.12,350.88,mineralisation,,,gernon2023_kimberlite,Tappe_376,401,1920,401,1920,True,,KIMB_c0080,0.0909091
 KIMB23_00357,E_Eurasia 377,Russia,119.325,70.1467,KIMB,NON-DM,341,334.18,347.82,mineralisation,,,gernon2023_kimberlite,Tappe_377,401,2300,401,2300,True,,KIMB_c0074,0.0833333
 KIMB23_00358,E_Eurasia 378,Russia,112.315,66.4445,KIMB,DM,339,332.22,345.78,mineralisation,,,gernon2023_kimberlite,Tappe_378,401,2500,401,2500,True,,KIMB_c0042,0.047619
-KIMB23_00359,N_America 379,Canada,-123.751,56.4185,KIMB,unknown,334,327.32,340.68,mineralisation,,,gernon2023_kimberlite,Tappe_379,154,410,154,410,True,,KIMB_c0094,1
+KIMB23_00359,N_America 379,Canada,-123.751,56.4185,KIMB,unknown,334,327.32,340.68,mineralisation,,,gernon2023_kimberlite,Tappe_379,154,1540,154,1540,True,,KIMB_c0094,1
 KIMB23_00360,E_Eurasia 380,Russia,119.346,70.137,KIMB,NON-DM,332,325.36,338.64,mineralisation,,,gernon2023_kimberlite,Tappe_380,401,2300,401,2300,True,,KIMB_c0074,0.0833333
 KIMB23_00361,Africa 381,South Africa,29.3193,-24.2214,KIMB,unknown,330,323.4,336.6,mineralisation,,,gernon2023_kimberlite,Tappe_381,77030,3600,77030,3600,True,,KIMB_c0095,0.2
 KIMB23_00362,E_Eurasia 382,Russia,112.611,66.4159,KIMB,DM,329,322.42,335.58,mineralisation,,,gernon2023_kimberlite,Tappe_382,401,2500,401,2500,True,,KIMB_c0042,0.047619
@@ -897,7 +897,7 @@ KIMB23_00396,Africa 416,Botswana,24.7014,-24.5233,KIMB,DM,244,239.12,248.88,mine
 KIMB23_00397,Africa 417,Botswana,24.7014,-24.5233,KIMB,DM,243.7,238.826,248.574,mineralisation,,,gernon2023_kimberlite,Tappe_417,77030,3600,77030,3600,True,,KIMB_c0106,0.047619
 KIMB23_00398,Africa 418,Botswana,24.77,-24.5483,KIMB,DM,242,237.16,246.84,mineralisation,,,gernon2023_kimberlite,Tappe_418,77030,3600,77030,3600,True,,KIMB_c0106,0.047619
 KIMB23_00399,Africa 419,Botswana,24.7014,-24.5233,KIMB,DM,241,236.18,245.82,mineralisation,,,gernon2023_kimberlite,Tappe_419,77030,3600,77030,3600,True,,KIMB_c0106,0.047619
-KIMB23_00400,N_America 420,Canada,-114.997,50.0875,KIMB,DM,241,236.18,245.82,mineralisation,,,gernon2023_kimberlite,Tappe_420,154,410,154,410,True,,KIMB_c0108,1
+KIMB23_00400,N_America 420,Canada,-114.997,50.0875,KIMB,DM,241,236.18,245.82,mineralisation,,,gernon2023_kimberlite,Tappe_420,154,1540,154,1540,True,,KIMB_c0108,1
 KIMB23_00401,S_America 421,Brazil,-60.6238,-11.7852,KIMB,unknown,240.4,235.592,245.208,mineralisation,,,gernon2023_kimberlite,Tappe_421,20101,1800,20101,1800,True,,KIMB_c0109,0.166667
 KIMB23_00402,Africa 422,Angola,17.1791,-11.136,KIMB,unknown,239,234.22,243.78,mineralisation,,,gernon2023_kimberlite,Tappe_422,701,2600,701,2600,True,,KIMB_c0105,0.0666667
 KIMB23_00403,Africa 423,Botswana,24.7014,-24.5233,KIMB,DM,239,234.22,243.78,mineralisation,,,gernon2023_kimberlite,Tappe_423,77030,3600,77030,3600,True,,KIMB_c0106,0.047619
@@ -1187,8 +1187,8 @@ KIMB23_00686,Africa 719,South Africa,25.1968,-29.3201,KIMB,DM,120,117.6,122.4,mi
 KIMB23_00687,N_America 720,USA,-76.6133,42.5333,KIMB,unknown,120,117.6,122.4,mineralisation,,,gernon2023_kimberlite,Tappe_720,10106,1250,10106,1250,True,,KIMB_c0126,0.0769231
 KIMB23_00688,Africa 721,Angola,20.7483,-8.1822,KIMB,unknown,119,116.62,121.38,mineralisation,,,gernon2023_kimberlite,Tappe_721,701,3600,701,3600,True,,KIMB_c0136,0.02
 KIMB23_00689,Africa 722,South Africa,22.6361,-30.1778,KIMB,unknown,119,116.62,121.38,mineralisation,,,gernon2023_kimberlite,Tappe_722,77030,1800,77030,1800,True,,KIMB_c0120,0.0555556
-KIMB23_00690,S_America 723,Brazil,-54.9619,-30.3425,KIMB,unknown,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_723,202,520,202,520,True,,KIMB_c0156,0.5
-KIMB23_00691,S_America 724,Brazil,-46.423,-18.9872,KIMB,DM,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_724,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00690,S_America 723,Brazil,-54.9619,-30.3425,KIMB,unknown,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_723,202,700,202,700,True,,KIMB_c0156,0.5
+KIMB23_00691,S_America 724,Brazil,-46.423,-18.9872,KIMB,DM,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_724,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00692,Africa 725,South Africa,22.6361,-30.1778,KIMB,unknown,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_725,77030,1800,77030,1800,True,,KIMB_c0120,0.0555556
 KIMB23_00693,Africa 726,South Africa,22.7544,-30.1694,KIMB,unknown,118,115.64,120.36,mineralisation,,,gernon2023_kimberlite,Tappe_726,77030,1800,77030,1800,True,,KIMB_c0120,0.0555556
 KIMB23_00694,Africa 727,Angola,20.3022,-9.4039,KIMB,DM,117.9,115.542,120.258,mineralisation,,,gernon2023_kimberlite,Tappe_727,701,3600,701,3600,True,,KIMB_c0148,0.0909091
@@ -1202,7 +1202,7 @@ KIMB23_00701,Africa 734,Namibia,17.6778,-25.6792,KIMB,NON-DM,116,113.68,118.32,m
 KIMB23_00702,Africa 735,South Africa,23.5042,-30.2506,KIMB,NON-DM,116,113.68,118.32,mineralisation,,,gernon2023_kimberlite,Tappe_735,77030,3600,77030,3600,True,,KIMB_c0159,0.5
 KIMB23_00703,Africa 736,South Africa,24.6861,-28.1514,KIMB,DM,115,112.7,117.3,mineralisation,,,gernon2023_kimberlite,Tappe_736,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00704,N_America 737,USA,-96.9225,39.3052,KIMB,NON-DM,115,112.7,117.3,mineralisation,,,gernon2023_kimberlite,Tappe_737,10104,1670,10104,1670,True,,KIMB_c0160,0.25
-KIMB23_00705,S_America 738,Brazil,-46.2002,-20.2736,KIMB,unknown,114,111.72,116.28,mineralisation,,,gernon2023_kimberlite,Tappe_738,22054,1000,22054,1000,True,,KIMB_c0139,0.111111
+KIMB23_00705,S_America 738,Brazil,-46.2002,-20.2736,KIMB,unknown,114,111.72,116.28,mineralisation,,,gernon2023_kimberlite,Tappe_738,22054,1800,22054,1800,True,,KIMB_c0139,0.111111
 KIMB23_00706,Africa 739,South Africa,22.3454,-29.1852,KIMB,unknown,114,111.72,116.28,mineralisation,,,gernon2023_kimberlite,Tappe_739,77030,3600,77030,3600,True,,KIMB_c0161,1
 KIMB23_00707,Africa 740,Angola,18.631,-9.64596,KIMB,unknown,113,110.74,115.26,mineralisation,,,gernon2023_kimberlite,Tappe_740,701,3600,701,3600,True,,KIMB_c0162,1
 KIMB23_00708,Africa 741,Angola,19.89,-9.981,KIMB,unknown,113,110.74,115.26,mineralisation,,,gernon2023_kimberlite,Tappe_741,701,3600,701,3600,True,,KIMB_c0145,0.2
@@ -1334,7 +1334,7 @@ KIMB23_00833,Africa 866,South Africa,27.4222,-28.8111,KIMB,DM,90,88.2,91.8,miner
 KIMB23_00834,Africa 867,South Africa,24.8298,-28.7697,KIMB,DM,90,88.2,91.8,mineralisation,,,gernon2023_kimberlite,Tappe_867,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00835,Africa 868,South Africa,24.8298,-28.7697,KIMB,DM,90,88.2,91.8,mineralisation,,,gernon2023_kimberlite,Tappe_868,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00836,Africa 869,South Africa,24.7649,-30.4203,KIMB,unknown,89.6,87.808,91.392,mineralisation,,,gernon2023_kimberlite,Tappe_869,77030,3600,77030,3600,True,,KIMB_c0167,0.25
-KIMB23_00837,S_America 870,Brazil,-46.341,-18.8656,KIMB,DM,89.5,87.71,91.29,mineralisation,,,gernon2023_kimberlite,Tappe_870,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00837,S_America 870,Brazil,-46.341,-18.8656,KIMB,DM,89.5,87.71,91.29,mineralisation,,,gernon2023_kimberlite,Tappe_870,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00838,Africa 871,South Africa,24.483,-28.532,KIMB,DM,89.1,87.318,90.882,mineralisation,,,gernon2023_kimberlite,Tappe_871,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00839,Africa 872,Lesotho,28.63,-29.026,KIMB,DM,89,87.22,90.78,mineralisation,,,gernon2023_kimberlite,Tappe_872,77030,3600,77030,3600,True,,KIMB_c0171,0.0909091
 KIMB23_00840,Africa 873,Lesotho,28.662,-28.914,KIMB,DM,89,87.22,90.78,mineralisation,,,gernon2023_kimberlite,Tappe_873,77030,3600,77030,3600,True,,KIMB_c0171,0.0909091
@@ -1349,7 +1349,7 @@ KIMB23_00848,Africa 881,South Africa,27.4222,-28.8111,KIMB,DM,88.43,86.6614,90.1
 KIMB23_00849,S_America 882,Brazil,-47.4666,-18.55,KIMB,DM,88.4,86.632,90.168,mineralisation,,,gernon2023_kimberlite,Tappe_882,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00850,Africa 883,South Africa,27.4222,-28.8111,KIMB,DM,88.1,86.338,89.862,mineralisation,,,gernon2023_kimberlite,Tappe_883,77030,3600,77030,3600,True,,KIMB_c0178,0.25
 KIMB23_00851,Africa 884,Botswana,25.4703,-21.4956,KIMB,DM,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_884,77030,2600,77030,2600,True,,KIMB_c0124,0.0333333
-KIMB23_00852,S_America 885,Brazil,-46.7769,-18.4755,KIMB,unknown,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_885,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00852,S_America 885,Brazil,-46.7769,-18.4755,KIMB,unknown,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_885,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00853,S_America 886,Brazil,-47.3955,-18.2905,KIMB,DM,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_886,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00854,S_America 887,Brazil,-47.3955,-18.2905,KIMB,DM,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_887,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00855,S_America 888,Brazil,-47.6775,-18.2613,KIMB,DM,88,86.24,89.76,mineralisation,,,gernon2023_kimberlite,Tappe_888,206,1000,206,1000,True,,KIMB_c0157,0.0192308
@@ -1368,14 +1368,14 @@ KIMB23_00867,Africa 900,Botswana,24.718,-22.586,KIMB,unknown,87.4,85.652,89.148,
 KIMB23_00868,S_America 901,Brazil,-47.6975,-18.2694,KIMB,DM,87.4,85.652,89.148,mineralisation,,,gernon2023_kimberlite,Tappe_901,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00869,S_America 902,Brazil,-47.6911,-18.2561,KIMB,DM,87.3,85.554,89.046,mineralisation,,,gernon2023_kimberlite,Tappe_902,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00870,Africa 903,South Africa,24.7764,-28.7389,KIMB,DM,87.3,85.554,89.046,mineralisation,,,gernon2023_kimberlite,Tappe_903,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
-KIMB23_00871,S_America 904,Brazil,-46.7675,-18.5222,KIMB,unknown,87.2,85.456,88.944,mineralisation,,,gernon2023_kimberlite,Tappe_904,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00871,S_America 904,Brazil,-46.7675,-18.5222,KIMB,unknown,87.2,85.456,88.944,mineralisation,,,gernon2023_kimberlite,Tappe_904,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00872,S_America 905,Brazil,-47.4666,-18.55,KIMB,DM,87.2,85.456,88.944,mineralisation,,,gernon2023_kimberlite,Tappe_905,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00873,S_America 906,Brazil,-51.1675,-17.3433,KIMB,unknown,87.2,85.456,88.944,mineralisation,,,gernon2023_kimberlite,Tappe_906,201,520,201,520,True,,KIMB_c0182,0.333333
 KIMB23_00874,Africa 907,Botswana,24.7675,-22.6252,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_907,77030,2600,77030,2600,True,,KIMB_c0172,0.142857
 KIMB23_00875,Africa 908,Botswana,21.5333,-26.7833,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_908,77030,1850,77030,1850,True,,KIMB_c0183,1
 KIMB23_00876,Africa 909,Botswana,21.5191,-22.5947,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_909,77030,1850,77030,1850,True,,KIMB_c0184,1
 KIMB23_00877,Africa 910,Botswana,25.37,-21.3078,KIMB,DM,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_910,77030,2600,77030,2600,True,,KIMB_c0124,0.0333333
-KIMB23_00878,S_America 911,Brazil,-46.795,-18.5108,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_911,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00878,S_America 911,Brazil,-46.795,-18.5108,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_911,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00879,S_America 912,Brazil,-47.8466,-18.3269,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_912,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00880,N_America 913,Canada,-115.707,56.8158,KIMB,DM,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_913,101,2300,101,2300,True,,KIMB_c0181,0.111111
 KIMB23_00881,Africa 914,Lesotho,28.834,-28.971,KIMB,DM,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Tappe_914,77030,3600,77030,3600,True,,KIMB_c0171,0.0909091
@@ -1399,8 +1399,8 @@ KIMB23_00898,S_America 931,Brazil,-47.7208,-18.2458,KIMB,DM,85.6,83.888,87.312,m
 KIMB23_00899,S_America 932,Brazil,-46.9175,-20.0194,KIMB,unknown,85.4,83.692,87.108,mineralisation,,,gernon2023_kimberlite,Tappe_932,206,1000,206,1000,True,,KIMB_c0139,0.111111
 KIMB23_00900,Africa 933,Botswana,24.1073,-22.5372,KIMB,unknown,85.2,83.496,86.904,mineralisation,,,gernon2023_kimberlite,Tappe_933,77030,2600,77030,2600,True,,KIMB_c0113,0.166667
 KIMB23_00901,Africa 934,Botswana,24.3908,-23.3042,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_934,77030,2600,77030,2600,True,,KIMB_c0113,0.166667
-KIMB23_00902,S_America 935,Brazil,-46.7964,-18.48,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_935,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
-KIMB23_00903,S_America 936,Brazil,-46.1377,-19,KIMB,DM,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_936,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00902,S_America 935,Brazil,-46.7964,-18.48,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_935,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
+KIMB23_00903,S_America 936,Brazil,-46.1377,-19,KIMB,DM,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_936,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00904,S_America 937,Brazil,-51.1675,-17.3433,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_937,201,520,201,520,True,,KIMB_c0182,0.333333
 KIMB23_00905,Africa 938,South Africa,26.7556,-26.6736,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_938,77030,3600,77030,3600,True,,KIMB_c0151,0.142857
 KIMB23_00906,Africa 939,South Africa,26.8288,-28.0354,KIMB,unknown,85,83.3,86.7,mineralisation,,,gernon2023_kimberlite,Tappe_939,77030,3600,77030,3600,True,,KIMB_c0168,0.125
@@ -1411,7 +1411,7 @@ KIMB23_00910,Africa 943,South Africa,24.6978,-28.6551,KIMB,DM,84.5,82.81,86.19,m
 KIMB23_00911,Africa 944,South Africa,24.7807,-28.5298,KIMB,DM,84.4,82.712,86.088,mineralisation,,,gernon2023_kimberlite,Tappe_944,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00912,S_America 945,Brazil,-47.0613,-18.8633,KIMB,unknown,84.2,82.516,85.884,mineralisation,,,gernon2023_kimberlite,Tappe_945,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00913,Africa 946,Botswana,25.421,-21.3174,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_946,77030,2600,77030,2600,True,,KIMB_c0124,0.0333333
-KIMB23_00914,S_America 947,Brazil,-46.7963,-18.48,KIMB,unknown,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_947,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00914,S_America 947,Brazil,-46.7963,-18.48,KIMB,unknown,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_947,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00915,S_America 948,Brazil,-47.2597,-18.6619,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_948,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_00916,Africa 949,South Africa,24.7916,-28.7693,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_949,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00917,Africa 950,South Africa,24.7989,-28.7604,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Tappe_950,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
@@ -1421,7 +1421,7 @@ KIMB23_00920,S_America 953,Brazil,-51.1675,-17.3433,KIMB,unknown,83,81.34,84.66,
 KIMB23_00921,Africa 954,South Africa,24.7764,-28.7389,KIMB,DM,83,81.34,84.66,mineralisation,,,gernon2023_kimberlite,Tappe_954,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00922,Africa 955,South Africa,26.8361,-28.0354,KIMB,unknown,82.1,80.458,83.742,mineralisation,,,gernon2023_kimberlite,Tappe_955,77030,3600,77030,3600,True,,KIMB_c0168,0.125
 KIMB23_00923,Africa 956,Botswana,24.6916,-22.572,KIMB,unknown,82,80.36,83.64,mineralisation,,,gernon2023_kimberlite,Tappe_956,77030,2600,77030,2600,True,,KIMB_c0172,0.142857
-KIMB23_00924,S_America 957,Brazil,-46.7963,-18.48,KIMB,unknown,82,80.36,83.64,mineralisation,,,gernon2023_kimberlite,Tappe_957,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00924,S_America 957,Brazil,-46.7963,-18.48,KIMB,unknown,82,80.36,83.64,mineralisation,,,gernon2023_kimberlite,Tappe_957,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00925,Africa 958,South Africa,28.833,-30.467,KIMB,unknown,82,80.36,83.64,mineralisation,,,gernon2023_kimberlite,Tappe_958,77030,1200,77030,1200,True,,KIMB_c0119,0.2
 KIMB23_00926,Africa 959,South Africa,22.5394,-31.0342,KIMB,unknown,82,80.36,83.64,mineralisation,,,gernon2023_kimberlite,Tappe_959,77030,1000,77030,1000,True,,KIMB_c0120,0.0555556
 KIMB23_00927,S_America 960,Brazil,-47.8214,-18.3139,KIMB,unknown,81.6,79.968,83.232,mineralisation,,,gernon2023_kimberlite,Tappe_960,206,1000,206,1000,True,,KIMB_c0157,0.0192308
@@ -1435,25 +1435,25 @@ KIMB23_00934,Africa 967,South Africa,24.6186,-30.3317,KIMB,unknown,81,79.38,82.6
 KIMB23_00935,Africa 968,South Africa,18.4602,-29.9478,KIMB,unknown,81,79.38,82.62,mineralisation,,,gernon2023_kimberlite,Tappe_968,77030,1000,77030,1000,True,,KIMB_c0164,0.125
 KIMB23_00936,Africa 969,South Africa,24.8298,-28.7697,KIMB,DM,81,79.38,82.62,mineralisation,,,gernon2023_kimberlite,Tappe_969,77030,3600,77030,3600,True,,KIMB_c0132,0.027027
 KIMB23_00937,Africa 970,Botswana,24.1747,-22.8457,KIMB,unknown,80.3,78.694,81.906,mineralisation,,,gernon2023_kimberlite,Tappe_970,77030,2600,77030,2600,True,,KIMB_c0113,0.166667
-KIMB23_00938,S_America 971,Brazil,-46.7675,-18.5222,KIMB,unknown,80.1,78.498,81.702,mineralisation,,,gernon2023_kimberlite,Tappe_971,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
-KIMB23_00939,S_America 972,Brazil,-45.9516,-19.9805,KIMB,unknown,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_972,22054,1000,22054,1000,True,,KIMB_c0139,0.111111
+KIMB23_00938,S_America 971,Brazil,-46.7675,-18.5222,KIMB,unknown,80.1,78.498,81.702,mineralisation,,,gernon2023_kimberlite,Tappe_971,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
+KIMB23_00939,S_America 972,Brazil,-45.9516,-19.9805,KIMB,unknown,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_972,22054,1800,22054,1800,True,,KIMB_c0139,0.111111
 KIMB23_00940,S_America 973,Brazil,-46.9,-20.0538,KIMB,unknown,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_973,206,1000,206,1000,True,,KIMB_c0139,0.111111
 KIMB23_00941,N_America 974,Canada,-109.816,64.785,KIMB,DM,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_974,101,3900,101,3900,True,,KIMB_c0050,0.0212766
 KIMB23_00942,Africa 975,South Africa,22.2806,-26.4683,KIMB,unknown,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_975,77030,1800,77030,1800,True,,KIMB_c0186,0.5
 KIMB23_00943,Africa 976,South Africa,31.7478,-28.6339,KIMB,unknown,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_976,77030,3600,77030,3600,True,,KIMB_c0165,0.25
 KIMB23_00944,S_America 977,Brazil,-47.4667,-18.5667,KIMB,DM,80,78.4,81.6,mineralisation,,,gernon2023_kimberlite,Tappe_977,206,1000,206,1000,True,,KIMB_c0157,0.0192308
-KIMB23_00945,S_America 978,Brazil,-46.7964,-18.48,KIMB,unknown,79.9,78.302,81.498,mineralisation,,,gernon2023_kimberlite,Tappe_978,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00945,S_America 978,Brazil,-46.7964,-18.48,KIMB,unknown,79.9,78.302,81.498,mineralisation,,,gernon2023_kimberlite,Tappe_978,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00946,Africa 979,Tanzania,33.7666,-5.2833,KIMB,DM,79.6,78.008,81.192,mineralisation,,,gernon2023_kimberlite,Tappe_979,712,3600,712,3600,True,,KIMB_c0043,0.5
-KIMB23_00947,S_America 980,Brazil,-46.2377,-18.8577,KIMB,DM,79.2,77.616,80.784,mineralisation,,,gernon2023_kimberlite,Tappe_980,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
-KIMB23_00948,S_America 981,Brazil,-46.8041,-18.5188,KIMB,DM,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_981,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00947,S_America 980,Brazil,-46.2377,-18.8577,KIMB,DM,79.2,77.616,80.784,mineralisation,,,gernon2023_kimberlite,Tappe_980,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
+KIMB23_00948,S_America 981,Brazil,-46.8041,-18.5188,KIMB,DM,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_981,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00949,S_America 982,Brazil,-46.9014,-20.0527,KIMB,unknown,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_982,206,1000,206,1000,True,,KIMB_c0139,0.111111
 KIMB23_00950,Africa 983,South Africa,25.155,-29.2261,KIMB,DM,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_983,77030,3600,77030,3600,True,,KIMB_c0155,0.125
-KIMB23_00951,S_America 984,Brazil,-46.3167,-18.45,KIMB,unknown,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_984,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00951,S_America 984,Brazil,-46.3167,-18.45,KIMB,unknown,79,77.42,80.58,mineralisation,,,gernon2023_kimberlite,Tappe_984,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00952,S_America 985,Brazil,-46.8988,-20.0544,KIMB,unknown,78.9,77.322,80.478,mineralisation,,,gernon2023_kimberlite,Tappe_985,206,1000,206,1000,True,,KIMB_c0139,0.111111
 KIMB23_00953,Africa 986,South Africa,18.6933,-29.2875,KIMB,unknown,78.8,77.224,80.376,mineralisation,,,gernon2023_kimberlite,Tappe_986,77030,1000,77030,1000,True,,KIMB_c0187,1
 KIMB23_00954,Africa 988,South Africa,17.9658,-30.9842,KIMB,unknown,78.4,76.832,79.968,mineralisation,,,gernon2023_kimberlite,Tappe_988,77032,500,77032,500,True,,KIMB_c0176,0.166667
 KIMB23_00955,Africa 989,Botswana,22.175,-26.2042,KIMB,unknown,78,76.44,79.56,mineralisation,,,gernon2023_kimberlite,Tappe_989,77030,1800,77030,1800,True,,KIMB_c0186,0.5
-KIMB23_00956,S_America 990,Brazil,-46.7963,-18.48,KIMB,unknown,78,76.44,79.56,mineralisation,,,gernon2023_kimberlite,Tappe_990,22054,1000,22054,1000,True,,KIMB_c0157,0.0192308
+KIMB23_00956,S_America 990,Brazil,-46.7963,-18.48,KIMB,unknown,78,76.44,79.56,mineralisation,,,gernon2023_kimberlite,Tappe_990,22054,1800,22054,1800,True,,KIMB_c0157,0.0192308
 KIMB23_00957,Africa 991,Namibia,17.5725,-25.7192,KIMB,NON-DM,78,76.44,79.56,mineralisation,,,gernon2023_kimberlite,Tappe_991,77030,1850,77030,1850,True,,KIMB_c0158,0.1
 KIMB23_00958,Africa 992,South Africa,24.0922,-30.6614,KIMB,NON-DM,78,76.44,79.56,mineralisation,,,gernon2023_kimberlite,Tappe_992,77030,3600,77030,3600,True,,KIMB_c0177,0.25
 KIMB23_00959,N_America 993,Canada,-112.873,57.1904,KIMB,DM,77.6,76.048,79.152,mineralisation,,,gernon2023_kimberlite,Tappe_993,101,2100,101,2100,True,,KIMB_c0188,0.2
@@ -1603,7 +1603,7 @@ KIMB23_01102,S_America Indaia,Brazil,-47.467,-18.56,KIMB,DM,80,78.4,81.6,mineral
 KIMB23_01103,S_America Pantano,Brazil,-46.833,-18.583,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Brazil_Pantano,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_01104,S_America TresRanchos,Brazil,-47.817,-18.317,KIMB,unknown,87,85.26,88.74,mineralisation,,,gernon2023_kimberlite,Brazil_TresRanchos,206,1000,206,1000,True,,KIMB_c0157,0.0192308
 KIMB23_01105,S_America Lemes,Brazil,-47.55,-18.2,KIMB,DM,84,82.32,85.68,mineralisation,,,gernon2023_kimberlite,Brazil_Lemes,206,1000,206,1000,True,,KIMB_c0157,0.0192308
-KIMB23_01106,S_America Rosario6,Brazil,-55.2,-30.2,KIMB,unknown,128,125.44,130.56,mineralisation,,,gernon2023_kimberlite,Brazil_Rosario6,202,520,202,520,True,,KIMB_c0156,0.5
+KIMB23_01106,S_America Rosario6,Brazil,-55.2,-30.2,KIMB,unknown,128,125.44,130.56,mineralisation,,,gernon2023_kimberlite,Brazil_Rosario6,202,700,202,700,True,,KIMB_c0156,0.5
 PCU_00001,Bajo de Agua Tapado,Argentina,-66.65,-27.2667,PCU,,8.5,8.5,8.5,inferred,,,hoggard2020,Cu-por:3,22032,1000,22032,1000,True,,PCU_c0000,0.2
 PCU_00002,Arroyo Chita,Argentina,-69.75,-30.5,PCU,,12,12,12,inferred,,,hoggard2020,Cu-por:2,202,450,202,450,True,,PCU_c0001,1
 PCU_00003,Alcaparrosa,Argentina,-69.3667,-31.3,PCU,,267,267,267,inferred,,,hoggard2020,Cu-por:1,22602,600,22602,600,True,,PCU_c0002,1
@@ -1630,11 +1630,11 @@ PCU_00050,Paramillos Sur,Argentina,-69.1,-32.4833,PCU,,14,14,14,inferred,0.9911,
 PCU_00051,Paramillos Norte,Argentina,-69.0833,-32.4167,PCU,,14,14,14,inferred,1.0788,,hoggard2020,Cu-por:20,22602,600,22602,600,True,,PCU_c0010,0.25
 PCU_00052,Pancho Arias,Argentina,-65.8667,-24.2,PCU,,15,15,15,inferred,,,hoggard2020,Cu-por:19,22032,1000,22032,1000,True,,PCU_c0012,1
 PCU_00053,Nevados de Famatina,Argentina,-67.75,-29,PCU,,4.4,4.4,4.4,inferred,1.11,,hoggard2020,Cu-por:18,202,450,202,450,True,,PCU_c0013,1
-PCU_00055,La Voluntad,Argentina,-70.6333,-39.1833,PCU,,281,281,281,inferred,0.375,,hoggard2020,Cu-por:16,283,410,283,410,True,,PCU_c0014,1
+PCU_00055,La Voluntad,Argentina,-70.6333,-39.1833,PCU,,281,281,281,inferred,0.375,,hoggard2020,Cu-por:16,283,419,283,419,True,,PCU_c0014,1
 PCU_00056,Inca Viejo,Argentina,-66.7625,-25.1444,PCU,,15,15,15,inferred,,,hoggard2020,Cu-por:15,22032,1000,22032,1000,True,,PCU_c0015,1
 PCU_00060,Cerro Mercedario,Argentina,-70.05,-31.95,PCU,,13,13,13,inferred,,,hoggard2020,Cu-por:11,202,450,202,450,True,,PCU_c0016,1
 PCU_00061,Carrizal,Argentina,-69.1667,-30,PCU,,261,261,261,inferred,,,hoggard2020,Cu-por:10,22602,600,22602,600,True,,PCU_c0017,1
-PCU_00062,Campana Mahuida,Argentina,-70.5833,-38.25,PCU,,74,74,74,inferred,0.9506,,hoggard2020,Cu-por:9,283,410,283,410,True,,PCU_c0018,1
+PCU_00062,Campana Mahuida,Argentina,-70.5833,-38.25,PCU,,74,74,74,inferred,0.9506,,hoggard2020,Cu-por:9,283,419,283,419,True,,PCU_c0018,1
 PCU_00063,Betito,Argentina,-67.9,-26.3,PCU,,14,14,14,inferred,,,hoggard2020,Cu-por:8,202,450,202,450,True,,PCU_c0019,1
 PCU_00064,Quebrada del Bronce,Argentina,-70.4667,-37.4325,PCU,,45,45,45,inferred,,,hoggard2020,Cu-por:22,2901,450,2901,450,True,,PCU_c0020,1
 PCU_00099,Chinaman Creek,Australia,151.616,-25.235,PCU,,250,250,250,inferred,,,hoggard2020,Cu-por:38,801,350,801,350,True,,PCU_c0021,1
@@ -1670,20 +1670,20 @@ PCU_00169,Red Bluff,Canada,-131.1,56.6667,PCU,,195,195,195,inferred,0.0851,,hogg
 PCU_00170,El Teniente,Chile,-70.4625,-34.0886,PCU,,5.4,5.4,5.4,inferred,128.532,,hoggard2020,Cu-por:173,2901,450,2901,450,True,,PCU_c0040,1
 PCU_00171,El Telagrafo,Chile,-69.0764,-22.9878,PCU,,29,29,29,inferred,4.041,,hoggard2020,Cu-por:172,202,450,202,450,True,,PCU_c0041,0.0666667
 PCU_00172,El Salvador,Chile,-69.5506,-26.2542,PCU,,42,42,42,inferred,17.1483,,hoggard2020,Cu-por:171,202,450,202,450,True,,PCU_c0042,0.5
-PCU_00173,El Loa,Chile,-68.7333,-21.1167,PCU,,251.5,251.5,251.5,inferred,,,hoggard2020,Cu-por:170,201,450,201,450,True,,PCU_c0043,0.2
-PCU_00174,El Abra,Chile,-68.8325,-21.9206,PCU,,36,36,36,inferred,8.79024,,hoggard2020,Cu-por:169,201,450,201,450,True,,PCU_c0041,0.0666667
-PCU_00175,Dos Hermanos,Chile,-69.7217,-18.29,PCU,,13,13,13,inferred,,,hoggard2020,Cu-por:168,201,450,201,450,True,,PCU_c0044,1
-PCU_00176,Copaquire,Chile,-68.8853,-20.9017,PCU,,35,35,35,inferred,,,hoggard2020,Cu-por:167,201,450,201,450,True,,PCU_c0043,0.2
-PCU_00177,Conchi,Chile,-68.7356,-21.9539,PCU,,36,36,36,inferred,2.4921,,hoggard2020,Cu-por:166,201,450,201,450,True,,PCU_c0041,0.0666667
-PCU_00178,Collahuasi,Chile,-68.7083,-20.9631,PCU,,32,32,32,inferred,26.66,,hoggard2020,Cu-por:165,201,450,201,450,True,,PCU_c0043,0.2
-PCU_00179,Chuquicamata,Chile,-68.9,-22.275,PCU,,33,33,33,inferred,125.96,,hoggard2020,Cu-por:164,201,450,201,450,True,,PCU_c0041,0.0666667
+PCU_00173,El Loa,Chile,-68.7333,-21.1167,PCU,,251.5,251.5,251.5,inferred,,,hoggard2020,Cu-por:170,201,465,201,465,True,,PCU_c0043,0.2
+PCU_00174,El Abra,Chile,-68.8325,-21.9206,PCU,,36,36,36,inferred,8.79024,,hoggard2020,Cu-por:169,201,465,201,465,True,,PCU_c0041,0.0666667
+PCU_00175,Dos Hermanos,Chile,-69.7217,-18.29,PCU,,13,13,13,inferred,,,hoggard2020,Cu-por:168,201,465,201,465,True,,PCU_c0044,1
+PCU_00176,Copaquire,Chile,-68.8853,-20.9017,PCU,,35,35,35,inferred,,,hoggard2020,Cu-por:167,201,465,201,465,True,,PCU_c0043,0.2
+PCU_00177,Conchi,Chile,-68.7356,-21.9539,PCU,,36,36,36,inferred,2.4921,,hoggard2020,Cu-por:166,201,465,201,465,True,,PCU_c0041,0.0666667
+PCU_00178,Collahuasi,Chile,-68.7083,-20.9631,PCU,,32,32,32,inferred,26.66,,hoggard2020,Cu-por:165,201,465,201,465,True,,PCU_c0043,0.2
+PCU_00179,Chuquicamata,Chile,-68.9,-22.275,PCU,,33,33,33,inferred,125.96,,hoggard2020,Cu-por:164,201,465,201,465,True,,PCU_c0041,0.0666667
 PCU_00180,Chimborazo,Chile,-69.0833,-24.1333,PCU,,37,37,37,inferred,1.416,,hoggard2020,Cu-por:163,202,450,202,450,True,,PCU_c0045,0.5
-PCU_00181,Cerro Colorado,Chile,-69.2597,-20.0447,PCU,,52,52,52,inferred,4.9167,,hoggard2020,Cu-por:162,201,450,201,450,True,,PCU_c0046,0.25
+PCU_00181,Cerro Colorado,Chile,-69.2597,-20.0447,PCU,,52,52,52,inferred,4.9167,,hoggard2020,Cu-por:162,201,465,201,465,True,,PCU_c0046,0.25
 PCU_00182,Cerro Casale,Chile,-69.2333,-27.7833,PCU,,14,14,14,inferred,4.4975,,hoggard2020,Cu-por:161,202,450,202,450,True,,PCU_c0047,1
 PCU_00183,Centinela,Chile,-69.1683,-23.1633,PCU,,44,44,44,inferred,,,hoggard2020,Cu-por:160,202,450,202,450,True,,PCU_c0041,0.0666667
 PCU_00185,Antucoya,Chile,-69.9167,-22.5333,PCU,,142,142,142,inferred,2.1279,,hoggard2020,Cu-por:159,202,450,202,450,True,,PCU_c0048,1
 PCU_00186,Andacollo,Chile,-71.4167,-30.25,PCU,,112,112,112,inferred,2.43,,hoggard2020,Cu-por:157,202,450,202,450,True,,PCU_c0049,1
-PCU_00188,Willa,Canada,-117.367,49.8833,PCU,,183,183,183,inferred,,,hoggard2020,Cu-por:155,16107,410,16107,410,True,,PCU_c0050,1
+PCU_00188,Willa,Canada,-117.367,49.8833,PCU,,183,183,183,inferred,,,hoggard2020,Cu-por:155,16107,770,16107,770,True,,PCU_c0050,1
 PCU_00189,Whiting Creek/Rusty Zone,Canada,-127.215,53.7583,PCU,,82.5,82.5,82.5,inferred,,,hoggard2020,Cu-por:154,16101,340,16101,340,True,,PCU_c0026,0.166667
 PCU_00191,Valley,Canada,-121.048,50.4856,PCU,,196,196,196,inferred,3.60072,,hoggard2020,Cu-por:152,16102,410,16102,410,True,,PCU_c0033,0.2
 PCU_00193,Tribag,Canada,-84.4783,47.0919,PCU,,1055,1055,1055,inferred,0.2475,,hoggard2020,Cu-por:150,101,3900,101,3900,True,,PCU_c0036,0.5
@@ -1727,10 +1727,10 @@ PCU_00244,Copper Canyon,Canada,-131.347,57.1164,PCU,,212,212,212,inferred,0.5768
 PCU_00245,Coles Creek,Canada,-127.233,53.5333,PCU,,86,86,86,inferred,,,hoggard2020,Cu-por:98,16101,340,16101,340,True,,PCU_c0026,0.166667
 PCU_00246,Chuchi,Canada,-124.544,55.2631,PCU,,188,188,188,inferred,,,hoggard2020,Cu-por:97,16102,410,16102,410,True,,PCU_c0029,0.5
 PCU_00248,Catface,Canada,-125.983,49.2556,PCU,,36,36,36,inferred,1.1396,,hoggard2020,Cu-por:95,16110,340,16110,340,True,,PCU_c0072,1
-PCU_00249,Casino,Canada,-138.829,62.7361,PCU,,73,73,73,inferred,2.1208,,hoggard2020,Cu-por:94,16104,410,16104,410,True,,PCU_c0073,1
+PCU_00249,Casino,Canada,-138.829,62.7361,PCU,,73,73,73,inferred,2.1208,,hoggard2020,Cu-por:94,16104,480,16104,480,True,,PCU_c0073,1
 PCU_00251,Bronson,Canada,-131.093,56.6667,PCU,,195,195,195,inferred,0.153,,hoggard2020,Cu-por:92,16101,340,16101,340,True,,PCU_c0039,0.5
 PCU_00252,Assarel,Bulgaria,23.9833,42.5833,PCU,,89.5,89.5,89.5,inferred,1.5576,,hoggard2020,Cu-por:74,338,319,338,319,True,,PCU_c0074,0.166667
-PCU_00253,Brenda,Canada,-120.006,49.8778,PCU,,143,143,143,inferred,0.3632,,hoggard2020,Cu-por:91,16107,410,16107,410,True,,PCU_c0071,0.333333
+PCU_00253,Brenda,Canada,-120.006,49.8778,PCU,,143,143,143,inferred,0.3632,,hoggard2020,Cu-por:91,16107,770,16107,770,True,,PCU_c0071,0.333333
 PCU_00254,Bethlehem,Canada,-120.997,50.4942,PCU,,200,200,200,inferred,3.0465,,hoggard2020,Cu-por:89,16102,410,16102,410,True,,PCU_c0033,0.2
 PCU_00255,Berg,Canada,-127.435,53.8036,PCU,,49.5,49.5,49.5,inferred,0.952,,hoggard2020,Cu-por:88,16101,340,16101,340,True,,PCU_c0026,0.166667
 PCU_00256,Bell Copper,Canada,-126.232,55.0028,PCU,,52.5,52.5,52.5,inferred,1.782,,hoggard2020,Cu-por:87,16101,340,16101,340,True,,PCU_c0030,0.166667
@@ -1814,24 +1814,24 @@ PCU_00611,Basay,Philippines,122.679,9.49167,PCU,,30,30,30,inferred,1.1528,,hogga
 PCU_00613,Aya Aya,Philippines,122.7,9.43333,PCU,,19.5,19.5,19.5,inferred,0.12,,hoggard2020,Cu-por:475,674,55,674,55,True,,PCU_c0110,0.25
 PCU_00614,Atlas,Philippines,123.833,10.3667,PCU,,108,108,108,inferred,6.3616,,hoggard2020,Cu-por:474,674,55,674,55,False,,PCU_c0111,1
 PCU_00615,Amacan,Philippines,126.15,7.33333,PCU,,10,10,10,inferred,0.33,,hoggard2020,Cu-por:473,678,142,678,142,True,,PCU_c0112,0.25
-PCU_00616,Toromocho,Peru,-76.1333,-11.6,PCU,,7.5,7.5,7.5,inferred,9.92072,,hoggard2020,Cu-por:472,201,450,201,450,True,,PCU_c0113,0.5
-PCU_00617,Toquepala,Peru,-70.6139,-17.245,PCU,,57,57,57,inferred,12.76,,hoggard2020,Cu-por:471,201,450,201,450,True,,PCU_c0114,0.333333
-PCU_00618,Tintaya,Peru,-71.3133,-14.9083,PCU,,33,33,33,inferred,,,hoggard2020,Cu-por:470,201,450,201,450,True,,PCU_c0115,0.25
-PCU_00620,Tantahuatay,Peru,-78.6694,-6.72528,PCU,,13.4,13.4,13.4,inferred,2.9625,,hoggard2020,Cu-por:468,201,450,201,450,True,,PCU_c0116,0.2
-PCU_00621,San Salvador de Patillani,Peru,-70.9917,-15.625,PCU,,5,5,5,inferred,,,hoggard2020,Cu-por:467,201,450,201,450,True,,PCU_c0117,1
-PCU_00622,Rio Blanco,Peru,-79.3083,-4.94444,PCU,,16,16,16,inferred,7.1649,,hoggard2020,Cu-por:466,201,450,201,450,True,,PCU_c0118,1
-PCU_00623,Quellaveco,Peru,-70.6158,-17.1081,PCU,,54,54,54,inferred,6.331,,hoggard2020,Cu-por:465,201,450,201,450,True,,PCU_c0114,0.333333
+PCU_00616,Toromocho,Peru,-76.1333,-11.6,PCU,,7.5,7.5,7.5,inferred,9.92072,,hoggard2020,Cu-por:472,201,465,201,465,True,,PCU_c0113,0.5
+PCU_00617,Toquepala,Peru,-70.6139,-17.245,PCU,,57,57,57,inferred,12.76,,hoggard2020,Cu-por:471,201,465,201,465,True,,PCU_c0114,0.333333
+PCU_00618,Tintaya,Peru,-71.3133,-14.9083,PCU,,33,33,33,inferred,,,hoggard2020,Cu-por:470,201,465,201,465,True,,PCU_c0115,0.25
+PCU_00620,Tantahuatay,Peru,-78.6694,-6.72528,PCU,,13.4,13.4,13.4,inferred,2.9625,,hoggard2020,Cu-por:468,201,465,201,465,True,,PCU_c0116,0.2
+PCU_00621,San Salvador de Patillani,Peru,-70.9917,-15.625,PCU,,5,5,5,inferred,,,hoggard2020,Cu-por:467,201,465,201,465,True,,PCU_c0117,1
+PCU_00622,Rio Blanco,Peru,-79.3083,-4.94444,PCU,,16,16,16,inferred,7.1649,,hoggard2020,Cu-por:466,201,465,201,465,True,,PCU_c0118,1
+PCU_00623,Quellaveco,Peru,-70.6158,-17.1081,PCU,,54,54,54,inferred,6.331,,hoggard2020,Cu-por:465,201,465,201,465,True,,PCU_c0114,0.333333
 PCU_00624,Boneng Lobo,Philippines,120.817,17.4667,PCU,,10.5,10.5,10.5,inferred,0.63675,,hoggard2020,Cu-por:479,737,55,737,55,True,,PCU_c0109,0.5
-PCU_00625,Quechua,Peru,-71.3067,-14.98,PCU,,38,38,38,inferred,2.04,,hoggard2020,Cu-por:464,201,450,201,450,True,,PCU_c0115,0.25
-PCU_00627,Pashpap,Peru,-77.9958,-8.78861,PCU,,14.7,14.7,14.7,inferred,0.6372,,hoggard2020,Cu-por:461,201,450,201,450,True,,PCU_c0119,0.333333
-PCU_00629,Minas Conga,Peru,-78.3594,-6.915,PCU,,15.7,15.7,15.7,inferred,1.923,,hoggard2020,Cu-por:459,201,450,201,450,True,,PCU_c0116,0.2
-PCU_00630,Michiquillay,Peru,-78.3222,-7.3,PCU,,20,20,20,inferred,4.55,,hoggard2020,Cu-por:458,201,450,201,450,True,,PCU_c0116,0.2
-PCU_00631,Magistral,Peru,-77.7717,-8.21556,PCU,,15,15,15,inferred,1.377,,hoggard2020,Cu-por:457,201,450,201,450,True,,PCU_c0119,0.333333
-PCU_00633,Los Chancas,Peru,-73.1333,-14.1581,PCU,,32,32,32,inferred,2,,hoggard2020,Cu-por:455,201,450,201,450,True,,PCU_c0120,0.5
-PCU_00634,Lahuani,Peru,-72.9933,-14.4617,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:454,201,450,201,450,True,,PCU_c0120,0.5
-PCU_00637,La Granja,Peru,-79.1194,-6.35833,PCU,,12,12,12,inferred,16.8,,hoggard2020,Cu-por:451,201,450,201,450,True,,PCU_c0121,0.5
-PCU_00639,El Galeno,Peru,-78.3167,-7.01667,PCU,,17,17,17,inferred,4.09062,,hoggard2020,Cu-por:449,201,450,201,450,True,,PCU_c0116,0.2
-PCU_00640,Puy-Puy,Peru,-76.0844,-11.4797,PCU,,7,7,7,inferred,,,hoggard2020,Cu-por:463,201,450,201,450,True,,PCU_c0113,0.5
+PCU_00625,Quechua,Peru,-71.3067,-14.98,PCU,,38,38,38,inferred,2.04,,hoggard2020,Cu-por:464,201,465,201,465,True,,PCU_c0115,0.25
+PCU_00627,Pashpap,Peru,-77.9958,-8.78861,PCU,,14.7,14.7,14.7,inferred,0.6372,,hoggard2020,Cu-por:461,201,465,201,465,True,,PCU_c0119,0.333333
+PCU_00629,Minas Conga,Peru,-78.3594,-6.915,PCU,,15.7,15.7,15.7,inferred,1.923,,hoggard2020,Cu-por:459,201,465,201,465,True,,PCU_c0116,0.2
+PCU_00630,Michiquillay,Peru,-78.3222,-7.3,PCU,,20,20,20,inferred,4.55,,hoggard2020,Cu-por:458,201,465,201,465,True,,PCU_c0116,0.2
+PCU_00631,Magistral,Peru,-77.7717,-8.21556,PCU,,15,15,15,inferred,1.377,,hoggard2020,Cu-por:457,201,465,201,465,True,,PCU_c0119,0.333333
+PCU_00633,Los Chancas,Peru,-73.1333,-14.1581,PCU,,32,32,32,inferred,2,,hoggard2020,Cu-por:455,201,465,201,465,True,,PCU_c0120,0.5
+PCU_00634,Lahuani,Peru,-72.9933,-14.4617,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:454,201,465,201,465,True,,PCU_c0120,0.5
+PCU_00637,La Granja,Peru,-79.1194,-6.35833,PCU,,12,12,12,inferred,16.8,,hoggard2020,Cu-por:451,201,465,201,465,True,,PCU_c0121,0.5
+PCU_00639,El Galeno,Peru,-78.3167,-7.01667,PCU,,17,17,17,inferred,4.09062,,hoggard2020,Cu-por:449,201,465,201,465,True,,PCU_c0116,0.2
+PCU_00640,Puy-Puy,Peru,-76.0844,-11.4797,PCU,,7,7,7,inferred,,,hoggard2020,Cu-por:463,201,465,201,465,True,,PCU_c0113,0.5
 PCU_00641,Gamahane,Turkey,41.8528,41.175,PCU,,52.5,52.5,52.5,inferred,0.4,,hoggard2020,Cu-por:580,526,319,526,319,True,,PCU_c0093,0.5
 PCU_00643,Cadan,Philippines,126.167,7.55,PCU,,10,10,10,inferred,,,hoggard2020,Cu-por:482,678,142,678,142,True,,PCU_c0112,0.25
 PCU_00644,Sulat,Philippines,125.25,11.8167,PCU,,10,10,10,inferred,0.19825,,hoggard2020,Cu-por:512,678,142,678,142,True,,PCU_c0122,1
@@ -1891,14 +1891,14 @@ PCU_00738,Tekeli,Uzbekistan,70.1258,41.0978,PCU,,295,295,295,inferred,,,hoggard2
 PCU_00739,Sarycheku,Uzbekistan,69.7792,40.7769,PCU,,289.5,289.5,289.5,inferred,1,,hoggard2020,Cu-por:688,4661,1000,4661,1000,True,,PCU_c0145,0.25
 PCU_00740,Kyzata,Uzbekistan,69.7061,40.7986,PCU,,289.5,289.5,289.5,inferred,5.95,,hoggard2020,Cu-por:687,4661,1000,4661,1000,True,,PCU_c0145,0.25
 PCU_00741,Almalyk,Uzbekistan,69.6464,40.8139,PCU,,289.5,289.5,289.5,inferred,23.712,,hoggard2020,Cu-por:686,4661,1000,4661,1000,True,,PCU_c0145,0.25
-PCU_00743,Cuajone,Peru,-70.7072,-17.0456,PCU,,51,51,51,inferred,11.247,,hoggard2020,Cu-por:448,201,450,201,450,True,,PCU_c0114,0.333333
+PCU_00743,Cuajone,Peru,-70.7072,-17.0456,PCU,,51,51,51,inferred,11.247,,hoggard2020,Cu-por:448,201,465,201,465,True,,PCU_c0114,0.333333
 PCU_00745,Park Premier,USA,-111.38,40.625,PCU,,33,33,33,inferred,,,hoggard2020,Cu-por:648,10103,1750,10103,1750,True,,PCU_c0146,1
 PCU_00747,Copper Flat,USA,-108.119,32.8067,PCU,,75,75,75,inferred,0.22212,,hoggard2020,Cu-por:612,10104,1670,10104,1670,True,,PCU_c0136,0.25
 PCU_00748,Copper Creek,USA,-110.48,32.75,PCU,,58,58,58,inferred,0.56475,,hoggard2020,Cu-por:611,10104,1670,10104,1670,True,,PCU_c0131,0.0588235
 PCU_00749,Copper Canyon,USA,-117.127,40.5469,PCU,,38,38,38,inferred,0.27264,,hoggard2020,Cu-por:610,10101,3900,10101,3900,True,,PCU_c0147,0.2
 PCU_00750,Copper Basin,USA,-112.58,34.4989,PCU,,64,64,64,inferred,0.912,,hoggard2020,Cu-por:609,10103,1750,10103,1750,True,,PCU_c0148,1
 PCU_00751,Copper Basin,USA,-117.036,40.6119,PCU,,86,86,86,inferred,0.15316,,hoggard2020,Cu-por:608,10101,3900,10101,3900,True,,PCU_c0147,0.2
-PCU_00752,Continental/Butte,USA,-112.511,46.0172,PCU,,60.5,60.5,60.5,inferred,35.1306,,hoggard2020,Cu-por:607,154,410,154,410,True,,PCU_c0149,0.5
+PCU_00752,Continental/Butte,USA,-112.511,46.0172,PCU,,60.5,60.5,60.5,inferred,35.1306,,hoggard2020,Cu-por:607,154,1540,154,1540,True,,PCU_c0149,0.5
 PCU_00753,Contact,USA,-114.767,41.7669,PCU,,150,150,150,inferred,0.42966,,hoggard2020,Cu-por:606,10101,3900,10101,3900,True,,PCU_c0150,1
 PCU_00754,Christmas,USA,-110.745,33.06,PCU,,63.5,63.5,63.5,inferred,0.5291,,hoggard2020,Cu-por:605,10104,1670,10104,1670,True,,PCU_c0131,0.0588235
 PCU_00756,Catheart Mt.,USA,-70.2169,45.5361,PCU,,443,443,443,inferred,0.10008,,hoggard2020,Cu-por:603,184,500,184,500,True,,PCU_c0137,0.5
@@ -1909,7 +1909,7 @@ PCU_00761,Caribou Mountain,USA,-111.323,43.0931,PCU,,50,50,50,inferred,,,hoggard
 PCU_00764,Bisbee,USA,-109.901,31.4319,PCU,,180,180,180,inferred,2.2737,,hoggard2020,Cu-por:595,10104,1670,10104,1670,True,,PCU_c0153,1
 PCU_00765,Bingham,USA,-112.154,40.5292,PCU,,37,37,37,inferred,28.4886,,hoggard2020,Cu-por:594,10101,3900,10101,3900,True,,PCU_c0154,1
 PCU_00766,Bee Creek,USA,-158.4,56.5167,PCU,,3.6,3.6,3.6,inferred,,,hoggard2020,Cu-por:593,16112,50,16112,50,True,,PCU_c0155,1
-PCU_00767,Beavertown,USA,-112.079,46.3417,PCU,,100,100,100,inferred,0.25,,hoggard2020,Cu-por:592,154,410,154,410,True,,PCU_c0149,0.5
+PCU_00767,Beavertown,USA,-112.079,46.3417,PCU,,100,100,100,inferred,0.25,,hoggard2020,Cu-por:592,154,1540,154,1540,True,,PCU_c0149,0.5
 PCU_00769,Baultoff,USA,-141.212,62.1106,PCU,,111,111,111,inferred,0.28,,hoggard2020,Cu-por:590,16110,120,16110,120,True,,PCU_c0156,1
 PCU_00770,Bagdad,USA,-113.212,34.5858,PCU,,72,72,72,inferred,6.4,,hoggard2020,Cu-por:589,10103,1750,10103,1750,True,,PCU_c0157,1
 PCU_00771,Ann Mason,USA,-119.27,38.96,PCU,,169,169,169,inferred,1.98,,hoggard2020,Cu-por:588,178,600,178,600,True,,PCU_c0143,0.333333
@@ -1942,27 +1942,27 @@ PCU_00799,Kelsey,USA,-119.478,48.995,PCU,,179,179,179,inferred,0.80085,,hoggard2
 PCU_00800,Johnson Camp,USA,-110.065,32.0986,PCU,,53,53,53,inferred,1.2225,,hoggard2020,Cu-por:627,10104,1670,10104,1670,True,,PCU_c0172,1
 PCU_00801,Ithaca Peak,USA,-114.15,35.3667,PCU,,73,73,73,inferred,1.2534,,hoggard2020,Cu-por:626,10103,1750,10103,1750,True,,PCU_c0173,1
 PCU_00803,Helvetia,USA,-110.76,31.83,PCU,,59,59,59,inferred,5.25504,,hoggard2020,Cu-por:624,10104,1670,10104,1670,True,,PCU_c0129,0.1
-PCU_00804,Heddleston,USA,-112.36,47.0258,PCU,,46,46,46,inferred,1.0872,,hoggard2020,Cu-por:623,154,410,154,410,True,,PCU_c0174,1
+PCU_00804,Heddleston,USA,-112.36,47.0258,PCU,,46,46,46,inferred,1.0872,,hoggard2020,Cu-por:623,154,1540,154,1540,True,,PCU_c0174,1
 PCU_00805,Hannover Mountains,USA,-108.091,32.8464,PCU,,63.5,63.5,63.5,inferred,4.7804,,hoggard2020,Cu-por:622,10104,1670,10104,1670,True,,PCU_c0136,0.25
 PCU_00807,Glacier Peak,USA,-120.979,48.1978,PCU,,21,21,21,inferred,5.7114,,hoggard2020,Cu-por:620,1731,410,1731,410,True,,PCU_c0132,0.25
 PCU_00808,Gibson,USA,-110.944,33.3328,PCU,,61,61,61,inferred,0.07722,,hoggard2020,Cu-por:619,10104,1670,10104,1670,True,,PCU_c0131,0.0588235
 PCU_00809,Fish Creek,USA,-117.217,40.4167,PCU,,89,89,89,inferred,,,hoggard2020,Cu-por:618,10101,3900,10101,3900,True,,PCU_c0147,0.2
 PCU_00810,Lakeshore,USA,-111.905,32.5239,PCU,,66,66,66,inferred,4.70872,,hoggard2020,Cu-por:632,10104,1670,10104,1670,True,,PCU_c0131,0.0588235
 PCU_00811,Gaby,Chile,-68.8189,-23.4108,PCU,,42,42,42,inferred,11.9735,,hoggard2020,Cu-por:176,202,450,202,450,True,,PCU_c0041,0.0666667
-PCU_00812,Cotabambas,Peru,-72.3481,-14.1811,PCU,,35.7,35.7,35.7,inferred,0.7752,,hoggard2020,Cu-por:447,201,450,201,450,True,,PCU_c0175,0.5
-PCU_00813,Constancia,Peru,-71.7667,-14.4617,PCU,,33,33,33,inferred,1.64583,,hoggard2020,Cu-por:445,201,450,201,450,True,,PCU_c0176,1
-PCU_00814,Rio Playas,Ecuador,-79.5833,-4.2,PCU,,14,14,14,inferred,,,hoggard2020,Cu-por:274,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00815,Panantza,Ecuador,-78.5,-3.6,PCU,,154,154,154,inferred,3.0558,,hoggard2020,Cu-por:273,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00816,Mirador,Ecuador,-78.9,-4.65,PCU,,154,154,154,inferred,4.984,,hoggard2020,Cu-por:272,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00817,Los Linderos,Ecuador,-80,-4.33333,PCU,,13,13,13,inferred,,,hoggard2020,Cu-por:271,201,450,201,450,True,,PCU_c0177,0.111111
+PCU_00812,Cotabambas,Peru,-72.3481,-14.1811,PCU,,35.7,35.7,35.7,inferred,0.7752,,hoggard2020,Cu-por:447,201,465,201,465,True,,PCU_c0175,0.5
+PCU_00813,Constancia,Peru,-71.7667,-14.4617,PCU,,33,33,33,inferred,1.64583,,hoggard2020,Cu-por:445,201,465,201,465,True,,PCU_c0176,1
+PCU_00814,Rio Playas,Ecuador,-79.5833,-4.2,PCU,,14,14,14,inferred,,,hoggard2020,Cu-por:274,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00815,Panantza,Ecuador,-78.5,-3.6,PCU,,154,154,154,inferred,3.0558,,hoggard2020,Cu-por:273,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00816,Mirador,Ecuador,-78.9,-4.65,PCU,,154,154,154,inferred,4.984,,hoggard2020,Cu-por:272,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00817,Los Linderos,Ecuador,-80,-4.33333,PCU,,13,13,13,inferred,,,hoggard2020,Cu-por:271,201,465,201,465,True,,PCU_c0177,0.111111
 PCU_00818,Junin,Ecuador,-78.5833,0.333333,PCU,,6.5,6.5,6.5,inferred,2.2649,,hoggard2020,Cu-por:270,201,410,201,410,True,,PCU_c0178,1
-PCU_00819,Gaby-Papa Grande,Ecuador,-79.6833,-3.05,PCU,,19,19,19,inferred,0.19908,,hoggard2020,Cu-por:269,201,450,201,450,True,,PCU_c0179,0.5
-PCU_00820,Fierro Urcu,Ecuador,-79.3333,-3.58333,PCU,,9.6,9.6,9.6,inferred,0.107,,hoggard2020,Cu-por:268,201,450,201,450,True,,PCU_c0180,1
-PCU_00821,El Hito,Ecuador,-78.95,-4.25,PCU,,154,154,154,inferred,,,hoggard2020,Cu-por:267,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00822,Cumay,Ecuador,-78.8833,-4.01667,PCU,,141,141,141,inferred,,,hoggard2020,Cu-por:266,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00823,Chaucha,Ecuador,-79.4167,-2.93333,PCU,,11,11,11,inferred,1.452,,hoggard2020,Cu-por:265,201,450,201,450,True,,PCU_c0179,0.5
+PCU_00819,Gaby-Papa Grande,Ecuador,-79.6833,-3.05,PCU,,19,19,19,inferred,0.19908,,hoggard2020,Cu-por:269,201,465,201,465,True,,PCU_c0179,0.5
+PCU_00820,Fierro Urcu,Ecuador,-79.3333,-3.58333,PCU,,9.6,9.6,9.6,inferred,0.107,,hoggard2020,Cu-por:268,201,465,201,465,True,,PCU_c0180,1
+PCU_00821,El Hito,Ecuador,-78.95,-4.25,PCU,,154,154,154,inferred,,,hoggard2020,Cu-por:267,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00822,Cumay,Ecuador,-78.8833,-4.01667,PCU,,141,141,141,inferred,,,hoggard2020,Cu-por:266,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00823,Chaucha,Ecuador,-79.4167,-2.93333,PCU,,11,11,11,inferred,1.452,,hoggard2020,Cu-por:265,201,465,201,465,True,,PCU_c0179,0.5
 PCU_00824,Chaso Juan,Ecuador,-79.1167,-1.38333,PCU,,20,20,20,inferred,,,hoggard2020,Cu-por:264,201,410,201,410,True,,PCU_c0181,0.333333
-PCU_00825,Balzapamba-Las Guardias,Ecuador,-79.15,-1.66667,PCU,,20,20,20,inferred,,,hoggard2020,Cu-por:263,201,450,201,450,True,,PCU_c0181,0.333333
+PCU_00825,Balzapamba-Las Guardias,Ecuador,-79.15,-1.66667,PCU,,20,20,20,inferred,,,hoggard2020,Cu-por:263,201,465,201,465,True,,PCU_c0181,0.333333
 PCU_00828,El Cobre,Cuba,-75.9461,20.0458,PCU,,52,52,52,inferred,,,hoggard2020,Cu-por:260,275,90,275,90,True,,PCU_c0182,1
 PCU_00832,Piedrasentada,Colombia,-76.8833,2.1,PCU,,17,17,17,inferred,,,hoggard2020,Cu-por:256,201,410,201,410,True,,PCU_c0183,1
 PCU_00833,Pantanos-Pegadorcito,Colombia,-76.5,6.7,PCU,,43,43,43,inferred,,,hoggard2020,Cu-por:255,201,410,201,410,True,,PCU_c0184,0.5
@@ -1970,14 +1970,14 @@ PCU_00834,Murindo,Colombia,-76.75,7.05,PCU,,55,55,55,inferred,,,hoggard2020,Cu-p
 PCU_00835,Mocoa,Colombia,-76.6667,1.24167,PCU,,166,166,166,inferred,1.0471,,hoggard2020,Cu-por:253,201,1280,201,1280,True,,PCU_c0185,1
 PCU_00836,Infierno-Chile,Colombia,-75.3,4.18333,PCU,,131,131,131,inferred,,,hoggard2020,Cu-por:252,201,410,201,410,True,,PCU_c0186,1
 PCU_00837,Dolores,Colombia,-75.0333,3.51667,PCU,,166,166,166,inferred,,,hoggard2020,Cu-por:251,201,1280,201,1280,True,,PCU_c0187,1
-PCU_00838,California,Colombia,-72.8667,7.31667,PCU,,144,144,144,inferred,,,hoggard2020,Cu-por:250,225,170,225,170,True,,PCU_c0188,1
+PCU_00838,California,Colombia,-72.8667,7.31667,PCU,,144,144,144,inferred,,,hoggard2020,Cu-por:250,225,340,225,340,True,,PCU_c0188,1
 PCU_00839,Acandi,Colombia,-77.3214,8.48778,PCU,,48,48,48,inferred,,,hoggard2020,Cu-por:249,229,5,229,5,False,,PCU_c0189,0.5
 PCU_00840,Zijinshan,China,116.4,25.05,PCU,,105,105,105,inferred,1.7444,,hoggard2020,Cu-por:248,602,2600,602,2600,True,,PCU_c0190,1
 PCU_00842,Zhanaga,China,97.7333,31.25,PCU,,38.5,38.5,38.5,inferred,0.29988,,hoggard2020,Cu-por:246,616,410,616,410,True,,PCU_c0191,0.142857
-PCU_00843,San Carlos,Ecuador,-78.4167,-3.65,PCU,,154,154,154,inferred,4.25,,hoggard2020,Cu-por:275,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00844,Telimbela,Ecuador,-79.1333,-1.56667,PCU,,15,15,15,inferred,,,hoggard2020,Cu-por:276,201,450,201,450,True,,PCU_c0181,0.333333
-PCU_00845,Tumi,Ecuador,-79.25,-4.25,PCU,,154,154,154,inferred,,,hoggard2020,Cu-por:277,201,450,201,450,True,,PCU_c0177,0.111111
-PCU_00846,Warintza,Ecuador,-78.6,-3.78333,PCU,,154,154,154,inferred,0.7605,,hoggard2020,Cu-por:278,201,450,201,450,True,,PCU_c0177,0.111111
+PCU_00843,San Carlos,Ecuador,-78.4167,-3.65,PCU,,154,154,154,inferred,4.25,,hoggard2020,Cu-por:275,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00844,Telimbela,Ecuador,-79.1333,-1.56667,PCU,,15,15,15,inferred,,,hoggard2020,Cu-por:276,201,465,201,465,True,,PCU_c0181,0.333333
+PCU_00845,Tumi,Ecuador,-79.25,-4.25,PCU,,154,154,154,inferred,,,hoggard2020,Cu-por:277,201,465,201,465,True,,PCU_c0177,0.111111
+PCU_00846,Warintza,Ecuador,-78.6,-3.78333,PCU,,154,154,154,inferred,0.7605,,hoggard2020,Cu-por:278,201,465,201,465,True,,PCU_c0177,0.111111
 PCU_00847,Darrehzar,Iran,55.8994,29.88,PCU,,14.9,14.9,14.9,inferred,0.228874,,hoggard2020,Cu-por:308,505,1000,505,1000,True,,PCU_c0192,0.5
 PCU_00848,Darreh-Zerreshk,Iran,53.8233,31.5764,PCU,,16,16,16,inferred,0.207,,hoggard2020,Cu-por:307,505,1000,505,1000,True,,PCU_c0193,0.5
 PCU_00849,Dallil,Iran,49.2667,34.55,PCU,,14.9,14.9,14.9,inferred,,,hoggard2020,Cu-por:306,505,520,505,520,True,,PCU_c0194,1
@@ -2003,53 +2003,53 @@ PCU_00875,Waivaka,Fiji,178.178,-18.1067,PCU,,6,6,6,inferred,0.1725,,hoggard2020,
 PCU_00876,Namosi,Fiji,178.175,-18.0417,PCU,,5.6,5.6,5.6,inferred,4.18905,,hoggard2020,Cu-por:279,825,10,825,10,True,,PCU_c0209,0.5
 PCU_00877,Batu Hijau,Indonesia,116.873,-8.96528,PCU,,3.7,3.7,3.7,inferred,7.216,,hoggard2020,Cu-por:293,651,20,651,20,True,,PCU_c0210,1
 PCU_00878,Yandong,China,92.5236,42.0833,PCU,,333,333,333,inferred,2.1576,,hoggard2020,Cu-por:244,451,410,451,410,True,,PCU_c0211,0.25
-PCU_00879,Xifanping,China,101.133,27.4,PCU,,32,32,32,inferred,0.18004,,hoggard2020,Cu-por:243,6025,600,6025,600,True,,PCU_c0212,1
+PCU_00879,Xifanping,China,101.133,27.4,PCU,,32,32,32,inferred,0.18004,,hoggard2020,Cu-por:243,6025,770,6025,770,True,,PCU_c0212,1
 PCU_00880,Xietongmen,China,88.5667,29.5167,PCU,,162,162,162,inferred,0.94514,,hoggard2020,Cu-por:242,606,1000,606,1000,True,,PCU_c0213,0.5
 PCU_00881,Chengmenshan,China,115.833,29.6833,PCU,,142,142,142,inferred,3.0675,,hoggard2020,Cu-por:207,6024,2000,6024,2000,True,,PCU_c0214,0.5
 PCU_00882,Changa’an,China,103,22.8,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:206,60401,410,60401,410,True,,PCU_c0215,0.5
-PCU_00883,Beiya,China,100.2,26.15,PCU,,37,37,37,inferred,,,hoggard2020,Cu-por:205,6025,600,6025,600,True,,PCU_c0216,1
+PCU_00883,Beiya,China,100.2,26.15,PCU,,37,37,37,inferred,,,hoggard2020,Cu-por:205,6025,770,6025,770,True,,PCU_c0216,1
 PCU_00884,Bainamiao,China,112.55,41.7167,PCU,,450,450,450,inferred,0.512,,hoggard2020,Cu-por:204,601,2600,601,2600,True,,PCU_c0217,1
 PCU_00885,Anjishan,China,119.1,32.0667,PCU,,114.5,114.5,114.5,inferred,,,hoggard2020,Cu-por:203,601,600,601,600,True,,PCU_c0218,1
 PCU_00886,Vizcachitas,Chile,-70.2333,-32.8833,PCU,,11.2,11.2,11.2,inferred,4.4194,,hoggard2020,Cu-por:202,2901,450,2901,450,True,,PCU_c0219,0.5
-PCU_00887,Ujina,Chile,-68.6372,-20.9928,PCU,,35,35,35,inferred,9.2158,,hoggard2020,Cu-por:201,201,450,201,450,True,,PCU_c0043,0.2
-PCU_00889,Toki,Chile,-68.95,-22.4167,PCU,,38,38,38,inferred,11.985,,hoggard2020,Cu-por:199,201,450,201,450,True,,PCU_c0041,0.0666667
+PCU_00887,Ujina,Chile,-68.6372,-20.9928,PCU,,35,35,35,inferred,9.2158,,hoggard2020,Cu-por:201,201,465,201,465,True,,PCU_c0043,0.2
+PCU_00889,Toki,Chile,-68.95,-22.4167,PCU,,38,38,38,inferred,11.985,,hoggard2020,Cu-por:199,201,465,201,465,True,,PCU_c0041,0.0666667
 PCU_00891,Spence,Chile,-69.3028,-22.8394,PCU,,57.3,57.3,57.3,inferred,4.5724,,hoggard2020,Cu-por:197,202,450,202,450,True,,PCU_c0041,0.0666667
 PCU_00892,Sierra Gorda,Chile,-69.3389,-22.8806,PCU,,63.5,63.5,63.5,inferred,0.66,,hoggard2020,Cu-por:196,202,450,202,450,True,,PCU_c0041,0.0666667
 PCU_00893,Rio Frio,Chile,-69.2333,-25.2167,PCU,,291.5,291.5,291.5,inferred,,,hoggard2020,Cu-por:195,202,450,202,450,True,,PCU_c0220,1
 PCU_00894,Relincho,Chile,-70.3,-28.5,PCU,,64,64,64,inferred,2.4983,,hoggard2020,Cu-por:194,202,450,202,450,True,,PCU_c0221,0.5
 PCU_00895,Chihu,China,92.9667,42.2,PCU,,350,350,350,inferred,,,hoggard2020,Cu-por:208,451,410,451,410,True,,PCU_c0211,0.25
-PCU_00897,Quebrada Blanca,Chile,-68.8,-21,PCU,,36,36,36,inferred,7.848,,hoggard2020,Cu-por:191,201,450,201,450,True,,PCU_c0043,0.2
-PCU_00898,Puntillas,Chile,-69.8333,-21.9167,PCU,,132,132,132,inferred,,,hoggard2020,Cu-por:190,201,450,201,450,True,,PCU_c0222,1
+PCU_00897,Quebrada Blanca,Chile,-68.8,-21,PCU,,36,36,36,inferred,7.848,,hoggard2020,Cu-por:191,201,465,201,465,True,,PCU_c0043,0.2
+PCU_00898,Puntillas,Chile,-69.8333,-21.9167,PCU,,132,132,132,inferred,,,hoggard2020,Cu-por:190,201,465,201,465,True,,PCU_c0222,1
 PCU_00899,Potrerillos,Chile,-69.4239,-26.4875,PCU,,36.5,36.5,36.5,inferred,10.0528,,hoggard2020,Cu-por:189,202,450,202,450,True,,PCU_c0042,0.5
-PCU_00901,Opache,Chile,-68.9667,-22.4667,PCU,,35.5,35.5,35.5,inferred,1.8073,,hoggard2020,Cu-por:187,201,450,201,450,True,,PCU_c0041,0.0666667
-PCU_00902,Mocha,Chile,-69.2806,-19.8097,PCU,,58,58,58,inferred,,,hoggard2020,Cu-por:186,201,450,201,450,True,,PCU_c0046,0.25
-PCU_00903,Mansa Mina,Chile,-68.9125,-22.3806,PCU,,33.5,33.5,33.5,inferred,13,,hoggard2020,Cu-por:185,201,450,201,450,True,,PCU_c0041,0.0666667
-PCU_00904,Mana,Chile,-69.2422,-22.5642,PCU,,64,64,64,inferred,,,hoggard2020,Cu-por:184,201,450,201,450,True,,PCU_c0041,0.0666667
+PCU_00901,Opache,Chile,-68.9667,-22.4667,PCU,,35.5,35.5,35.5,inferred,1.8073,,hoggard2020,Cu-por:187,201,465,201,465,True,,PCU_c0041,0.0666667
+PCU_00902,Mocha,Chile,-69.2806,-19.8097,PCU,,58,58,58,inferred,,,hoggard2020,Cu-por:186,201,465,201,465,True,,PCU_c0046,0.25
+PCU_00903,Mansa Mina,Chile,-68.9125,-22.3806,PCU,,33.5,33.5,33.5,inferred,13,,hoggard2020,Cu-por:185,201,465,201,465,True,,PCU_c0041,0.0666667
+PCU_00904,Mana,Chile,-69.2422,-22.5642,PCU,,64,64,64,inferred,,,hoggard2020,Cu-por:184,201,465,201,465,True,,PCU_c0041,0.0666667
 PCU_00905,"Los Pelambres - El Pachon, AGTN",Chile,-70.5,-31.7083,PCU,,9.5,9.5,9.5,inferred,46.0159,,hoggard2020,Cu-por:183,2901,450,2901,450,True,,PCU_c0223,1
 PCU_00906,Los Bronces/Rio Blanco,Chile,-70.2667,-33.1333,PCU,,4.7,4.7,4.7,inferred,101.064,,hoggard2020,Cu-por:182,2901,450,2901,450,True,,PCU_c0219,0.5
 PCU_00907,Lomas Bayas,Chile,-69.5117,-23.445,PCU,,57.5,57.5,57.5,inferred,3.4317,,hoggard2020,Cu-por:181,202,450,202,450,True,,PCU_c0041,0.0666667
-PCU_00908,Lilian,Chile,-68.75,-22.6667,PCU,,275,275,275,inferred,,,hoggard2020,Cu-por:180,201,450,201,450,True,,PCU_c0041,0.0666667
-PCU_00909,La Planada,Chile,-69.0833,-20.175,PCU,,31,31,31,inferred,,,hoggard2020,Cu-por:179,201,450,201,450,True,,PCU_c0046,0.25
+PCU_00908,Lilian,Chile,-68.75,-22.6667,PCU,,275,275,275,inferred,,,hoggard2020,Cu-por:180,201,465,201,465,True,,PCU_c0041,0.0666667
+PCU_00909,La Planada,Chile,-69.0833,-20.175,PCU,,31,31,31,inferred,,,hoggard2020,Cu-por:179,201,465,201,465,True,,PCU_c0046,0.25
 PCU_00910,La Fortuna,Chile,-69.8833,-28.6333,PCU,,33.5,33.5,33.5,inferred,5.1045,,hoggard2020,Cu-por:178,202,450,202,450,True,,PCU_c0221,0.5
-PCU_00911,Queen Elizabeth,Chile,-68.9667,-19.8667,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:192,201,450,201,450,True,,PCU_c0046,0.25
+PCU_00911,Queen Elizabeth,Chile,-68.9667,-19.8667,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:192,201,465,201,465,True,,PCU_c0046,0.25
 PCU_00913,Chonjiang,China,90,29.5833,PCU,,13.7,13.7,13.7,inferred,0.49982,,hoggard2020,Cu-por:209,606,1000,606,1000,True,,PCU_c0224,0.5
 PCU_00914,Dongga,China,88.3833,29.3833,PCU,,14,14,14,inferred,2.73,,hoggard2020,Cu-por:211,501,600,501,600,True,,PCU_c0213,0.5
 PCU_00915,Xiariduo,China,97.1333,31.6833,PCU,,46,46,46,inferred,,,hoggard2020,Cu-por:241,616,410,616,410,True,,PCU_c0191,0.142857
 PCU_00916,Wunugetushan,China,117.433,49.39,PCU,,183,183,183,inferred,2.2275,,hoggard2020,Cu-por:240,4100,600,4100,600,True,,PCU_c0225,1
 PCU_00917,Tuwu,China,92.6167,42.1167,PCU,,333,333,333,inferred,2.1,,hoggard2020,Cu-por:239,451,410,451,410,True,,PCU_c0211,0.25
-PCU_00919,Tongchankou,China,114.8,30.1667,PCU,,136,136,136,inferred,0.41924,,hoggard2020,Cu-por:237,6024,700,6024,700,True,,PCU_c0226,1
+PCU_00919,Tongchankou,China,114.8,30.1667,PCU,,136,136,136,inferred,0.41924,,hoggard2020,Cu-por:237,6024,900,6024,900,True,,PCU_c0226,1
 PCU_00920,Tinggong,China,90.05,29.55,PCU,,15.5,15.5,15.5,inferred,,,hoggard2020,Cu-por:236,606,1000,606,1000,True,,PCU_c0224,0.5
 PCU_00921,Shaxi,China,117.267,31.1833,PCU,,148,148,148,inferred,,,hoggard2020,Cu-por:235,6024,2000,6024,2000,True,,PCU_c0227,1
 PCU_00922,Seli,China,98.5167,30.0333,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:234,616,410,616,410,True,,PCU_c0228,0.25
 PCU_00923,Sanchakou,China,94.8333,42.35,PCU,,350,350,350,inferred,,,hoggard2020,Cu-por:233,451,410,451,410,True,,PCU_c0229,1
 PCU_00925,Ridanguo,China,96.7667,32.15,PCU,,41.9,41.9,41.9,inferred,,,hoggard2020,Cu-por:231,616,410,616,410,True,,PCU_c0230,1
 PCU_00926,Qulong,China,91.5833,29.6,PCU,,16,16,16,inferred,7.8884,,hoggard2020,Cu-por:230,606,1000,606,1000,True,,PCU_c0231,0.333333
-PCU_00927,Pulang,China,99.8333,28.0333,PCU,,213,213,213,inferred,0.28726,,hoggard2020,Cu-por:229,6025,600,6025,600,True,,PCU_c0232,1
+PCU_00927,Pulang,China,99.8333,28.0333,PCU,,213,213,213,inferred,0.28726,,hoggard2020,Cu-por:229,6025,770,6025,770,True,,PCU_c0232,1
 PCU_00928,Nanmu,China,90.8167,29.4667,PCU,,14.7,14.7,14.7,inferred,,,hoggard2020,Cu-por:228,606,1000,606,1000,True,,PCU_c0233,1
 PCU_00929,Dexing,China,117.73,29.0189,PCU,,173,173,173,inferred,8.37675,,hoggard2020,Cu-por:210,6023,1000,6023,1000,True,,PCU_c0234,1
 PCU_00930,Mangzhong,China,97.8,31.2,PCU,,37.5,37.5,37.5,inferred,0.2499,,hoggard2020,Cu-por:227,616,410,616,410,True,,PCU_c0191,0.142857
 PCU_00931,Malasongduo,China,97.95,31,PCU,,36.5,36.5,36.5,inferred,1.026,,hoggard2020,Cu-por:225,616,410,616,410,True,,PCU_c0191,0.142857
-PCU_00932,Machangqing,China,100.5,25.6667,PCU,,36,36,36,inferred,0.31,,hoggard2020,Cu-por:224,6025,600,6025,600,True,,PCU_c0235,1
+PCU_00932,Machangqing,China,100.5,25.6667,PCU,,36,36,36,inferred,0.31,,hoggard2020,Cu-por:224,6025,770,6025,770,True,,PCU_c0235,1
 PCU_00933,Linglong,China,92.85,42.1667,PCU,,350,350,350,inferred,,,hoggard2020,Cu-por:223,451,410,451,410,True,,PCU_c0211,0.25
 PCU_00934,Lakangae,China,91.4833,29.5833,PCU,,14,14,14,inferred,,,hoggard2020,Cu-por:222,606,1000,606,1000,True,,PCU_c0231,0.333333
 PCU_00935,Kalatage,China,91.9167,42.5333,PCU,,348,348,348,inferred,,,hoggard2020,Cu-por:221,451,410,451,410,True,,PCU_c0236,1
@@ -2058,7 +2058,7 @@ PCU_00938,Jiama,China,91.7517,29.6917,PCU,,15,15,15,inferred,,,hoggard2020,Cu-po
 PCU_00939,Hengxingcuo,China,97.35,31.4833,PCU,,42,42,42,inferred,,,hoggard2020,Cu-por:217,616,410,616,410,True,,PCU_c0191,0.142857
 PCU_00940,Habo,China,102.583,22.8833,PCU,,37.3,37.3,37.3,inferred,,,hoggard2020,Cu-por:216,60401,410,60401,410,True,,PCU_c0215,0.5
 PCU_00941,Gegongnong,China,98.5,30.4667,PCU,,43.5,43.5,43.5,inferred,0.505,,hoggard2020,Cu-por:215,616,410,616,410,True,,PCU_c0228,0.25
-PCU_00942,Fengshandong,China,115.448,29.8092,PCU,,144,144,144,inferred,0.399,,hoggard2020,Cu-por:214,6024,700,6024,700,True,,PCU_c0214,0.5
+PCU_00942,Fengshandong,China,115.448,29.8092,PCU,,144,144,144,inferred,0.399,,hoggard2020,Cu-por:214,6024,900,6024,900,True,,PCU_c0214,0.5
 PCU_00943,Duoxiasongduo,China,97.8667,31.0833,PCU,,36,36,36,inferred,0.8968,,hoggard2020,Cu-por:213,616,410,616,410,True,,PCU_c0191,0.142857
 PCU_00944,Duobaoshan,China,125.692,50.1667,PCU,,260,260,260,inferred,4.3746,,hoggard2020,Cu-por:212,430,410,430,410,True,,PCU_c0237,1
 PCU_00945,Mamupu,China,98.5333,29.8333,PCU,,38,38,38,inferred,,,hoggard2020,Cu-por:226,616,410,616,410,True,,PCU_c0228,0.25
@@ -2093,14 +2093,14 @@ PCU_00979,Zos Uul,Mongolia,98.3417,48.7083,PCU,,250,250,250,inferred,,,hoggard20
 PCU_00980,Tuligtic,Mexico,-97.85,19.7,PCU,,17.8,17.8,17.8,inferred,,,hoggard2020,Cu-por:380,104,250,104,250,True,,PCU_c0257,1
 PCU_00981,Petaquilla-Botija,Panama,-80.6667,8.83333,PCU,,32.5,32.5,32.5,inferred,6.09,,hoggard2020,Cu-por:412,230,5.4,230,5.4,False,,PCU_c0258,1
 PCU_00982,Arie,Papua New Guinea,146.883,-2.01667,PCU,,15,15,15,inferred,0.528,,hoggard2020,Cu-por:414,847,0,847,0,False,,PCU_c0259,0.5
-PCU_00985,Chalcobamba,Peru,-72.3333,-14.0267,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:442,201,450,201,450,True,,PCU_c0175,0.5
-PCU_00986,Cerro Verde/Santa Rosa,Peru,-71.5917,-16.5353,PCU,,62,62,62,inferred,12.5136,,hoggard2020,Cu-por:441,201,450,201,450,True,,PCU_c0260,0.5
-PCU_00987,Cerro Negro,Peru,-71.5528,-16.5458,PCU,,57,57,57,inferred,0.371,,hoggard2020,Cu-por:440,201,450,201,450,True,,PCU_c0260,0.5
-PCU_00988,Cerro Corona,Peru,-78.6058,-6.76167,PCU,,10.5,10.5,10.5,inferred,0.9,,hoggard2020,Cu-por:439,201,450,201,450,True,,PCU_c0116,0.2
-PCU_00989,Cerro Colorado,Peru,-69.9008,-17.6817,PCU,,59,59,59,inferred,2.222,,hoggard2020,Cu-por:438,201,450,201,450,True,,PCU_c0261,1
-PCU_00990,Canariaco,Peru,-79.2833,-6.08333,PCU,,15,15,15,inferred,3.69,,hoggard2020,Cu-por:437,201,450,201,450,True,,PCU_c0121,0.5
-PCU_00991,Antapaccay,Peru,-71.3467,-14.96,PCU,,36,36,36,inferred,3.4928,,hoggard2020,Cu-por:436,201,450,201,450,True,,PCU_c0115,0.25
-PCU_00996,Aguila,Peru,-77.8967,-8.55972,PCU,,5,5,5,inferred,0.289,,hoggard2020,Cu-por:431,201,450,201,450,True,,PCU_c0119,0.333333
+PCU_00985,Chalcobamba,Peru,-72.3333,-14.0267,PCU,,36,36,36,inferred,,,hoggard2020,Cu-por:442,201,465,201,465,True,,PCU_c0175,0.5
+PCU_00986,Cerro Verde/Santa Rosa,Peru,-71.5917,-16.5353,PCU,,62,62,62,inferred,12.5136,,hoggard2020,Cu-por:441,201,465,201,465,True,,PCU_c0260,0.5
+PCU_00987,Cerro Negro,Peru,-71.5528,-16.5458,PCU,,57,57,57,inferred,0.371,,hoggard2020,Cu-por:440,201,465,201,465,True,,PCU_c0260,0.5
+PCU_00988,Cerro Corona,Peru,-78.6058,-6.76167,PCU,,10.5,10.5,10.5,inferred,0.9,,hoggard2020,Cu-por:439,201,465,201,465,True,,PCU_c0116,0.2
+PCU_00989,Cerro Colorado,Peru,-69.9008,-17.6817,PCU,,59,59,59,inferred,2.222,,hoggard2020,Cu-por:438,201,465,201,465,True,,PCU_c0261,1
+PCU_00990,Canariaco,Peru,-79.2833,-6.08333,PCU,,15,15,15,inferred,3.69,,hoggard2020,Cu-por:437,201,465,201,465,True,,PCU_c0121,0.5
+PCU_00991,Antapaccay,Peru,-71.3467,-14.96,PCU,,36,36,36,inferred,3.4928,,hoggard2020,Cu-por:436,201,465,201,465,True,,PCU_c0115,0.25
+PCU_00996,Aguila,Peru,-77.8967,-8.55972,PCU,,5,5,5,inferred,0.289,,hoggard2020,Cu-por:431,201,465,201,465,True,,PCU_c0119,0.333333
 PCU_00997,Rio Pito,Panama,-77.5667,8.63333,PCU,,49,49,49,inferred,,,hoggard2020,Cu-por:413,229,5,229,5,False,,PCU_c0189,0.5
 PCU_01000,Wafi River,Papua New Guinea,146.45,-6.88333,PCU,,9,9,9,inferred,1.76164,,hoggard2020,Cu-por:427,698,40,698,40,True,,PCU_c0262,1
 PCU_01001,Star Mt. Nong River,Papua New Guinea,141.217,-5.01667,PCU,,3.55,3.55,3.55,inferred,0.3,,hoggard2020,Cu-por:426,615,410,615,410,True,,PCU_c0263,0.333333
@@ -2116,33 +2116,33 @@ PCU_01010,Legusulum,Papua New Guinea,151.65,-3.2,PCU,,24,24,24,inferred,,,hoggar
 PCU_01011,Frieda River,Papua New Guinea,141.783,-4.7,PCU,,13,13,13,inferred,5.5226,,hoggard2020,Cu-por:416,698,410,698,410,True,,PCU_c0268,1
 PCU_01012,Esis,Papua New Guinea,151.717,-5.16667,PCU,,25,25,25,inferred,,,hoggard2020,Cu-por:415,830,40,830,40,True,,PCU_c0269,1
 PCU_01013,Yandera,Papua New Guinea,145.167,-5.75,PCU,,7,7,7,inferred,1.4196,,hoggard2020,Cu-por:429,698,410,698,410,True,,PCU_c0270,1
-PCU_01014,Coroccohuayco,Peru,-71.2625,-14.9522,PCU,,31,31,31,inferred,2.4335,,hoggard2020,Cu-por:446,201,450,201,450,True,,PCU_c0115,0.25
+PCU_01014,Coroccohuayco,Peru,-71.2625,-14.9522,PCU,,31,31,31,inferred,2.4335,,hoggard2020,Cu-por:446,201,465,201,465,True,,PCU_c0115,0.25
 PCU_01015,Toliman,Mexico,-92.3306,15.3189,PCU,,5.8,5.8,5.8,inferred,,,hoggard2020,Cu-por:379,210,120,210,120,True,,PCU_c0271,1
 PCU_01016,Tepal,Mexico,-102.917,19.1167,PCU,,75,75,75,inferred,0.195,,hoggard2020,Cu-por:377,215,250,215,250,True,,PCU_c0272,1
 PCU_01017,Yubileinoe,Kazakhstan,58.6833,48.9333,PCU,,355,355,355,inferred,,,hoggard2020,Cu-por:342,302,1000,302,1000,True,,PCU_c0273,1
 PCU_01018,Varvarinskoye,Kazakhstan,62.5667,53.0167,PCU,,310,310,310,inferred,0.776292,,hoggard2020,Cu-por:341,390,348,390,348,True,,PCU_c0274,1
-PCU_01020,Sokurkoiy,Kazakhstan,74.4167,46.6,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:339,461,310,461,310,True,,PCU_c0275,1
-PCU_01021,Saryshagan,Kazakhstan,73.1986,46.2567,PCU,,310,310,310,inferred,0.8748,,hoggard2020,Cu-por:338,461,310,461,310,True,,PCU_c0276,1
-PCU_01022,Ozernoe,Kazakhstan,75.9825,49.3264,PCU,,315,315,315,inferred,0.6984,,hoggard2020,Cu-por:337,463,280,463,280,False,,PCU_c0277,0.5
-PCU_01023,Nurkazgan,Kazakhstan,76.7272,50.0269,PCU,,410,410,410,inferred,1.7253,,hoggard2020,Cu-por:336,462,250,462,250,False,,PCU_c0278,0.5
-PCU_01024,Nurbay,Kazakhstan,79.3333,47.9167,PCU,,300,300,300,inferred,,,hoggard2020,Cu-por:335,462,250,462,250,False,,PCU_c0279,1
+PCU_01020,Sokurkoiy,Kazakhstan,74.4167,46.6,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:339,461,423,461,423,True,,PCU_c0275,1
+PCU_01021,Saryshagan,Kazakhstan,73.1986,46.2567,PCU,,310,310,310,inferred,0.8748,,hoggard2020,Cu-por:338,461,423,461,423,True,,PCU_c0276,1
+PCU_01022,Ozernoe,Kazakhstan,75.9825,49.3264,PCU,,315,315,315,inferred,0.6984,,hoggard2020,Cu-por:337,463,375,463,375,True,,PCU_c0277,0.5
+PCU_01023,Nurkazgan,Kazakhstan,76.7272,50.0269,PCU,,410,410,410,inferred,1.7253,,hoggard2020,Cu-por:336,462,410,462,410,True,,PCU_c0278,0.5
+PCU_01024,Nurbay,Kazakhstan,79.3333,47.9167,PCU,,300,300,300,inferred,,,hoggard2020,Cu-por:335,462,410,462,410,True,,PCU_c0279,1
 PCU_01025,Kyzyltu,Kazakhstan,72.3333,51.95,PCU,,445,445,445,inferred,0.31584,,hoggard2020,Cu-por:334,4593,310,4593,310,False,,PCU_c0280,1
 PCU_01026,Kyzylkain,Kazakhstan,84.4167,47.5333,PCU,,325,325,325,inferred,1.626,,hoggard2020,Cu-por:333,401,410,401,410,True,,PCU_c0281,1
-PCU_01027,Kounrad,Kazakhstan,74.9872,46.9897,PCU,,330,330,330,inferred,3.75193,,hoggard2020,Cu-por:332,463,280,463,280,False,,PCU_c0282,0.5
-PCU_01028,Koktasdzhal,Kazakhstan,76.1622,50.1622,PCU,,292,292,292,inferred,0.3534,,hoggard2020,Cu-por:331,462,250,462,250,False,,PCU_c0278,0.5
-PCU_01029,Koksai,Kazakhstan,78.4333,44.45,PCU,,422,422,422,inferred,1.76,,hoggard2020,Cu-por:330,461,310,461,310,False,,PCU_c0283,1
+PCU_01027,Kounrad,Kazakhstan,74.9872,46.9897,PCU,,330,330,330,inferred,3.75193,,hoggard2020,Cu-por:332,463,375,463,375,True,,PCU_c0282,0.5
+PCU_01028,Koktasdzhal,Kazakhstan,76.1622,50.1622,PCU,,292,292,292,inferred,0.3534,,hoggard2020,Cu-por:331,462,410,462,410,True,,PCU_c0278,0.5
+PCU_01029,Koksai,Kazakhstan,78.4333,44.45,PCU,,422,422,422,inferred,1.76,,hoggard2020,Cu-por:330,461,423,461,423,True,,PCU_c0283,1
 PCU_01031,Taldy-Bulak,Kyrgyzstan,75.65,42.7,PCU,,420,420,420,inferred,1.458,,hoggard2020,Cu-por:343,459,310,459,310,False,,PCU_c0284,1
-PCU_01032,Kenkuduk,Kazakhstan,75.2333,47.3833,PCU,,293.5,293.5,293.5,inferred,0.08058,,hoggard2020,Cu-por:328,463,280,463,280,False,,PCU_c0282,0.5
-PCU_01033,Karatas,Kazakhstan,73.6333,46.65,PCU,,310,310,310,inferred,0.1276,,hoggard2020,Cu-por:326,461,310,461,310,True,,PCU_c0285,1
+PCU_01032,Kenkuduk,Kazakhstan,75.2333,47.3833,PCU,,293.5,293.5,293.5,inferred,0.08058,,hoggard2020,Cu-por:328,463,375,463,375,True,,PCU_c0282,0.5
+PCU_01033,Karatas,Kazakhstan,73.6333,46.65,PCU,,310,310,310,inferred,0.1276,,hoggard2020,Cu-por:326,461,423,461,423,True,,PCU_c0285,1
 PCU_01034,Chatyrkul,Kazakhstan,74.2611,43.6203,PCU,,400.5,400.5,400.5,inferred,0.5442,,hoggard2020,Cu-por:325,4591,600,4591,600,True,,PCU_c0286,1
-PCU_01035,Boshchekul,Kazakhstan,74.1833,51.8167,PCU,,479,479,479,inferred,6.7,,hoggard2020,Cu-por:324,462,250,462,250,False,,PCU_c0287,1
-PCU_01036,Borly,Kazakhstan,74.0833,47.5019,PCU,,329,329,329,inferred,0.32096,,hoggard2020,Cu-por:323,461,310,461,310,False,,PCU_c0288,1
-PCU_01037,Besshoky,Kazakhstan,76.2722,48.2267,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:322,463,280,463,280,False,,PCU_c0289,1
+PCU_01035,Boshchekul,Kazakhstan,74.1833,51.8167,PCU,,479,479,479,inferred,6.7,,hoggard2020,Cu-por:324,462,410,462,410,False,,PCU_c0287,1
+PCU_01036,Borly,Kazakhstan,74.0833,47.5019,PCU,,329,329,329,inferred,0.32096,,hoggard2020,Cu-por:323,461,423,461,423,True,,PCU_c0288,1
+PCU_01037,Besshoky,Kazakhstan,76.2722,48.2267,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:322,463,375,463,375,True,,PCU_c0289,1
 PCU_01038,Benkala,Kazakhstan,61.75,51.7667,PCU,,312,312,312,inferred,1.2978,,hoggard2020,Cu-por:321,390,348,390,348,True,,PCU_c0290,1
 PCU_01039,Bataly,Kazakhstan,61.4167,52.8833,PCU,,301,301,301,inferred,,,hoggard2020,Cu-por:320,390,348,390,348,True,,PCU_c0291,1
-PCU_01040,Baiskoe,Kazakhstan,75.6008,49.1592,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:319,463,280,463,280,False,,PCU_c0277,0.5
-PCU_01041,Almaly,Kazakhstan,73.7,48.6833,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:318,461,310,461,310,True,,PCU_c0292,1
-PCU_01042,Aktogai,Kazakhstan,79.9667,46.9333,PCU,,333,333,333,inferred,10.2804,,hoggard2020,Cu-por:317,464,280,464,280,False,,PCU_c0293,1
+PCU_01040,Baiskoe,Kazakhstan,75.6008,49.1592,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:319,463,375,463,375,True,,PCU_c0277,0.5
+PCU_01041,Almaly,Kazakhstan,73.7,48.6833,PCU,,310,310,310,inferred,,,hoggard2020,Cu-por:318,461,423,461,423,True,,PCU_c0292,1
+PCU_01042,Aktogai,Kazakhstan,79.9667,46.9333,PCU,,333,333,333,inferred,10.2804,,hoggard2020,Cu-por:317,464,333,464,333,True,,PCU_c0293,1
 PCU_01043,Ogliastra,Italy,9.51583,39.8169,PCU,,285,285,285,inferred,,,hoggard2020,Cu-por:316,3062,600,3062,600,True,,PCU_c0294,1
 PCU_01044,Carbonia,Italy,8.49639,39.1706,PCU,,30,30,30,inferred,,,hoggard2020,Cu-por:315,3062,600,3062,600,True,,PCU_c0295,1
 PCU_01045,Calabona,Italy,8.365,40.5319,PCU,,30.5,30.5,30.5,inferred,0.1323,,hoggard2020,Cu-por:314,3063,600,3063,600,True,,PCU_c0296,1
@@ -2167,7 +2167,7 @@ PCU_01063,La Florida,Mexico,-109.731,30.3839,PCU,,52,52,52,inferred,0.4455,,hogg
 PCU_01064,La Caridad,Mexico,-109.557,30.3181,PCU,,53.7,53.7,53.7,inferred,8.136,,hoggard2020,Cu-por:363,10104,1670,10104,1670,True,,PCU_c0306,0.25
 PCU_01065,Buchim,Macedonia,22.6019,41.5106,PCU,,23,23,23,inferred,0.45,,hoggard2020,Cu-por:345,349,230,349,230,True,,PCU_c0300,0.25
 PCU_01066,Inguaran,Mexico,-101.641,18.8808,PCU,,36,36,36,inferred,0.0903,,hoggard2020,Cu-por:362,215,250,215,250,True,,PCU_c0304,0.333333
-PCU_01067,El Arco,Mexico,-113.567,28.0333,PCU,,164,164,164,inferred,5.26288,,hoggard2020,Cu-por:360,105,150,105,150,False,,PCU_c0309,1
+PCU_01067,El Arco,Mexico,-113.567,28.0333,PCU,,164,164,164,inferred,5.26288,,hoggard2020,Cu-por:360,105,164,105,164,True,,PCU_c0309,1
 PCU_01068,Cumobabi,Mexico,-109.962,29.8725,PCU,,58.7,58.7,58.7,inferred,0.17822,,hoggard2020,Cu-por:359,101,600,101,600,True,,PCU_c0310,1
 PCU_01069,Cuatro Hermanos,Mexico,-109.657,28.3861,PCU,,56,56,56,inferred,1.00423,,hoggard2020,Cu-por:358,104,250,104,250,True,,PCU_c0302,0.333333
 PCU_01070,Cerro Colorado,Mexico,-107.329,26.2522,PCU,,46,46,46,inferred,,,hoggard2020,Cu-por:357,104,250,104,250,True,,PCU_c0311,1

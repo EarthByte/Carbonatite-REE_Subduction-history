@@ -23,7 +23,9 @@ kimberlite lies farther than a reference point; below 0.5, closer):
                share of synthetic sets whose estimate falls below the 2.5th percentile of
                unfavoured sets is the power of the test.
   extension    Rifts active at eruption, rifts of any age that had begun before eruption, and
-               failed rifts restricted to grabens (rift_subtype RiftGraben), by window.
+               failed rifts restricted to grabens (rift_subtype RiftGraben), by window; the rifts of
+               any age also against crust inside cratons and split at 1,800 Ma (the start of the plate
+               model; older rifts are Archean and Palaeoproterozoic rifts inside the cratons).
   alternatives Large igneous provinces (Johansson et al. 2018 polygons; seamount chains, oceanic
                ridges, plateaus, rises, volcanic passive margins, seaward-dipping reflectors and
                breakup basalts left out, so that the provinces are not the margins again) emplaced a
@@ -152,9 +154,8 @@ def load(cfg, tag, max_age):
     rifts = read_outlines(der / "rift_outlines.gpkg")
     rifts = rifts[rifts["GPGIM_TYPE"].isin(RIFT_TYPES)]
     rifts = rifts[np.isfinite(rifts["onset_ma"]) & np.isfinite(rifts["end_ma"])]
-    st = pd.read_csv(rift_table(der, "rift_settings", tag)).drop_duplicates("outline_id")
-    rifts = rifts.merge(st[["outline_id", "fate", "feature_type", "rift_subtype"]], left_on="RIFTID",
-                        right_on="outline_id", how="left").reset_index(drop=True)
+    from rifts.riftsets import outline_fates
+    rifts = outline_fates(rifts).reset_index(drop=True)
     lips = read_lips(root / "data" / "external" / "Johansson2018_LIPs_v2" / "Johansson_etal_2018_EarthByte_LIPs_v2.shp",
                      max_age + 150)
     llsvp = read_llsvp(root)
@@ -449,6 +450,23 @@ def main():
         for lo, hi in MAIN:
             comparison("extension", "failed grabens", KC, *vals(KC, is_graben, lo, hi), window=wname(lo, hi),
                        background="crust inside cratons")
+        # Rifts of any age include Archean and Palaeoproterozoic rifts inside the cratons (Ventersdorp,
+        # Kilohigok, Macaubas), which lie near kimberlites because kimberlites lie inside cratons. The
+        # any-age sets are therefore also compared with crust inside cratons, and split at 1,800 Ma, the
+        # start of the plate model (older rifts cannot be placed at their onset and are cratonic).
+        old_rift = onset0 >= 1800.0
+        anyage = (("rifts of any age begun before eruption", any_fate),
+                  ("failed rifts of any age begun before eruption", is_f),
+                  ("failed grabens of any age begun before eruption", is_graben),
+                  ("rifts begun 1,800 Ma or earlier", any_fate & old_rift),
+                  ("rifts begun after 1,800 Ma and before eruption", any_fate & ~old_rift),
+                  ("failed rifts begun after 1,800 Ma and before eruption", is_f & ~old_rift))
+        for qname, sel in anyage[3:]:
+            for cls in ("KIMB", "PCU"):
+                comparison("extension", qname, sides[cls], *begun(sides[cls], sel), cls=cls)
+        for qname, sel in anyage:
+            comparison("extension", qname, KC, *begun(KC, sel), background="crust inside cratons")
+        print("  extension: any-age sets against crust inside cratons and split at 1,800 Ma", flush=True)
 
     # ------------------------------------------------------------- 4 alternatives
     if "alternatives" in a.parts:
